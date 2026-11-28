@@ -1761,5 +1761,11 @@
    "759c0fec": "c4 post-exposure (guard 13,777 passed)"
   }
  },
- "session_end": "2026-11-28T06:23:32 usage limit; r_w8 and the c2 guard were still running"
+ "session_end": "2026-11-28T16:37:17 battery 17%: stopped before long workloads",
+ "tls_environment": {
+  "finding": "analysis venv = CommandLineTools Python 3.9.6 + LibreSSL 2.8.3: no TLS 1.3; ivalua.com fails the handshake (TLSV1_ALERT_PROTOCOL_VERSION); 9 retrieval failures across w8/val/final",
+  "fix_verified": "brew python@3.12 = 3.12.16 + OpenSSL 3.6.0, CERT_REQUIRED, TLS 1.3: ivalua.com handshake succeeds -> HTTP 403 (a genuine refusal, not bypassed)",
+  "next": "on AC: scripts/prospect98/make_tls_venv.sh, then re-run only the companies with SSL retrieval failures (Ivalua) with PY=~/ie-venv312/bin/python; Ivalua's remaining 403 needs alternative authorised sources (its own sustainability report on info.ivalua.com is readable)",
+  "production_note": "the deployed Render image is a different environment; this is a local qualification-environment defect"
+ }
 }
