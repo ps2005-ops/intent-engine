@@ -329,6 +329,9 @@ def test_collect_gives_a_poster_to_the_post_adapters_only():
         return ([] if "statcan" in url
                 else {"status": "REQUEST_SUCCEEDED", "Results": {"series": []}})
 
-    got = MI.collect(retrieved_at="2026-08-08", fetcher=getter, poster=poster)
+    # Every adapter receives a double of ITS OWN shape: JSON getters, POST
+    # payloads, and (since the ALFRED adapter) CSV text.
+    got = MI.collect(retrieved_at="2026-08-08", fetcher=getter, poster=poster,
+                     csv_fetcher=lambda url: "observation_date,X\n2026-07-01,1.0\n")
     assert got["series_failed"] == []
     assert seen["post"] == len(MI.POST_SERIES)
