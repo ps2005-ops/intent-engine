@@ -39,3 +39,11 @@ def test_the_verifier_admits_a_linked_article_and_refuses_an_unlinked_one():
     unlinked, report = _verify("<html><body>" + _TEXT + "</body></html>")
     assert linked is not None and linked["source_class"] == "independent_reporting"
     assert unlinked is None and report["rejection_reasons"]["AMBIGUOUS_NAME_NO_IDENTITY_ANCHOR"] == 1
+
+
+def test_feeds_are_read_with_one_worker_per_host_up_to_eight():
+    """Four workers over sixteen publishers took 11-13 s against a 13.5 s cap,
+    and discovery was dropped under load (75-company regression, 2026-11-28)."""
+    import inspect
+    src = inspect.getsource(IR._feed_pointers)
+    assert "max_workers=min(8, len(PUBLISHERS))" in src

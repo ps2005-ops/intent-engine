@@ -26,6 +26,17 @@ code and failed). Trees are immutable `git archive` exports under
 | 15 | Narrative say-once (`webapp.app.say_once`, in `_with_ask`) | 52/70 companies repeated prose; producers differ per surface | page-level: a >= 60-char sentence already said is not said again; furniture exempt; evidence page and History Rewind exempt; links/controls never dropped | `test_a_narrative_page_says_a_thing_once.py` (5) | first version dropped a paragraph's link: caught by its own test, fixed |
 | 16 | Mobile: definition lists wrap (`dd,dt{overflow-wrap:anywhere}`) | Deltek evidence page 2px past 320px (a hostname) | shared stylesheet rule | `test_a_source_hostname_wraps_on_a_phone`; browser re-measure 322 -> 320 | — |
 
+| 17 | Identity gate (`scripts/public_journey_ten.names_same_company`) | untouched set: "Tonic.ai" vs "Tonic AI, Inc." read as two companies (punctuation) | tokens, not whitespace words; any of common, legal, typed name | `test_journey_identity_gate_normalises_names.py` (7; Coupang/ZipRecruiter/Safehold still different) | post-exposure Tonic.ai journey: gate PASS |
+| 18 | Company exposures join the measured economy (`webapp._run_exposure_kinds`, `founder_economy.block`) | only 8/70 companies' evidenced exposures met a measured channel | evidenced exposure kinds join the published state alongside cited macro factors | re-render round 8: 8 -> 18; decisions moved by a measured channel 31 -> 36 | — |
+| 19 | Feed concurrency (`independent_reporting._feed_pointers`) | discovery took 11.4-13.3 s against a 13.5 s usable cap; under load it overran and was dropped (75-company regression: decision-grade 45 -> 28) | one worker per host up to 8 (politeness per host unchanged) | 7.9-8.6 s, identical candidates; concurrency test | — |
+| 20 | Market ingestion: INDPRO + DTWEXBGS via keyless ALFRED (branch `econ/channels-fx-indpro`) | currency and industrial-demand exposures could never be measured | new adapter; availability assumed late; failures named; CSV double isolation | live: 48 observations; `test_macro_ingest_alfred_channels.py`; founder-side reach `test_new_channels_reach_the_company.py` | — |
+| 21 | Qualification environment TLS | CommandLineTools Python 3.9.6 / LibreSSL 2.8.3 cannot handshake TLS-1.3-only hosts (ivalua.com) | isolated Python 3.12 / OpenSSL 3.6, verification unchanged (`make_tls_venv.sh`, `~/ie-venv312`) | handshake succeeds; Ivalua then 403 (genuine refusal) | — |
+
+## Findings recorded, not changed
+
+* BLS adapter (`market/macro_ingest.bureau_of_labor_statistics`) assumes publication 30 days after the reference period STARTS: October CPI is treated as knowable Oct 31; it is released mid-November. A point-in-time leak of ~2 weeks for historical replays; changing it shifts availability dates registered expectations already depend on, so it needs the System Equilibrium process.
+* Pegasystems' rate channel enters through a macro factor cited in its own 10-K -- a legitimate second evidence path the exposure map does not render yet, so the strengthened standard's E3 cannot see it.
+
 ## Measurement defects found in my own instruments (fixed, contaminated results kept)
 
 * `qualify98` filled a re-render set with journey captures rendered by older code (surfaces answering 303 have no page of their own). Scorecards graded on those are kept as `*_contaminated.json`; clean re-renders: `baseline/rerender_clean`, `w4/rerender_w5_clean`.

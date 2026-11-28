@@ -308,7 +308,13 @@ def _feed_pointers(company, aliases, fetch, robots, report) -> List[dict]:
     """Every admitted publisher's feeds, read CONCURRENTLY (one host each)."""
     import concurrent.futures as _cf
     parts = []
-    with _cf.ThreadPoolExecutor(max_workers=4) as pool:
+    # ONE WORKER PER HOST, UP TO EIGHT. Each publisher is a different host, so
+    # per-host politeness (`_polite`) is unchanged. MEASURED 2026-11-28: with
+    # 4 workers over 16 publishers discovery took 11.4-13.3 s against a 13.5 s
+    # usable cap, and under load it overran and was dropped -- the 75-company
+    # regression read zero independent candidates for companies whose
+    # discovery, run alone, found three origins.
+    with _cf.ThreadPoolExecutor(max_workers=min(8, len(PUBLISHERS))) as pool:
         futures = [pool.submit(_one_publisher, pub, company, aliases, fetch,
                                robots, report) for pub in PUBLISHERS]
         for fut in futures:
