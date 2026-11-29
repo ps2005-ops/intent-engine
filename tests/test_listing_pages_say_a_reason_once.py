@@ -23,3 +23,14 @@ def test_a_shared_reason_is_stated_once_and_still_accounted_for():
     from intent_engine.webapp.app import WebApp
     src = inspect.getsource(WebApp._evidence_screen)
     assert "Same reason as above." in src and "seen_reasons" in src
+
+
+def test_a_filing_excerpt_that_begins_mid_sentence_is_not_quoted():
+    """Emerson Electric (2026-11-28): "and its subsidiaries (collectively...)"."""
+    body = ("PART I\nItem 1. Business\nOverview\nand its subsidiaries (collectively, the Company) is the "
+            "largest distributor of air conditioning equipment in North America, serving contractors.\n"
+            "Item 1A. Risk Factors\nRisks.")
+    doc = {"filing": True, "form": "10-K", "text_content": BODY.replace("Acme builds", "acme builds") if False else body,
+           "final_url": "https://www.sec.gov/Archives/edgar/data/1/0001/w10k.htm"}
+    passage = PRV._passage(doc)
+    assert not passage.startswith("and its subsidiaries")

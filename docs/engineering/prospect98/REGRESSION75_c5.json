@@ -1,0 +1,2016 @@
+{
+ "summary": {
+  "compared": 75,
+  "IMPROVED": 50,
+  "UNCHANGED": 19,
+  "REGRESSED": 6,
+  "new_decision_grade": 54,
+  "old_decision_grade": 45,
+  "new_core_max": 96.4
+ },
+ "companies": [
+  {
+   "company": "1Password",
+   "status": "IMPROVED",
+   "old": {
+    "company": "1Password",
+    "category": "ASI25/IDENTITY",
+    "final_class": "DECISION_GRADE_READING",
+    "history_level": "C",
+    "core_s": 49.3,
+    "independent_origins": 1,
+    "defects": []
+   },
+   "new": {
+    "final_class": "DECISION_GRADE_READING",
+    "history_level": "B",
+    "independent_origins": 3,
+    "core_s": 37.0,
+    "defects": []
+   },
+   "delta": {
+    "class": 0,
+    "history": 1,
+    "origins": 2
+   },
+   "worse": []
+  },
+  {
+   "company": "6sense",
+   "status": "UNCHANGED",
+   "old": {
+    "company": "6sense",
+    "category": "NEXT40/GTM",
+    "final_class": "RETRIEVAL_LIMITATION_HANDLED_CORRECTLY",
+    "history_level": "?",
+    "core_s": 28.4,
+    "independent_origins": 0,
+    "defects": [
+     "HISTORY_REWIND: level=? simulator=False no_chart=False",
+     "PROFILE_CONSISTENCY: a surface names a different company: ['intro:This analysis could not be completed', 'full:This analysis could not be completed']",
+     "ROLE_VIEWS: CEO and Strategy render identically on a run with a decision"
+    ]
+   },
+   "new": {
+    "final_class": "RETRIEVAL_LIMITATION_HANDLED_CORRECTLY",
+    "history_level": "?",
+    "independent_origins": 0,
+    "core_s": 67.2,
+    "defects": [
+     "PRODUCT_DEFECT:HISTORY_REWIND: level=? simulator=False no_chart=False",
+     "PRODUCT_DEFECT:PROFILE_CONSISTENCY: a surface names a different company: ['",
+     "PRODUCT_DEFECT:ROLE_VIEWS: CEO and Strategy render identically on a run wit"
+    ]
+   },
+   "delta": {
+    "class": 0,
+    "history": 0,
+    "origins": 0
+   },
+   "worse": []
+  },
+  {
+   "company": "Abnormal AI",
+   "status": "IMPROVED",
+   "old": {
+    "company": "Abnormal AI",
+    "category": "ASI25/SECURITY",
+    "final_class": "DECISION_GRADE_READING",
+    "history_level": "C",
+    "core_s": 53.6,
+    "independent_origins": 1,
+    "defects": []
+   },
+   "new": {
+    "final_class": "DECISION_GRADE_READING",
+    "history_level": "B",
+    "independent_origins": 3,
+    "core_s": 48.7,
+    "defects": []
+   },
+   "delta": {
+    "class": 0,
+    "history": 1,
+    "origins": 2
+   },
+   "worse": []
+  },
+  {
+   "company": "Adastra",
+   "status": "UNCHANGED",
+   "old": {
+    "company": "Adastra",
+    "category": "NEXT40/CONSULTING",
+    "final_class": "INSUFFICIENT_EVIDENCE_HANDLED_CORRECTLY",
+    "history_level": "C",
+    "core_s": 49.4,
+    "independent_origins": 0,
+    "defects": []
+   },
+   "new": {
+    "final_class": "INSUFFICIENT_EVIDENCE_HANDLED_CORRECTLY",
+    "history_level": "C",
+    "independent_origins": 0,
+    "core_s": 53.8,
+    "defects": []
+   },
+   "delta": {
+    "class": 0,
+    "history": 0,
+    "origins": 0
+   },
+   "worse": []
+  },
+  {
+   "company": "Airbyte",
+   "status": "IMPROVED",
+   "old": {
+    "company": "Airbyte",
+    "category": "NEXT40/DATA_AI_INFRA",
+    "final_class": "DEFENSIBLE_ABSTENTION",
+    "history_level": "B",
+    "core_s": 33.0,
+    "independent_origins": 0,
+    "defects": []
+   },
+   "new": {
+    "final_class": "DECISION_GRADE_READING",
+    "history_level": "B",
+    "independent_origins": 1,
+    "core_s": 49.6,
+    "defects": []
+   },
+   "delta": {
+    "class": 1,
+    "history": 0,
+    "origins": 1
+   },
+   "worse": []
+  },
+  {
+   "company": "Alation",
+   "status": "IMPROVED",
+   "old": {
+    "company": "Alation",
+    "category": "NEXT40/DATA_AI_INFRA",
+    "final_class": "DECISION_GRADE_READING",
+    "history_level": "B",
+    "core_s": 52.9,
+    "independent_origins": 1,
+    "defects": []
+   },
+   "new": {
+    "final_class": "DECISION_GRADE_READING",
+    "history_level": "B",
+    "independent_origins": 3,
+    "core_s": 62.2,
+    "defects": []
+   },
+   "delta": {
+    "class": 0,
+    "history": 0,
+    "origins": 2
+   },
+   "worse": []
+  },
+  {
+   "company": "AlphaSense",
+   "status": "UNCHANGED",
+   "old": {
+    "company": "AlphaSense",
+    "category": "NEXT40/EXTERNAL_INTEL",
+    "final_class": "INSUFFICIENT_EVIDENCE_HANDLED_CORRECTLY",
+    "history_level": "C",
+    "core_s": 33.1,
+    "independent_origins": 0,
+    "defects": []
+   },
+   "new": {
+    "final_class": "INSUFFICIENT_EVIDENCE_HANDLED_CORRECTLY",
+    "history_level": "C",
+    "independent_origins": 0,
+    "core_s": 96.4,
+    "defects": []
+   },
+   "delta": {
+    "class": 0,
+    "history": 0,
+    "origins": 0
+   },
+   "worse": []
+  },
+  {
+   "company": "Amgen",
+   "status": "IMPROVED",
+   "old": {
+    "company": "Amgen",
+    "category": "TEN/healthcare / biotech",
+    "final_class": "DECISION_GRADE_READING",
+    "history_level": "A",
+    "core_s": 25.2,
+    "independent_origins": 1,
+    "defects": []
+   },
+   "new": {
+    "final_class": "DECISION_GRADE_READING",
+    "history_level": "A",
+    "independent_origins": 5,
+    "core_s": 78.7,
+    "defects": []
+   },
+   "delta": {
+    "class": 0,
+    "history": 0,
+    "origins": 4
+   },
+   "worse": []
+  },
+  {
+   "company": "Arctic Wolf",
+   "status": "IMPROVED",
+   "old": {
+    "company": "Arctic Wolf",
+    "category": "ASI25/SECURITY",
+    "final_class": "DECISION_GRADE_READING",
+    "history_level": "B",
+    "core_s": 65.1,
+    "independent_origins": 1,
+    "defects": []
+   },
+   "new": {
+    "final_class": "DECISION_GRADE_READING",
+    "history_level": "B",
+    "independent_origins": 3,
+    "core_s": 44.7,
+    "defects": []
+   },
+   "delta": {
+    "class": 0,
+    "history": 0,
+    "origins": 2
+   },
+   "worse": []
+  },
+  {
+   "company": "Axonius",
+   "status": "UNCHANGED",
+   "old": {
+    "company": "Axonius",
+    "category": "ASI25/SECURITY",
+    "final_class": "DECISION_GRADE_READING",
+    "history_level": "B",
+    "core_s": 44.7,
+    "independent_origins": 3,
+    "defects": []
+   },
+   "new": {
+    "final_class": "DECISION_GRADE_READING",
+    "history_level": "B",
+    "independent_origins": 3,
+    "core_s": 77.9,
+    "defects": []
+   },
+   "delta": {
+    "class": 0,
+    "history": 0,
+    "origins": 0
+   },
+   "worse": []
+  },
+  {
+   "company": "BlackRock",
+   "status": "IMPROVED",
+   "old": {
+    "company": "BlackRock",
+    "category": "TEN/financial services",
+    "final_class": "DECISION_GRADE_READING",
+    "history_level": "A",
+    "core_s": 26.1,
+    "independent_origins": 1,
+    "defects": []
+   },
+   "new": {
+    "final_class": "DECISION_GRADE_READING",
+    "history_level": "A",
+    "independent_origins": 5,
+    "core_s": 70.7,
+    "defects": []
+   },
+   "delta": {
+    "class": 0,
+    "history": 0,
+    "origins": 4
+   },
+   "worse": []
+  },
+  {
+   "company": "Boomi",
+   "status": "IMPROVED",
+   "old": {
+    "company": "Boomi",
+    "category": "NEXT40/AUTOMATION",
+    "final_class": "DEFENSIBLE_ABSTENTION",
+    "history_level": "B",
+    "core_s": 49.2,
+    "independent_origins": 0,
+    "defects": []
+   },
+   "new": {
+    "final_class": "DECISION_GRADE_READING",
+    "history_level": "B",
+    "independent_origins": 2,
+    "core_s": 83.4,
+    "defects": []
+   },
+   "delta": {
+    "class": 1,
+    "history": 0,
+    "origins": 2
+   },
+   "worse": []
+  },
+  {
+   "company": "Celigo",
+   "status": "UNCHANGED",
+   "old": {
+    "company": "Celigo",
+    "category": "NEXT40/AUTOMATION",
+    "final_class": "DECISION_GRADE_READING",
+    "history_level": "B",
+    "core_s": 36.8,
+    "independent_origins": 1,
+    "defects": []
+   },
+   "new": {
+    "final_class": "DECISION_GRADE_READING",
+    "history_level": "B",
+    "independent_origins": 1,
+    "core_s": 66.3,
+    "defects": []
+   },
+   "delta": {
+    "class": 0,
+    "history": 0,
+    "origins": 0
+   },
+   "worse": []
+  },
+  {
+   "company": "Chainguard",
+   "status": "IMPROVED",
+   "old": {
+    "company": "Chainguard",
+    "category": "ASI25/DEV_SUPPLY_CHAIN",
+    "final_class": "DECISION_GRADE_READING",
+    "history_level": "B",
+    "core_s": 92.1,
+    "independent_origins": 1,
+    "defects": []
+   },
+   "new": {
+    "final_class": "DECISION_GRADE_READING",
+    "history_level": "B",
+    "independent_origins": 3,
+    "core_s": 70.8,
+    "defects": []
+   },
+   "delta": {
+    "class": 0,
+    "history": 0,
+    "origins": 2
+   },
+   "worse": []
+  },
+  {
+   "company": "Clari",
+   "status": "UNCHANGED",
+   "old": {
+    "company": "Clari",
+    "category": "NEXT40/GTM",
+    "final_class": "DECISION_GRADE_READING",
+    "history_level": "C",
+    "core_s": 36.7,
+    "independent_origins": 1,
+    "defects": []
+   },
+   "new": {
+    "final_class": "DECISION_GRADE_READING",
+    "history_level": "C",
+    "independent_origins": 1,
+    "core_s": 74.4,
+    "defects": []
+   },
+   "delta": {
+    "class": 0,
+    "history": 0,
+    "origins": 0
+   },
+   "worse": []
+  },
+  {
+   "company": "Clio",
+   "status": "IMPROVED",
+   "old": {
+    "company": "Clio",
+    "category": "ASI25/LEGAL",
+    "final_class": "PRODUCT_DEFECT",
+    "history_level": "C",
+    "core_s": 40.5,
+    "independent_origins": 0,
+    "defects": [
+     "PROFILE_CONSISTENCY: a surface names a different company: ['full:Limited analysis of Themis Solutions Inc.']"
+    ]
+   },
+   "new": {
+    "final_class": "DECISION_GRADE_READING",
+    "history_level": "B",
+    "independent_origins": 1,
+    "core_s": 70.3,
+    "defects": []
+   },
+   "delta": {
+    "class": 3,
+    "history": 1,
+    "origins": 1
+   },
+   "worse": []
+  },
+  {
+   "company": "Cohesity",
+   "status": "IMPROVED",
+   "old": {
+    "company": "Cohesity",
+    "category": "NEXT40/DATA_SECURITY",
+    "final_class": "DECISION_GRADE_READING",
+    "history_level": "B",
+    "core_s": 72.0,
+    "independent_origins": 2,
+    "defects": []
+   },
+   "new": {
+    "final_class": "DECISION_GRADE_READING",
+    "history_level": "B",
+    "independent_origins": 3,
+    "core_s": 61.9,
+    "defects": []
+   },
+   "delta": {
+    "class": 0,
+    "history": 0,
+    "origins": 1
+   },
+   "worse": []
+  },
+  {
+   "company": "Collibra",
+   "status": "IMPROVED",
+   "old": {
+    "company": "Collibra",
+    "category": "NEXT40/DATA_AI_INFRA",
+    "final_class": "DECISION_GRADE_READING",
+    "history_level": "C",
+    "core_s": 37.2,
+    "independent_origins": 1,
+    "defects": []
+   },
+   "new": {
+    "final_class": "DECISION_GRADE_READING",
+    "history_level": "B",
+    "independent_origins": 3,
+    "core_s": 83.8,
+    "defects": []
+   },
+   "delta": {
+    "class": 0,
+    "history": 1,
+    "origins": 2
+   },
+   "worse": []
+  },
+  {
+   "company": "Commvault",
+   "status": "REGRESSED",
+   "old": {
+    "company": "Commvault",
+    "category": "NEXT40/DATA_SECURITY",
+    "final_class": "DEFENSIBLE_ABSTENTION",
+    "history_level": "A",
+    "core_s": 57.7,
+    "independent_origins": 0,
+    "defects": []
+   },
+   "new": {
+    "final_class": "RETRIEVAL_LIMITATION_HANDLED_CORRECTLY",
+    "history_level": "?",
+    "independent_origins": 0,
+    "core_s": 63.5,
+    "defects": [
+     "PRODUCT_DEFECT:HISTORY_REWIND: level=? simulator=False no_chart=False",
+     "PRODUCT_DEFECT:PROFILE_CONSISTENCY: a surface names a different company: ['",
+     "PRODUCT_DEFECT:ROLE_VIEWS: CEO and Strategy render identically on a run wit"
+    ]
+   },
+   "delta": {
+    "class": 0,
+    "history": -3,
+    "origins": 0
+   },
+   "worse": [
+    "history",
+    "product_defect"
+   ]
+  },
+  {
+   "company": "Coveo",
+   "status": "IMPROVED",
+   "old": {
+    "company": "Coveo",
+    "category": "ASI25/DATA_CONTEXT",
+    "final_class": "INSUFFICIENT_EVIDENCE_HANDLED_CORRECTLY",
+    "history_level": "C",
+    "core_s": 57.2,
+    "independent_origins": 0,
+    "defects": []
+   },
+   "new": {
+    "final_class": "DECISION_GRADE_READING",
+    "history_level": "B",
+    "independent_origins": 2,
+    "core_s": 48.6,
+    "defects": []
+   },
+   "delta": {
+    "class": 1,
+    "history": 1,
+    "origins": 2
+   },
+   "worse": []
+  },
+  {
+   "company": "Credera",
+   "status": "IMPROVED",
+   "old": {
+    "company": "Credera",
+    "category": "NEXT40/CONSULTING",
+    "final_class": "DECISION_GRADE_READING",
+    "history_level": "C",
+    "core_s": 28.5,
+    "independent_origins": 1,
+    "defects": []
+   },
+   "new": {
+    "final_class": "DECISION_GRADE_READING",
+    "history_level": "B",
+    "independent_origins": 1,
+    "core_s": 58.5,
+    "defects": []
+   },
+   "delta": {
+    "class": 0,
+    "history": 1,
+    "origins": 0
+   },
+   "worse": []
+  },
+  {
+   "company": "Cribl",
+   "status": "IMPROVED",
+   "old": {
+    "company": "Cribl",
+    "category": "ASI25/DATA_CONTEXT",
+    "final_class": "DECISION_GRADE_READING",
+    "history_level": "B",
+    "core_s": 75.9,
+    "independent_origins": 1,
+    "defects": []
+   },
+   "new": {
+    "final_class": "DECISION_GRADE_READING",
+    "history_level": "B",
+    "independent_origins": 3,
+    "core_s": 40.6,
+    "defects": []
+   },
+   "delta": {
+    "class": 0,
+    "history": 0,
+    "origins": 2
+   },
+   "worse": []
+  },
+  {
+   "company": "Dataiku",
+   "status": "IMPROVED",
+   "old": {
+    "company": "Dataiku",
+    "category": "NEXT40/DATA_AI_INFRA",
+    "final_class": "DECISION_GRADE_READING",
+    "history_level": "C",
+    "core_s": 65.9,
+    "independent_origins": 1,
+    "defects": []
+   },
+   "new": {
+    "final_class": "DECISION_GRADE_READING",
+    "history_level": "B",
+    "independent_origins": 3,
+    "core_s": 49.4,
+    "defects": []
+   },
+   "delta": {
+    "class": 0,
+    "history": 1,
+    "origins": 2
+   },
+   "worse": []
+  },
+  {
+   "company": "Dataminr",
+   "status": "IMPROVED",
+   "old": {
+    "company": "Dataminr",
+    "category": "NEXT40/EXTERNAL_INTEL",
+    "final_class": "DECISION_GRADE_READING",
+    "history_level": "B",
+    "core_s": 53.1,
+    "independent_origins": 1,
+    "defects": []
+   },
+   "new": {
+    "final_class": "DECISION_GRADE_READING",
+    "history_level": "B",
+    "independent_origins": 4,
+    "core_s": 57.4,
+    "defects": []
+   },
+   "delta": {
+    "class": 0,
+    "history": 0,
+    "origins": 3
+   },
+   "worse": []
+  },
+  {
+   "company": "Denodo",
+   "status": "IMPROVED",
+   "old": {
+    "company": "Denodo",
+    "category": "NEXT40/DATA_AI_INFRA",
+    "final_class": "DEFENSIBLE_ABSTENTION",
+    "history_level": "B",
+    "core_s": 40.9,
+    "independent_origins": 0,
+    "defects": []
+   },
+   "new": {
+    "final_class": "DECISION_GRADE_READING",
+    "history_level": "B",
+    "independent_origins": 1,
+    "core_s": 57.7,
+    "defects": []
+   },
+   "delta": {
+    "class": 1,
+    "history": 0,
+    "origins": 1
+   },
+   "worse": []
+  },
+  {
+   "company": "Descartes Systems",
+   "status": "IMPROVED",
+   "old": {
+    "company": "Descartes Systems",
+    "category": "NEXT40/SUPPLY_CHAIN",
+    "final_class": "RETRIEVAL_LIMITATION_HANDLED_CORRECTLY",
+    "history_level": "?",
+    "core_s": 37.9,
+    "independent_origins": null,
+    "defects": [
+     "HISTORY_REWIND: level=? simulator=False no_chart=False",
+     "PROFILE_CONSISTENCY: a surface names a different company: ['intro:This analysis could not be completed']"
+    ]
+   },
+   "new": {
+    "final_class": "DECISION_GRADE_READING",
+    "history_level": "A",
+    "independent_origins": 1,
+    "core_s": 41.8,
+    "defects": []
+   },
+   "delta": {
+    "class": 1,
+    "history": 3,
+    "origins": 1
+   },
+   "worse": []
+  },
+  {
+   "company": "Dragos",
+   "status": "IMPROVED",
+   "old": {
+    "company": "Dragos",
+    "category": "ASI25/SECURITY",
+    "final_class": "DECISION_GRADE_READING",
+    "history_level": "B",
+    "core_s": 57.0,
+    "independent_origins": 1,
+    "defects": []
+   },
+   "new": {
+    "final_class": "DECISION_GRADE_READING",
+    "history_level": "B",
+    "independent_origins": 3,
+    "core_s": 61.6,
+    "defects": []
+   },
+   "delta": {
+    "class": 0,
+    "history": 0,
+    "origins": 2
+   },
+   "worse": []
+  },
+  {
+   "company": "Dremio",
+   "status": "IMPROVED",
+   "old": {
+    "company": "Dremio",
+    "category": "NEXT40/DATA_AI_INFRA",
+    "final_class": "DECISION_GRADE_READING",
+    "history_level": "B",
+    "core_s": 44.9,
+    "independent_origins": 1,
+    "defects": []
+   },
+   "new": {
+    "final_class": "DECISION_GRADE_READING",
+    "history_level": "B",
+    "independent_origins": 3,
+    "core_s": 57.9,
+    "defects": []
+   },
+   "delta": {
+    "class": 0,
+    "history": 0,
+    "origins": 2
+   },
+   "worse": []
+  },
+  {
+   "company": "Emerson Electric",
+   "status": "REGRESSED",
+   "old": {
+    "company": "Emerson Electric",
+    "category": "TEN/industrial",
+    "final_class": "DECISION_GRADE_READING",
+    "history_level": "A",
+    "core_s": 50.8,
+    "independent_origins": 1,
+    "defects": []
+   },
+   "new": {
+    "final_class": "PRODUCT_DEFECT",
+    "history_level": "A",
+    "independent_origins": 5,
+    "core_s": 60.4,
+    "defects": [
+     "PRODUCT_DEFECT:EVIDENCE_NO_BROKEN_SPANS: 1 broken span(s)"
+    ]
+   },
+   "delta": {
+    "class": -3,
+    "history": 0,
+    "origins": 4
+   },
+   "worse": [
+    "class",
+    "product_defect"
+   ]
+  },
+  {
+   "company": "Expel",
+   "status": "IMPROVED",
+   "old": {
+    "company": "Expel",
+    "category": "ASI25/SECURITY",
+    "final_class": "DECISION_GRADE_READING",
+    "history_level": "B",
+    "core_s": 57.4,
+    "independent_origins": 1,
+    "defects": []
+   },
+   "new": {
+    "final_class": "DECISION_GRADE_READING",
+    "history_level": "B",
+    "independent_origins": 2,
+    "core_s": 62.3,
+    "defects": []
+   },
+   "delta": {
+    "class": 0,
+    "history": 0,
+    "origins": 1
+   },
+   "worse": []
+  },
+  {
+   "company": "FiscalNote",
+   "status": "REGRESSED",
+   "old": {
+    "company": "FiscalNote",
+    "category": "NEXT40/EXTERNAL_INTEL",
+    "final_class": "DECISION_GRADE_READING",
+    "history_level": "A",
+    "core_s": 41.1,
+    "independent_origins": 1,
+    "defects": []
+   },
+   "new": {
+    "final_class": "RETRIEVAL_LIMITATION_HANDLED_CORRECTLY",
+    "history_level": "?",
+    "independent_origins": 0,
+    "core_s": 76.0,
+    "defects": [
+     "PRODUCT_DEFECT:HISTORY_REWIND: level=? simulator=False no_chart=False",
+     "PRODUCT_DEFECT:PROFILE_CONSISTENCY: a surface names a different company: ['",
+     "PRODUCT_DEFECT:ROLE_VIEWS: CEO and Strategy render identically on a run wit"
+    ]
+   },
+   "delta": {
+    "class": -1,
+    "history": -3,
+    "origins": -1
+   },
+   "worse": [
+    "class",
+    "history",
+    "origins",
+    "product_defect"
+   ]
+  },
+  {
+   "company": "Fivetran",
+   "status": "IMPROVED",
+   "old": {
+    "company": "Fivetran",
+    "category": "NEXT40/DATA_AI_INFRA",
+    "final_class": "DECISION_GRADE_READING",
+    "history_level": "C",
+    "core_s": 28.6,
+    "independent_origins": 1,
+    "defects": []
+   },
+   "new": {
+    "final_class": "DECISION_GRADE_READING",
+    "history_level": "B",
+    "independent_origins": 2,
+    "core_s": 70.6,
+    "defects": []
+   },
+   "delta": {
+    "class": 0,
+    "history": 1,
+    "origins": 1
+   },
+   "worse": []
+  },
+  {
+   "company": "FourKites",
+   "status": "IMPROVED",
+   "old": {
+    "company": "FourKites",
+    "category": "NEXT40/SUPPLY_CHAIN",
+    "final_class": "INSUFFICIENT_EVIDENCE_HANDLED_CORRECTLY",
+    "history_level": "C",
+    "core_s": 41.4,
+    "independent_origins": 0,
+    "defects": []
+   },
+   "new": {
+    "final_class": "DECISION_GRADE_READING",
+    "history_level": "B",
+    "independent_origins": 1,
+    "core_s": 58.7,
+    "defects": []
+   },
+   "delta": {
+    "class": 1,
+    "history": 1,
+    "origins": 1
+   },
+   "worse": []
+  },
+  {
+   "company": "Geotab",
+   "status": "IMPROVED",
+   "old": {
+    "company": "Geotab",
+    "category": "NEXT40/SUPPLY_CHAIN",
+    "final_class": "DECISION_GRADE_READING",
+    "history_level": "B",
+    "core_s": 32.7,
+    "independent_origins": 1,
+    "defects": []
+   },
+   "new": {
+    "final_class": "DECISION_GRADE_READING",
+    "history_level": "B",
+    "independent_origins": 2,
+    "core_s": 65.5,
+    "defects": []
+   },
+   "delta": {
+    "class": 0,
+    "history": 0,
+    "origins": 1
+   },
+   "worse": []
+  },
+  {
+   "company": "Gong",
+   "status": "IMPROVED",
+   "old": {
+    "company": "Gong",
+    "category": "NEXT40/GTM",
+    "final_class": "DECISION_GRADE_READING",
+    "history_level": "B",
+    "core_s": 16.2,
+    "independent_origins": 1,
+    "defects": []
+   },
+   "new": {
+    "final_class": "DECISION_GRADE_READING",
+    "history_level": "B",
+    "independent_origins": 3,
+    "core_s": 75.9,
+    "defects": []
+   },
+   "delta": {
+    "class": 0,
+    "history": 0,
+    "origins": 2
+   },
+   "worse": []
+  },
+  {
+   "company": "Guidehouse",
+   "status": "IMPROVED",
+   "old": {
+    "company": "Guidehouse",
+    "category": "NEXT40/CONSULTING",
+    "final_class": "INSUFFICIENT_EVIDENCE_HANDLED_CORRECTLY",
+    "history_level": "C",
+    "core_s": 49.5,
+    "independent_origins": 0,
+    "defects": []
+   },
+   "new": {
+    "final_class": "DECISION_GRADE_READING",
+    "history_level": "C",
+    "independent_origins": 1,
+    "core_s": 80.6,
+    "defects": []
+   },
+   "delta": {
+    "class": 1,
+    "history": 0,
+    "origins": 1
+   },
+   "worse": []
+  },
+  {
+   "company": "HYCU",
+   "status": "IMPROVED",
+   "old": {
+    "company": "HYCU",
+    "category": "NEXT40/DATA_SECURITY",
+    "final_class": "INSUFFICIENT_EVIDENCE_HANDLED_CORRECTLY",
+    "history_level": "C",
+    "core_s": 40.6,
+    "independent_origins": 0,
+    "defects": []
+   },
+   "new": {
+    "final_class": "DECISION_GRADE_READING",
+    "history_level": "B",
+    "independent_origins": 1,
+    "core_s": 45.8,
+    "defects": []
+   },
+   "delta": {
+    "class": 1,
+    "history": 1,
+    "origins": 1
+   },
+   "worse": []
+  },
+  {
+   "company": "Huntress",
+   "status": "IMPROVED",
+   "old": {
+    "company": "Huntress",
+    "category": "ASI25/SECURITY",
+    "final_class": "DECISION_GRADE_READING",
+    "history_level": "C",
+    "core_s": 48.8,
+    "independent_origins": 1,
+    "defects": []
+   },
+   "new": {
+    "final_class": "DECISION_GRADE_READING",
+    "history_level": "B",
+    "independent_origins": 3,
+    "core_s": 58.4,
+    "defects": []
+   },
+   "delta": {
+    "class": 0,
+    "history": 1,
+    "origins": 2
+   },
+   "worse": []
+  },
+  {
+   "company": "Illumio",
+   "status": "IMPROVED",
+   "old": {
+    "company": "Illumio",
+    "category": "ASI25/SECURITY",
+    "final_class": "DECISION_GRADE_READING",
+    "history_level": "C",
+    "core_s": 40.9,
+    "independent_origins": 1,
+    "defects": []
+   },
+   "new": {
+    "final_class": "DECISION_GRADE_READING",
+    "history_level": "B",
+    "independent_origins": 3,
+    "core_s": 40.5,
+    "defects": []
+   },
+   "delta": {
+    "class": 0,
+    "history": 1,
+    "origins": 2
+   },
+   "worse": []
+  },
+  {
+   "company": "Island",
+   "status": "IMPROVED",
+   "old": {
+    "company": "Island",
+    "category": "ASI25/ENTERPRISE_PLATFORM",
+    "final_class": "DECISION_GRADE_READING",
+    "history_level": "C",
+    "core_s": 45.3,
+    "independent_origins": 1,
+    "defects": []
+   },
+   "new": {
+    "final_class": "DECISION_GRADE_READING",
+    "history_level": "B",
+    "independent_origins": 3,
+    "core_s": 48.9,
+    "defects": []
+   },
+   "delta": {
+    "class": 0,
+    "history": 1,
+    "origins": 2
+   },
+   "worse": []
+  },
+  {
+   "company": "Kinaxis",
+   "status": "IMPROVED",
+   "old": {
+    "company": "Kinaxis",
+    "category": "NEXT40/PLANNING",
+    "final_class": "DECISION_GRADE_READING",
+    "history_level": "B",
+    "core_s": 48.9,
+    "independent_origins": 1,
+    "defects": []
+   },
+   "new": {
+    "final_class": "DECISION_GRADE_READING",
+    "history_level": "B",
+    "independent_origins": 3,
+    "core_s": 71.0,
+    "defects": []
+   },
+   "delta": {
+    "class": 0,
+    "history": 0,
+    "origins": 2
+   },
+   "worse": []
+  },
+  {
+   "company": "Long View Systems",
+   "status": "UNCHANGED",
+   "old": {
+    "company": "Long View Systems",
+    "category": "NEXT40/CONSULTING",
+    "final_class": "DEFENSIBLE_ABSTENTION",
+    "history_level": "B",
+    "core_s": 32.6,
+    "independent_origins": 0,
+    "defects": []
+   },
+   "new": {
+    "final_class": "DEFENSIBLE_ABSTENTION",
+    "history_level": "B",
+    "independent_origins": 0,
+    "core_s": 61.3,
+    "defects": []
+   },
+   "delta": {
+    "class": 0,
+    "history": 0,
+    "origins": 0
+   },
+   "worse": []
+  },
+  {
+   "company": "Lowe's Companies",
+   "status": "UNCHANGED",
+   "old": {
+    "company": "Lowe's Companies",
+    "category": "TEN/consumer / retail",
+    "final_class": "DEFENSIBLE_ABSTENTION",
+    "history_level": "A",
+    "core_s": 34.5,
+    "independent_origins": 0,
+    "defects": []
+   },
+   "new": {
+    "final_class": "DEFENSIBLE_ABSTENTION",
+    "history_level": "A",
+    "independent_origins": 0,
+    "core_s": 59.0,
+    "defects": []
+   },
+   "delta": {
+    "class": 0,
+    "history": 0,
+    "origins": 0
+   },
+   "worse": []
+  },
+  {
+   "company": "Material Security",
+   "status": "REGRESSED",
+   "old": {
+    "company": "Material Security",
+    "category": "ASI25/SECURITY",
+    "final_class": "DECISION_GRADE_READING",
+    "history_level": "C",
+    "core_s": 57.3,
+    "independent_origins": 1,
+    "defects": []
+   },
+   "new": {
+    "final_class": "INSUFFICIENT_EVIDENCE_HANDLED_CORRECTLY",
+    "history_level": "C",
+    "independent_origins": 0,
+    "core_s": 61.4,
+    "defects": []
+   },
+   "delta": {
+    "class": -1,
+    "history": 0,
+    "origins": -1
+   },
+   "worse": [
+    "class",
+    "origins"
+   ]
+  },
+  {
+   "company": "Motive",
+   "status": "IMPROVED",
+   "old": {
+    "company": "Motive",
+    "category": "ASI25/VERTICAL_OPS",
+    "final_class": "DECISION_GRADE_READING",
+    "history_level": "B",
+    "core_s": 50.6,
+    "independent_origins": 1,
+    "defects": []
+   },
+   "new": {
+    "final_class": "DECISION_GRADE_READING",
+    "history_level": "B",
+    "independent_origins": 3,
+    "core_s": 73.1,
+    "defects": []
+   },
+   "delta": {
+    "class": 0,
+    "history": 0,
+    "origins": 2
+   },
+   "worse": []
+  },
+  {
+   "company": "Nasuni",
+   "status": "IMPROVED",
+   "old": {
+    "company": "Nasuni",
+    "category": "NEXT40/DATA_SECURITY",
+    "final_class": "DECISION_GRADE_READING",
+    "history_level": "B",
+    "core_s": 57.8,
+    "independent_origins": 1,
+    "defects": []
+   },
+   "new": {
+    "final_class": "DECISION_GRADE_READING",
+    "history_level": "B",
+    "independent_origins": 3,
+    "core_s": 69.6,
+    "defects": []
+   },
+   "delta": {
+    "class": 0,
+    "history": 0,
+    "origins": 2
+   },
+   "worse": []
+  },
+  {
+   "company": "Netskope",
+   "status": "UNCHANGED",
+   "old": {
+    "company": "Netskope",
+    "category": "ASI25/SECURITY",
+    "final_class": "DEFENSIBLE_ABSTENTION",
+    "history_level": "A",
+    "core_s": 44.7,
+    "independent_origins": 0,
+    "defects": []
+   },
+   "new": {
+    "final_class": "DEFENSIBLE_ABSTENTION",
+    "history_level": "A",
+    "independent_origins": 0,
+    "core_s": 58.2,
+    "defects": []
+   },
+   "delta": {
+    "class": 0,
+    "history": 0,
+    "origins": 0
+   },
+   "worse": []
+  },
+  {
+   "company": "NinjaOne",
+   "status": "IMPROVED",
+   "old": {
+    "company": "NinjaOne",
+    "category": "ASI25/ENTERPRISE_PLATFORM",
+    "final_class": "DECISION_GRADE_READING",
+    "history_level": "B",
+    "core_s": 32.8,
+    "independent_origins": 1,
+    "defects": []
+   },
+   "new": {
+    "final_class": "DECISION_GRADE_READING",
+    "history_level": "B",
+    "independent_origins": 3,
+    "core_s": 52.9,
+    "defects": []
+   },
+   "delta": {
+    "class": 0,
+    "history": 0,
+    "origins": 2
+   },
+   "worse": []
+  },
+  {
+   "company": "Novartis",
+   "status": "IMPROVED",
+   "old": {
+    "company": "Novartis",
+    "category": "TEN/international (20-F)",
+    "final_class": "DECISION_GRADE_READING",
+    "history_level": "B",
+    "core_s": 34.2,
+    "independent_origins": 1,
+    "defects": []
+   },
+   "new": {
+    "final_class": "DECISION_GRADE_READING",
+    "history_level": "B",
+    "independent_origins": 7,
+    "core_s": 63.6,
+    "defects": []
+   },
+   "delta": {
+    "class": 0,
+    "history": 0,
+    "origins": 6
+   },
+   "worse": []
+  },
+  {
+   "company": "Obsidian Security",
+   "status": "IMPROVED",
+   "old": {
+    "company": "Obsidian Security",
+    "category": "ASI25/SECURITY",
+    "final_class": "INSUFFICIENT_EVIDENCE_HANDLED_CORRECTLY",
+    "history_level": "C",
+    "core_s": 52.8,
+    "independent_origins": 0,
+    "defects": []
+   },
+   "new": {
+    "final_class": "DECISION_GRADE_READING",
+    "history_level": "B",
+    "independent_origins": 2,
+    "core_s": 81.7,
+    "defects": []
+   },
+   "delta": {
+    "class": 1,
+    "history": 1,
+    "origins": 2
+   },
+   "worse": []
+  },
+  {
+   "company": "Okta",
+   "status": "UNCHANGED",
+   "old": {
+    "company": "Okta",
+    "category": "ASI25/IDENTITY",
+    "final_class": "DEFENSIBLE_ABSTENTION",
+    "history_level": "A",
+    "core_s": 49.9,
+    "independent_origins": 0,
+    "defects": []
+   },
+   "new": {
+    "final_class": "DEFENSIBLE_ABSTENTION",
+    "history_level": "A",
+    "independent_origins": 0,
+    "core_s": 45.4,
+    "defects": []
+   },
+   "delta": {
+    "class": 0,
+    "history": 0,
+    "origins": 0
+   },
+   "worse": []
+  },
+  {
+   "company": "Old Dominion Freight Line",
+   "status": "UNCHANGED",
+   "old": {
+    "company": "Old Dominion Freight Line",
+    "category": "TEN/transportation",
+    "final_class": "DEFENSIBLE_ABSTENTION",
+    "history_level": "A",
+    "core_s": 34.2,
+    "independent_origins": 0,
+    "defects": []
+   },
+   "new": {
+    "final_class": "DEFENSIBLE_ABSTENTION",
+    "history_level": "A",
+    "independent_origins": 0,
+    "core_s": 65.9,
+    "defects": []
+   },
+   "delta": {
+    "class": 0,
+    "history": 0,
+    "origins": 0
+   },
+   "worse": []
+  },
+  {
+   "company": "OneTrust",
+   "status": "IMPROVED",
+   "old": {
+    "company": "OneTrust",
+    "category": "NEXT40/DATA_AI_INFRA",
+    "final_class": "DECISION_GRADE_READING",
+    "history_level": "C",
+    "core_s": 28.4,
+    "independent_origins": 1,
+    "defects": []
+   },
+   "new": {
+    "final_class": "DECISION_GRADE_READING",
+    "history_level": "B",
+    "independent_origins": 3,
+    "core_s": 45.1,
+    "defects": []
+   },
+   "delta": {
+    "class": 0,
+    "history": 1,
+    "origins": 2
+   },
+   "worse": []
+  },
+  {
+   "company": "Prewave",
+   "status": "UNCHANGED",
+   "old": {
+    "company": "Prewave",
+    "category": "NEXT40/EXTERNAL_INTEL",
+    "final_class": "INSUFFICIENT_EVIDENCE_HANDLED_CORRECTLY",
+    "history_level": "C",
+    "core_s": 20.7,
+    "independent_origins": 0,
+    "defects": []
+   },
+   "new": {
+    "final_class": "INSUFFICIENT_EVIDENCE_HANDLED_CORRECTLY",
+    "history_level": "C",
+    "independent_origins": 0,
+    "core_s": 49.6,
+    "defects": []
+   },
+   "delta": {
+    "class": 0,
+    "history": 0,
+    "origins": 0
+   },
+   "worse": []
+  },
+  {
+   "company": "Procore",
+   "status": "UNCHANGED",
+   "old": {
+    "company": "Procore",
+    "category": "ASI25/VERTICAL_OPS",
+    "final_class": "DEFENSIBLE_ABSTENTION",
+    "history_level": "A",
+    "core_s": 57.8,
+    "independent_origins": 0,
+    "defects": []
+   },
+   "new": {
+    "final_class": "DEFENSIBLE_ABSTENTION",
+    "history_level": "A",
+    "independent_origins": 0,
+    "core_s": 45.2,
+    "defects": []
+   },
+   "delta": {
+    "class": 0,
+    "history": 0,
+    "origins": 0
+   },
+   "worse": []
+  },
+  {
+   "company": "Protiviti",
+   "status": "IMPROVED",
+   "old": {
+    "company": "Protiviti",
+    "category": "NEXT40/CONSULTING",
+    "final_class": "DECISION_GRADE_READING",
+    "history_level": "C",
+    "core_s": 28.7,
+    "independent_origins": 1,
+    "defects": []
+   },
+   "new": {
+    "final_class": "DECISION_GRADE_READING",
+    "history_level": "B",
+    "independent_origins": 3,
+    "core_s": 62.8,
+    "defects": []
+   },
+   "delta": {
+    "class": 0,
+    "history": 1,
+    "origins": 2
+   },
+   "worse": []
+  },
+  {
+   "company": "Recorded Future",
+   "status": "IMPROVED",
+   "old": {
+    "company": "Recorded Future",
+    "category": "NEXT40/EXTERNAL_INTEL",
+    "final_class": "DECISION_GRADE_READING",
+    "history_level": "C",
+    "core_s": 50.7,
+    "independent_origins": 1,
+    "defects": []
+   },
+   "new": {
+    "final_class": "DECISION_GRADE_READING",
+    "history_level": "B",
+    "independent_origins": 3,
+    "core_s": 66.4,
+    "defects": []
+   },
+   "delta": {
+    "class": 0,
+    "history": 1,
+    "origins": 2
+   },
+   "worse": []
+  },
+  {
+   "company": "Rubrik",
+   "status": "REGRESSED",
+   "old": {
+    "company": "Rubrik",
+    "category": "NEXT40/DATA_SECURITY",
+    "final_class": "DECISION_GRADE_READING",
+    "history_level": "A",
+    "core_s": 44.7,
+    "independent_origins": 1,
+    "defects": []
+   },
+   "new": {
+    "final_class": "RETRIEVAL_LIMITATION_HANDLED_CORRECTLY",
+    "history_level": "?",
+    "independent_origins": 0,
+    "core_s": 49.6,
+    "defects": [
+     "PRODUCT_DEFECT:HISTORY_REWIND: level=? simulator=False no_chart=False",
+     "PRODUCT_DEFECT:PROFILE_CONSISTENCY: a surface names a different company: ['",
+     "PRODUCT_DEFECT:ROLE_VIEWS: CEO and Strategy render identically on a run wit"
+    ]
+   },
+   "delta": {
+    "class": -1,
+    "history": -3,
+    "origins": -1
+   },
+   "worse": [
+    "class",
+    "history",
+    "origins",
+    "product_defect"
+   ]
+  },
+  {
+   "company": "SLB",
+   "status": "UNCHANGED",
+   "old": {
+    "company": "SLB",
+    "category": "TEN/energy services",
+    "final_class": "DEFENSIBLE_ABSTENTION",
+    "history_level": "A",
+    "core_s": 37.8,
+    "independent_origins": 0,
+    "defects": []
+   },
+   "new": {
+    "final_class": "DEFENSIBLE_ABSTENTION",
+    "history_level": "A",
+    "independent_origins": 0,
+    "core_s": 71.7,
+    "defects": []
+   },
+   "delta": {
+    "class": 0,
+    "history": 0,
+    "origins": 0
+   },
+   "worse": []
+  },
+  {
+   "company": "Samsara",
+   "status": "REGRESSED",
+   "old": {
+    "company": "Samsara",
+    "category": "NEXT40/SUPPLY_CHAIN",
+    "final_class": "DECISION_GRADE_READING",
+    "history_level": "A",
+    "core_s": 41.0,
+    "independent_origins": 1,
+    "defects": []
+   },
+   "new": {
+    "final_class": "DEFENSIBLE_ABSTENTION",
+    "history_level": "A",
+    "independent_origins": 0,
+    "core_s": 62.1,
+    "defects": []
+   },
+   "delta": {
+    "class": -1,
+    "history": 0,
+    "origins": -1
+   },
+   "worse": [
+    "class",
+    "origins"
+   ]
+  },
+  {
+   "company": "ServiceTitan",
+   "status": "UNCHANGED",
+   "old": {
+    "company": "ServiceTitan",
+    "category": "ASI25/VERTICAL_OPS",
+    "final_class": "DEFENSIBLE_ABSTENTION",
+    "history_level": "A",
+    "core_s": 46.0,
+    "independent_origins": 0,
+    "defects": []
+   },
+   "new": {
+    "final_class": "DEFENSIBLE_ABSTENTION",
+    "history_level": "A",
+    "independent_origins": 0,
+    "core_s": 62.2,
+    "defects": []
+   },
+   "delta": {
+    "class": 0,
+    "history": 0,
+    "origins": 0
+   },
+   "worse": []
+  },
+  {
+   "company": "SnapLogic",
+   "status": "IMPROVED",
+   "old": {
+    "company": "SnapLogic",
+    "category": "NEXT40/AUTOMATION",
+    "final_class": "DEFENSIBLE_ABSTENTION",
+    "history_level": "B",
+    "core_s": 66.4,
+    "independent_origins": 0,
+    "defects": []
+   },
+   "new": {
+    "final_class": "DECISION_GRADE_READING",
+    "history_level": "B",
+    "independent_origins": 3,
+    "core_s": 46.0,
+    "defects": []
+   },
+   "delta": {
+    "class": 1,
+    "history": 0,
+    "origins": 3
+   },
+   "worse": []
+  },
+  {
+   "company": "Snyk",
+   "status": "IMPROVED",
+   "old": {
+    "company": "Snyk",
+    "category": "ASI25/DEV_SUPPLY_CHAIN",
+    "final_class": "DECISION_GRADE_READING",
+    "history_level": "B",
+    "core_s": 67.1,
+    "independent_origins": 1,
+    "defects": []
+   },
+   "new": {
+    "final_class": "DECISION_GRADE_READING",
+    "history_level": "B",
+    "independent_origins": 3,
+    "core_s": 67.4,
+    "defects": []
+   },
+   "delta": {
+    "class": 0,
+    "history": 0,
+    "origins": 2
+   },
+   "worse": []
+  },
+  {
+   "company": "Sprouts Farmers Market",
+   "status": "UNCHANGED",
+   "old": {
+    "company": "Sprouts Farmers Market",
+    "category": "TEN/small-cap / sparse",
+    "final_class": "DECISION_GRADE_READING",
+    "history_level": "A",
+    "core_s": 38.0,
+    "independent_origins": 1,
+    "defects": []
+   },
+   "new": {
+    "final_class": "DECISION_GRADE_READING",
+    "history_level": "A",
+    "independent_origins": 1,
+    "core_s": 55.2,
+    "defects": []
+   },
+   "delta": {
+    "class": 0,
+    "history": 0,
+    "origins": 0
+   },
+   "worse": []
+  },
+  {
+   "company": "Starburst",
+   "status": "IMPROVED",
+   "old": {
+    "company": "Starburst",
+    "category": "NEXT40/DATA_AI_INFRA",
+    "final_class": "DECISION_GRADE_READING",
+    "history_level": "C",
+    "core_s": 40.6,
+    "independent_origins": 1,
+    "defects": []
+   },
+   "new": {
+    "final_class": "DECISION_GRADE_READING",
+    "history_level": "B",
+    "independent_origins": 2,
+    "core_s": 57.2,
+    "defects": []
+   },
+   "delta": {
+    "class": 0,
+    "history": 1,
+    "origins": 1
+   },
+   "worse": []
+  },
+  {
+   "company": "Synopsys",
+   "status": "IMPROVED",
+   "old": {
+    "company": "Synopsys",
+    "category": "TEN/technology / EDA",
+    "final_class": "DECISION_GRADE_READING",
+    "history_level": "A",
+    "core_s": 37.1,
+    "independent_origins": 1,
+    "defects": []
+   },
+   "new": {
+    "final_class": "DECISION_GRADE_READING",
+    "history_level": "A",
+    "independent_origins": 3,
+    "core_s": 53.0,
+    "defects": []
+   },
+   "delta": {
+    "class": 0,
+    "history": 0,
+    "origins": 2
+   },
+   "worse": []
+  },
+  {
+   "company": "T-Mobile US",
+   "status": "UNCHANGED",
+   "old": {
+    "company": "T-Mobile US",
+    "category": "TEN/communications",
+    "final_class": "DEFENSIBLE_ABSTENTION",
+    "history_level": "A",
+    "core_s": 38.2,
+    "independent_origins": 0,
+    "defects": []
+   },
+   "new": {
+    "final_class": "DEFENSIBLE_ABSTENTION",
+    "history_level": "A",
+    "independent_origins": 0,
+    "core_s": 58.3,
+    "defects": []
+   },
+   "delta": {
+    "class": 0,
+    "history": 0,
+    "origins": 0
+   },
+   "worse": []
+  },
+  {
+   "company": "ThoughtSpot",
+   "status": "UNCHANGED",
+   "old": {
+    "company": "ThoughtSpot",
+    "category": "NEXT40/ANALYTICS",
+    "final_class": "DECISION_GRADE_READING",
+    "history_level": "B",
+    "core_s": 24.9,
+    "independent_origins": 1,
+    "defects": []
+   },
+   "new": {
+    "final_class": "DECISION_GRADE_READING",
+    "history_level": "B",
+    "independent_origins": 1,
+    "core_s": 52.9,
+    "defects": []
+   },
+   "delta": {
+    "class": 0,
+    "history": 0,
+    "origins": 0
+   },
+   "worse": []
+  },
+  {
+   "company": "Vanta",
+   "status": "IMPROVED",
+   "old": {
+    "company": "Vanta",
+    "category": "ASI25/SECURITY",
+    "final_class": "RETRIEVAL_LIMITATION_HANDLED_CORRECTLY",
+    "history_level": "?",
+    "core_s": 79.6,
+    "independent_origins": 0,
+    "defects": [
+     "HISTORY_REWIND: level=? simulator=False no_chart=False",
+     "PROFILE_CONSISTENCY: a surface names a different company: ['intro:This analysis could not be completed', 'full:This analysis could not be completed']",
+     "ROLE_VIEWS: CEO and Strategy render identically on a run with a decision"
+    ]
+   },
+   "new": {
+    "final_class": "INSUFFICIENT_EVIDENCE_HANDLED_CORRECTLY",
+    "history_level": "C",
+    "independent_origins": 0,
+    "core_s": 49.0,
+    "defects": []
+   },
+   "delta": {
+    "class": 0,
+    "history": 1,
+    "origins": 0
+   },
+   "worse": []
+  },
+  {
+   "company": "Verkada",
+   "status": "IMPROVED",
+   "old": {
+    "company": "Verkada",
+    "category": "ASI25/PHYSICAL_SECURITY",
+    "final_class": "DECISION_GRADE_READING",
+    "history_level": "C",
+    "core_s": 60.9,
+    "independent_origins": 1,
+    "defects": []
+   },
+   "new": {
+    "final_class": "DECISION_GRADE_READING",
+    "history_level": "B",
+    "independent_origins": 3,
+    "core_s": 70.1,
+    "defects": []
+   },
+   "delta": {
+    "class": 0,
+    "history": 1,
+    "origins": 2
+   },
+   "worse": []
+  },
+  {
+   "company": "Veza",
+   "status": "IMPROVED",
+   "old": {
+    "company": "Veza",
+    "category": "ASI25/IDENTITY",
+    "final_class": "DEFENSIBLE_ABSTENTION",
+    "history_level": "B",
+    "core_s": 40.5,
+    "independent_origins": 0,
+    "defects": []
+   },
+   "new": {
+    "final_class": "DECISION_GRADE_READING",
+    "history_level": "B",
+    "independent_origins": 3,
+    "core_s": 54.0,
+    "defects": []
+   },
+   "delta": {
+    "class": 1,
+    "history": 0,
+    "origins": 3
+   },
+   "worse": []
+  },
+  {
+   "company": "West Monroe",
+   "status": "IMPROVED",
+   "old": {
+    "company": "West Monroe",
+    "category": "NEXT40/CONSULTING",
+    "final_class": "INSUFFICIENT_EVIDENCE_HANDLED_CORRECTLY",
+    "history_level": "C",
+    "core_s": 69.8,
+    "independent_origins": 0,
+    "defects": []
+   },
+   "new": {
+    "final_class": "DECISION_GRADE_READING",
+    "history_level": "B",
+    "independent_origins": 2,
+    "core_s": 62.3,
+    "defects": []
+   },
+   "delta": {
+    "class": 1,
+    "history": 1,
+    "origins": 2
+   },
+   "worse": []
+  },
+  {
+   "company": "Workato",
+   "status": "IMPROVED",
+   "old": {
+    "company": "Workato",
+    "category": "NEXT40/AUTOMATION",
+    "final_class": "DECISION_GRADE_READING",
+    "history_level": "C",
+    "core_s": 53.2,
+    "independent_origins": 1,
+    "defects": []
+   },
+   "new": {
+    "final_class": "DECISION_GRADE_READING",
+    "history_level": "B",
+    "independent_origins": 3,
+    "core_s": 57.3,
+    "defects": []
+   },
+   "delta": {
+    "class": 0,
+    "history": 1,
+    "origins": 2
+   },
+   "worse": []
+  },
+  {
+   "company": "o9 Solutions",
+   "status": "IMPROVED",
+   "old": {
+    "company": "o9 Solutions",
+    "category": "NEXT40/PLANNING",
+    "final_class": "DEFENSIBLE_ABSTENTION",
+    "history_level": "B",
+    "core_s": 32.8,
+    "independent_origins": 0,
+    "defects": []
+   },
+   "new": {
+    "final_class": "DECISION_GRADE_READING",
+    "history_level": "B",
+    "independent_origins": 1,
+    "core_s": 41.5,
+    "defects": []
+   },
+   "delta": {
+    "class": 1,
+    "history": 0,
+    "origins": 1
+   },
+   "worse": []
+  },
+  {
+   "company": "project44",
+   "status": "UNCHANGED",
+   "old": {
+    "company": "project44",
+    "category": "NEXT40/SUPPLY_CHAIN",
+    "final_class": "DEFENSIBLE_ABSTENTION",
+    "history_level": "B",
+    "core_s": 36.5,
+    "independent_origins": 0,
+    "defects": []
+   },
+   "new": {
+    "final_class": "DEFENSIBLE_ABSTENTION",
+    "history_level": "B",
+    "independent_origins": 0,
+    "core_s": 53.7,
+    "defects": []
+   },
+   "delta": {
+    "class": 0,
+    "history": 0,
+    "origins": 0
+   },
+   "worse": []
+  }
+ ]
+}

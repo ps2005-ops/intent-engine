@@ -1,0 +1,2319 @@
+{
+ "summary": {
+  "compared": 95,
+  "IMPROVED": 60,
+  "UNCHANGED": 29,
+  "REGRESSED": 6,
+  "new_decision_grade": 68,
+  "old_decision_grade": 55,
+  "new_core_max": 85.9
+ },
+ "companies": [
+  {
+   "company": "AHEAD",
+   "status": "IMPROVED",
+   "old": {
+    "final_class": "INSUFFICIENT_EVIDENCE_HANDLED_CORRECTLY",
+    "history_level": "C",
+    "independent_origins": 0,
+    "core_s": 24.3,
+    "defects": []
+   },
+   "new": {
+    "final_class": "DECISION_GRADE_READING",
+    "history_level": "C",
+    "independent_origins": 1,
+    "core_s": 24.3,
+    "defects": []
+   },
+   "delta": {
+    "class": 1,
+    "history": 0,
+    "origins": 1
+   },
+   "worse": []
+  },
+  {
+   "company": "Acceldata",
+   "status": "IMPROVED",
+   "old": {
+    "final_class": "INSUFFICIENT_EVIDENCE_HANDLED_CORRECTLY",
+    "history_level": "C",
+    "independent_origins": 0,
+    "core_s": 36.3,
+    "defects": []
+   },
+   "new": {
+    "final_class": "DECISION_GRADE_READING",
+    "history_level": "C",
+    "independent_origins": 1,
+    "core_s": 54.0,
+    "defects": []
+   },
+   "delta": {
+    "class": 1,
+    "history": 0,
+    "origins": 1
+   },
+   "worse": []
+  },
+  {
+   "company": "Acumatica",
+   "status": "IMPROVED",
+   "old": {
+    "final_class": "DECISION_GRADE_READING",
+    "history_level": "B",
+    "independent_origins": 1,
+    "core_s": 28.6,
+    "defects": []
+   },
+   "new": {
+    "final_class": "DECISION_GRADE_READING",
+    "history_level": "B",
+    "independent_origins": 3,
+    "core_s": 24.8,
+    "defects": []
+   },
+   "delta": {
+    "class": 0,
+    "history": 0,
+    "origins": 2
+   },
+   "worse": []
+  },
+  {
+   "company": "Aleph",
+   "status": "IMPROVED",
+   "old": {
+    "final_class": "DECISION_GRADE_READING",
+    "history_level": "C",
+    "independent_origins": 1,
+    "core_s": 41.4,
+    "defects": []
+   },
+   "new": {
+    "final_class": "DECISION_GRADE_READING",
+    "history_level": "B",
+    "independent_origins": 3,
+    "core_s": 62.3,
+    "defects": []
+   },
+   "delta": {
+    "class": 0,
+    "history": 1,
+    "origins": 2
+   },
+   "worse": []
+  },
+  {
+   "company": "Altana",
+   "status": "IMPROVED",
+   "old": {
+    "final_class": "DECISION_GRADE_READING",
+    "history_level": "C",
+    "independent_origins": 1,
+    "core_s": 32.5,
+    "defects": []
+   },
+   "new": {
+    "final_class": "DECISION_GRADE_READING",
+    "history_level": "C",
+    "independent_origins": 2,
+    "core_s": 57.1,
+    "defects": []
+   },
+   "delta": {
+    "class": 0,
+    "history": 0,
+    "origins": 1
+   },
+   "worse": []
+  },
+  {
+   "company": "Anaplan",
+   "status": "IMPROVED",
+   "old": {
+    "final_class": "DECISION_GRADE_READING",
+    "history_level": "C",
+    "independent_origins": 1,
+    "core_s": 44.9,
+    "defects": []
+   },
+   "new": {
+    "final_class": "DECISION_GRADE_READING",
+    "history_level": "B",
+    "independent_origins": 3,
+    "core_s": 70.3,
+    "defects": []
+   },
+   "delta": {
+    "class": 0,
+    "history": 1,
+    "origins": 2
+   },
+   "worse": []
+  },
+  {
+   "company": "Anomalo",
+   "status": "IMPROVED",
+   "old": {
+    "final_class": "DECISION_GRADE_READING",
+    "history_level": "B",
+    "independent_origins": 1,
+    "core_s": 32.6,
+    "defects": []
+   },
+   "new": {
+    "final_class": "DECISION_GRADE_READING",
+    "history_level": "B",
+    "independent_origins": 2,
+    "core_s": 58.1,
+    "defects": []
+   },
+   "delta": {
+    "class": 0,
+    "history": 0,
+    "origins": 1
+   },
+   "worse": []
+  },
+  {
+   "company": "Arango",
+   "status": "UNCHANGED",
+   "old": {
+    "final_class": "DEFENSIBLE_ABSTENTION",
+    "history_level": "B",
+    "independent_origins": 0,
+    "core_s": 32.3,
+    "defects": []
+   },
+   "new": {
+    "final_class": "DEFENSIBLE_ABSTENTION",
+    "history_level": "B",
+    "independent_origins": 0,
+    "core_s": 44.8,
+    "defects": []
+   },
+   "delta": {
+    "class": 0,
+    "history": 0,
+    "origins": 0
+   },
+   "worse": []
+  },
+  {
+   "company": "Assent",
+   "status": "UNCHANGED",
+   "old": {
+    "final_class": "DECISION_GRADE_READING",
+    "history_level": "B",
+    "independent_origins": 2,
+    "core_s": 36.3,
+    "defects": []
+   },
+   "new": {
+    "final_class": "DECISION_GRADE_READING",
+    "history_level": "B",
+    "independent_origins": 2,
+    "core_s": 28.4,
+    "defects": []
+   },
+   "delta": {
+    "class": 0,
+    "history": 0,
+    "origins": 0
+   },
+   "worse": []
+  },
+  {
+   "company": "Ataccama",
+   "status": "UNCHANGED",
+   "old": {
+    "final_class": "DECISION_GRADE_READING",
+    "history_level": "B",
+    "independent_origins": 1,
+    "core_s": 36.6,
+    "defects": []
+   },
+   "new": {
+    "final_class": "DECISION_GRADE_READING",
+    "history_level": "B",
+    "independent_origins": 1,
+    "core_s": 65.6,
+    "defects": []
+   },
+   "delta": {
+    "class": 0,
+    "history": 0,
+    "origins": 0
+   },
+   "worse": []
+  },
+  {
+   "company": "Auvik",
+   "status": "IMPROVED",
+   "old": {
+    "final_class": "DECISION_GRADE_READING",
+    "history_level": "B",
+    "independent_origins": 1,
+    "core_s": 16.2,
+    "defects": []
+   },
+   "new": {
+    "final_class": "DECISION_GRADE_READING",
+    "history_level": "B",
+    "independent_origins": 2,
+    "core_s": 57.3,
+    "defects": []
+   },
+   "delta": {
+    "class": 0,
+    "history": 0,
+    "origins": 1
+   },
+   "worse": []
+  },
+  {
+   "company": "BILL",
+   "status": "REGRESSED",
+   "old": {
+    "final_class": "DECISION_GRADE_READING",
+    "history_level": "A",
+    "independent_origins": 1,
+    "core_s": 24.8,
+    "defects": []
+   },
+   "new": {
+    "final_class": "DEFENSIBLE_ABSTENTION",
+    "history_level": "A",
+    "independent_origins": 0,
+    "core_s": 46.9,
+    "defects": []
+   },
+   "delta": {
+    "class": -1,
+    "history": 0,
+    "origins": -1
+   },
+   "worse": [
+    "class",
+    "origins"
+   ]
+  },
+  {
+   "company": "Barracuda",
+   "status": "IMPROVED",
+   "old": {
+    "final_class": "DECISION_GRADE_READING",
+    "history_level": "B",
+    "independent_origins": 1,
+    "core_s": 45.4,
+    "defects": []
+   },
+   "new": {
+    "final_class": "DECISION_GRADE_READING",
+    "history_level": "B",
+    "independent_origins": 3,
+    "core_s": 85.9,
+    "defects": []
+   },
+   "delta": {
+    "class": 0,
+    "history": 0,
+    "origins": 2
+   },
+   "worse": []
+  },
+  {
+   "company": "Benchmark Gensuite",
+   "status": "UNCHANGED",
+   "old": {
+    "final_class": "DEFENSIBLE_ABSTENTION",
+    "history_level": "B",
+    "independent_origins": 0,
+    "core_s": 24.5,
+    "defects": []
+   },
+   "new": {
+    "final_class": "DEFENSIBLE_ABSTENTION",
+    "history_level": "B",
+    "independent_origins": 0,
+    "core_s": 43.2,
+    "defects": []
+   },
+   "delta": {
+    "class": 0,
+    "history": 0,
+    "origins": 0
+   },
+   "worse": []
+  },
+  {
+   "company": "BlackLine",
+   "status": "REGRESSED",
+   "old": {
+    "final_class": "DECISION_GRADE_READING",
+    "history_level": "A",
+    "independent_origins": 1,
+    "core_s": 40.5,
+    "defects": []
+   },
+   "new": {
+    "final_class": "DEFENSIBLE_ABSTENTION",
+    "history_level": "A",
+    "independent_origins": 0,
+    "core_s": 72.7,
+    "defects": []
+   },
+   "delta": {
+    "class": -1,
+    "history": 0,
+    "origins": -1
+   },
+   "worse": [
+    "class",
+    "origins"
+   ]
+  },
+  {
+   "company": "Blackpoint Cyber",
+   "status": "IMPROVED",
+   "old": {
+    "final_class": "DECISION_GRADE_READING",
+    "history_level": "B",
+    "independent_origins": 1,
+    "core_s": 24.8,
+    "defects": []
+   },
+   "new": {
+    "final_class": "DECISION_GRADE_READING",
+    "history_level": "B",
+    "independent_origins": 3,
+    "core_s": 49.4,
+    "defects": []
+   },
+   "delta": {
+    "class": 0,
+    "history": 0,
+    "origins": 2
+   },
+   "worse": []
+  },
+  {
+   "company": "Brex",
+   "status": "IMPROVED",
+   "old": {
+    "final_class": "DECISION_GRADE_READING",
+    "history_level": "C",
+    "independent_origins": 1,
+    "core_s": 41.0,
+    "defects": []
+   },
+   "new": {
+    "final_class": "DECISION_GRADE_READING",
+    "history_level": "B",
+    "independent_origins": 3,
+    "core_s": 61.8,
+    "defects": []
+   },
+   "delta": {
+    "class": 0,
+    "history": 1,
+    "origins": 2
+   },
+   "worse": []
+  },
+  {
+   "company": "CDW",
+   "status": "UNCHANGED",
+   "old": {
+    "final_class": "DEFENSIBLE_ABSTENTION",
+    "history_level": "A",
+    "independent_origins": 0,
+    "core_s": 48.6,
+    "defects": []
+   },
+   "new": {
+    "final_class": "DEFENSIBLE_ABSTENTION",
+    "history_level": "A",
+    "independent_origins": 0,
+    "core_s": 74.8,
+    "defects": []
+   },
+   "delta": {
+    "class": 0,
+    "history": 0,
+    "origins": 0
+   },
+   "worse": []
+  },
+  {
+   "company": "CData",
+   "status": "IMPROVED",
+   "old": {
+    "final_class": "INSUFFICIENT_EVIDENCE_HANDLED_CORRECTLY",
+    "history_level": "C",
+    "independent_origins": 0,
+    "core_s": 33.5,
+    "defects": []
+   },
+   "new": {
+    "final_class": "DECISION_GRADE_READING",
+    "history_level": "B",
+    "independent_origins": 2,
+    "core_s": 57.1,
+    "defects": []
+   },
+   "delta": {
+    "class": 1,
+    "history": 1,
+    "origins": 2
+   },
+   "worse": []
+  },
+  {
+   "company": "Centage",
+   "status": "UNCHANGED",
+   "old": {
+    "final_class": "INSUFFICIENT_EVIDENCE_HANDLED_CORRECTLY",
+    "history_level": "C",
+    "independent_origins": 0,
+    "core_s": 28.8,
+    "defects": []
+   },
+   "new": {
+    "final_class": "INSUFFICIENT_EVIDENCE_HANDLED_CORRECTLY",
+    "history_level": "C",
+    "independent_origins": 0,
+    "core_s": 79.2,
+    "defects": []
+   },
+   "delta": {
+    "class": 0,
+    "history": 0,
+    "origins": 0
+   },
+   "worse": []
+  },
+  {
+   "company": "Chronosphere",
+   "status": "IMPROVED",
+   "old": {
+    "final_class": "DECISION_GRADE_READING",
+    "history_level": "B",
+    "independent_origins": 2,
+    "core_s": 28.4,
+    "defects": []
+   },
+   "new": {
+    "final_class": "DECISION_GRADE_READING",
+    "history_level": "B",
+    "independent_origins": 3,
+    "core_s": 66.1,
+    "defects": []
+   },
+   "delta": {
+    "class": 0,
+    "history": 0,
+    "origins": 1
+   },
+   "worse": []
+  },
+  {
+   "company": "ConnectWise",
+   "status": "IMPROVED",
+   "old": {
+    "final_class": "INSUFFICIENT_EVIDENCE_HANDLED_CORRECTLY",
+    "history_level": "C",
+    "independent_origins": 0,
+    "core_s": 32.3,
+    "defects": []
+   },
+   "new": {
+    "final_class": "DECISION_GRADE_READING",
+    "history_level": "B",
+    "independent_origins": 3,
+    "core_s": 56.5,
+    "defects": []
+   },
+   "delta": {
+    "class": 1,
+    "history": 1,
+    "origins": 3
+   },
+   "worse": []
+  },
+  {
+   "company": "Cority",
+   "status": "UNCHANGED",
+   "old": {
+    "final_class": "DEFENSIBLE_ABSTENTION",
+    "history_level": "B",
+    "independent_origins": 0,
+    "core_s": 29.0,
+    "defects": []
+   },
+   "new": {
+    "final_class": "DEFENSIBLE_ABSTENTION",
+    "history_level": "B",
+    "independent_origins": 0,
+    "core_s": 28.3,
+    "defects": []
+   },
+   "delta": {
+    "class": 0,
+    "history": 0,
+    "origins": 0
+   },
+   "worse": []
+  },
+  {
+   "company": "CrateDB",
+   "status": "UNCHANGED",
+   "old": {
+    "final_class": "INSUFFICIENT_EVIDENCE_HANDLED_CORRECTLY",
+    "history_level": "C",
+    "independent_origins": 0,
+    "core_s": 20.2,
+    "defects": []
+   },
+   "new": {
+    "final_class": "INSUFFICIENT_EVIDENCE_HANDLED_CORRECTLY",
+    "history_level": "C",
+    "independent_origins": 0,
+    "core_s": 64.0,
+    "defects": []
+   },
+   "delta": {
+    "class": 0,
+    "history": 0,
+    "origins": 0
+   },
+   "worse": []
+  },
+  {
+   "company": "Cube",
+   "status": "UNCHANGED",
+   "old": {
+    "final_class": "INSUFFICIENT_EVIDENCE_HANDLED_CORRECTLY",
+    "history_level": "C",
+    "independent_origins": 0,
+    "core_s": 28.5,
+    "defects": []
+   },
+   "new": {
+    "final_class": "INSUFFICIENT_EVIDENCE_HANDLED_CORRECTLY",
+    "history_level": "C",
+    "independent_origins": 0,
+    "core_s": 44.6,
+    "defects": []
+   },
+   "delta": {
+    "class": 0,
+    "history": 0,
+    "origins": 0
+   },
+   "worse": []
+  },
+  {
+   "company": "Datarails",
+   "status": "IMPROVED",
+   "old": {
+    "final_class": "DECISION_GRADE_READING",
+    "history_level": "B",
+    "independent_origins": 1,
+    "core_s": 53.5,
+    "defects": []
+   },
+   "new": {
+    "final_class": "DECISION_GRADE_READING",
+    "history_level": "B",
+    "independent_origins": 2,
+    "core_s": 78.7,
+    "defects": []
+   },
+   "delta": {
+    "class": 0,
+    "history": 0,
+    "origins": 1
+   },
+   "worse": []
+  },
+  {
+   "company": "Datto",
+   "status": "IMPROVED",
+   "old": {
+    "final_class": "DEFENSIBLE_ABSTENTION",
+    "history_level": "B",
+    "independent_origins": 0,
+    "core_s": 28.3,
+    "defects": []
+   },
+   "new": {
+    "final_class": "DECISION_GRADE_READING",
+    "history_level": "B",
+    "independent_origins": 2,
+    "core_s": 65.9,
+    "defects": []
+   },
+   "delta": {
+    "class": 1,
+    "history": 0,
+    "origins": 2
+   },
+   "worse": []
+  },
+  {
+   "company": "Dayforce",
+   "status": "IMPROVED",
+   "old": {
+    "final_class": "INSUFFICIENT_EVIDENCE_HANDLED_CORRECTLY",
+    "history_level": "C",
+    "independent_origins": 0,
+    "core_s": 32.3,
+    "defects": []
+   },
+   "new": {
+    "final_class": "DECISION_GRADE_READING",
+    "history_level": "B",
+    "independent_origins": 2,
+    "core_s": 61.5,
+    "defects": []
+   },
+   "delta": {
+    "class": 1,
+    "history": 1,
+    "origins": 2
+   },
+   "worse": []
+  },
+  {
+   "company": "Deel",
+   "status": "IMPROVED",
+   "old": {
+    "final_class": "INSUFFICIENT_EVIDENCE_HANDLED_CORRECTLY",
+    "history_level": "C",
+    "independent_origins": 0,
+    "core_s": 28.3,
+    "defects": []
+   },
+   "new": {
+    "final_class": "DECISION_GRADE_READING",
+    "history_level": "B",
+    "independent_origins": 2,
+    "core_s": 42.7,
+    "defects": []
+   },
+   "delta": {
+    "class": 1,
+    "history": 1,
+    "origins": 2
+   },
+   "worse": []
+  },
+  {
+   "company": "Dun & Bradstreet",
+   "status": "IMPROVED",
+   "old": {
+    "final_class": "INSUFFICIENT_EVIDENCE_HANDLED_CORRECTLY",
+    "history_level": "C",
+    "independent_origins": 0,
+    "core_s": 40.9,
+    "defects": []
+   },
+   "new": {
+    "final_class": "DECISION_GRADE_READING",
+    "history_level": "B",
+    "independent_origins": 2,
+    "core_s": 28.6,
+    "defects": []
+   },
+   "delta": {
+    "class": 1,
+    "history": 1,
+    "origins": 2
+   },
+   "worse": []
+  },
+  {
+   "company": "EcoVadis",
+   "status": "UNCHANGED",
+   "old": {
+    "final_class": "DEFENSIBLE_ABSTENTION",
+    "history_level": "B",
+    "independent_origins": 0,
+    "core_s": 20.3,
+    "defects": []
+   },
+   "new": {
+    "final_class": "DEFENSIBLE_ABSTENTION",
+    "history_level": "B",
+    "independent_origins": 0,
+    "core_s": 41.3,
+    "defects": []
+   },
+   "delta": {
+    "class": 0,
+    "history": 0,
+    "origins": 0
+   },
+   "worse": []
+  },
+  {
+   "company": "Enverus",
+   "status": "UNCHANGED",
+   "old": {
+    "final_class": "INSUFFICIENT_EVIDENCE_HANDLED_CORRECTLY",
+    "history_level": "C",
+    "independent_origins": 0,
+    "core_s": 20.3,
+    "defects": []
+   },
+   "new": {
+    "final_class": "INSUFFICIENT_EVIDENCE_HANDLED_CORRECTLY",
+    "history_level": "C",
+    "independent_origins": 0,
+    "core_s": 53.0,
+    "defects": []
+   },
+   "delta": {
+    "class": 0,
+    "history": 0,
+    "origins": 0
+   },
+   "worse": []
+  },
+  {
+   "company": "Epicor",
+   "status": "IMPROVED",
+   "old": {
+    "final_class": "DECISION_GRADE_READING",
+    "history_level": "C",
+    "independent_origins": 1,
+    "core_s": 44.4,
+    "defects": []
+   },
+   "new": {
+    "final_class": "DECISION_GRADE_READING",
+    "history_level": "B",
+    "independent_origins": 3,
+    "core_s": 20.4,
+    "defects": []
+   },
+   "delta": {
+    "class": 0,
+    "history": 1,
+    "origins": 2
+   },
+   "worse": []
+  },
+  {
+   "company": "Everstream Analytics",
+   "status": "IMPROVED",
+   "old": {
+    "final_class": "DEFENSIBLE_ABSTENTION",
+    "history_level": "B",
+    "independent_origins": 0,
+    "core_s": 16.2,
+    "defects": []
+   },
+   "new": {
+    "final_class": "DECISION_GRADE_READING",
+    "history_level": "B",
+    "independent_origins": 1,
+    "core_s": 40.4,
+    "defects": []
+   },
+   "delta": {
+    "class": 1,
+    "history": 0,
+    "origins": 1
+   },
+   "worse": []
+  },
+  {
+   "company": "Exiger",
+   "status": "IMPROVED",
+   "old": {
+    "final_class": "DECISION_GRADE_READING",
+    "history_level": "B",
+    "independent_origins": 1,
+    "core_s": 20.2,
+    "defects": []
+   },
+   "new": {
+    "final_class": "DECISION_GRADE_READING",
+    "history_level": "B",
+    "independent_origins": 2,
+    "core_s": 57.3,
+    "defects": []
+   },
+   "delta": {
+    "class": 0,
+    "history": 0,
+    "origins": 1
+   },
+   "worse": []
+  },
+  {
+   "company": "FactSet",
+   "status": "REGRESSED",
+   "old": {
+    "final_class": "DECISION_GRADE_READING",
+    "history_level": "A",
+    "independent_origins": 1,
+    "core_s": 32.4,
+    "defects": []
+   },
+   "new": {
+    "final_class": "DEFENSIBLE_ABSTENTION",
+    "history_level": "A",
+    "independent_origins": 0,
+    "core_s": 69.8,
+    "defects": []
+   },
+   "delta": {
+    "class": -1,
+    "history": 0,
+    "origins": -1
+   },
+   "worse": [
+    "class",
+    "origins"
+   ]
+  },
+  {
+   "company": "FloQast",
+   "status": "IMPROVED",
+   "old": {
+    "final_class": "DECISION_GRADE_READING",
+    "history_level": "C",
+    "independent_origins": 1,
+    "core_s": 37.0,
+    "defects": []
+   },
+   "new": {
+    "final_class": "DECISION_GRADE_READING",
+    "history_level": "B",
+    "independent_origins": 3,
+    "core_s": 57.8,
+    "defects": []
+   },
+   "delta": {
+    "class": 0,
+    "history": 1,
+    "origins": 2
+   },
+   "worse": []
+  },
+  {
+   "company": "Gusto",
+   "status": "UNCHANGED",
+   "old": {
+    "final_class": "DECISION_GRADE_READING",
+    "history_level": "B",
+    "independent_origins": 4,
+    "core_s": 32.8,
+    "defects": []
+   },
+   "new": {
+    "final_class": "DECISION_GRADE_READING",
+    "history_level": "B",
+    "independent_origins": 4,
+    "core_s": 55.2,
+    "defects": []
+   },
+   "delta": {
+    "class": 0,
+    "history": 0,
+    "origins": 0
+   },
+   "worse": []
+  },
+  {
+   "company": "Hammerspace",
+   "status": "IMPROVED",
+   "old": {
+    "final_class": "DECISION_GRADE_READING",
+    "history_level": "B",
+    "independent_origins": 1,
+    "core_s": 24.4,
+    "defects": []
+   },
+   "new": {
+    "final_class": "DECISION_GRADE_READING",
+    "history_level": "B",
+    "independent_origins": 2,
+    "core_s": 12.3,
+    "defects": []
+   },
+   "delta": {
+    "class": 0,
+    "history": 0,
+    "origins": 1
+   },
+   "worse": []
+  },
+  {
+   "company": "IFS",
+   "status": "IMPROVED",
+   "old": {
+    "final_class": "DECISION_GRADE_READING",
+    "history_level": "C",
+    "independent_origins": 1,
+    "core_s": 56.9,
+    "defects": []
+   },
+   "new": {
+    "final_class": "DECISION_GRADE_READING",
+    "history_level": "C",
+    "independent_origins": 2,
+    "core_s": 57.3,
+    "defects": []
+   },
+   "delta": {
+    "class": 0,
+    "history": 0,
+    "origins": 1
+   },
+   "worse": []
+  },
+  {
+   "company": "Immuta",
+   "status": "IMPROVED",
+   "old": {
+    "final_class": "DECISION_GRADE_READING",
+    "history_level": "B",
+    "independent_origins": 1,
+    "core_s": 37.0,
+    "defects": []
+   },
+   "new": {
+    "final_class": "DECISION_GRADE_READING",
+    "history_level": "B",
+    "independent_origins": 2,
+    "core_s": 49.7,
+    "defects": []
+   },
+   "delta": {
+    "class": 0,
+    "history": 0,
+    "origins": 1
+   },
+   "worse": []
+  },
+  {
+   "company": "Informatica",
+   "status": "IMPROVED",
+   "old": {
+    "final_class": "DECISION_GRADE_READING",
+    "history_level": "B",
+    "independent_origins": 1,
+    "core_s": 24.1,
+    "defects": []
+   },
+   "new": {
+    "final_class": "DECISION_GRADE_READING",
+    "history_level": "B",
+    "independent_origins": 3,
+    "core_s": 75.3,
+    "defects": []
+   },
+   "delta": {
+    "class": 0,
+    "history": 0,
+    "origins": 2
+   },
+   "worse": []
+  },
+  {
+   "company": "Interos",
+   "status": "IMPROVED",
+   "old": {
+    "final_class": "DECISION_GRADE_READING",
+    "history_level": "C",
+    "independent_origins": 1,
+    "core_s": 12.2,
+    "defects": []
+   },
+   "new": {
+    "final_class": "DECISION_GRADE_READING",
+    "history_level": "B",
+    "independent_origins": 2,
+    "core_s": 24.2,
+    "defects": []
+   },
+   "delta": {
+    "class": 0,
+    "history": 1,
+    "origins": 1
+   },
+   "worse": []
+  },
+  {
+   "company": "Jupiter Intelligence",
+   "status": "IMPROVED",
+   "old": {
+    "final_class": "INSUFFICIENT_EVIDENCE_HANDLED_CORRECTLY",
+    "history_level": "C",
+    "independent_origins": 0,
+    "core_s": 24.2,
+    "defects": []
+   },
+   "new": {
+    "final_class": "DECISION_GRADE_READING",
+    "history_level": "C",
+    "independent_origins": 1,
+    "core_s": 49.4,
+    "defects": []
+   },
+   "delta": {
+    "class": 1,
+    "history": 0,
+    "origins": 1
+   },
+   "worse": []
+  },
+  {
+   "company": "KX",
+   "status": "IMPROVED",
+   "old": {
+    "final_class": "DEFENSIBLE_ABSTENTION",
+    "history_level": "B",
+    "independent_origins": 0,
+    "core_s": 36.7,
+    "defects": []
+   },
+   "new": {
+    "final_class": "DECISION_GRADE_READING",
+    "history_level": "B",
+    "independent_origins": 1,
+    "core_s": 36.9,
+    "defects": []
+   },
+   "delta": {
+    "class": 1,
+    "history": 0,
+    "origins": 1
+   },
+   "worse": []
+  },
+  {
+   "company": "Kaseya",
+   "status": "IMPROVED",
+   "old": {
+    "final_class": "DECISION_GRADE_READING",
+    "history_level": "B",
+    "independent_origins": 1,
+    "core_s": 28.2,
+    "defects": []
+   },
+   "new": {
+    "final_class": "DECISION_GRADE_READING",
+    "history_level": "B",
+    "independent_origins": 2,
+    "core_s": 69.8,
+    "defects": []
+   },
+   "delta": {
+    "class": 0,
+    "history": 0,
+    "origins": 1
+   },
+   "worse": []
+  },
+  {
+   "company": "Keboola",
+   "status": "UNCHANGED",
+   "old": {
+    "final_class": "DEFENSIBLE_ABSTENTION",
+    "history_level": "B",
+    "independent_origins": 0,
+    "core_s": 29.2,
+    "defects": []
+   },
+   "new": {
+    "final_class": "DEFENSIBLE_ABSTENTION",
+    "history_level": "B",
+    "independent_origins": 0,
+    "core_s": 49.0,
+    "defects": []
+   },
+   "delta": {
+    "class": 0,
+    "history": 0,
+    "origins": 0
+   },
+   "worse": []
+  },
+  {
+   "company": "Kharon",
+   "status": "UNCHANGED",
+   "old": {
+    "final_class": "INSUFFICIENT_EVIDENCE_HANDLED_CORRECTLY",
+    "history_level": "C",
+    "independent_origins": 0,
+    "core_s": 36.8,
+    "defects": []
+   },
+   "new": {
+    "final_class": "INSUFFICIENT_EVIDENCE_HANDLED_CORRECTLY",
+    "history_level": "C",
+    "independent_origins": 0,
+    "core_s": 53.8,
+    "defects": []
+   },
+   "delta": {
+    "class": 0,
+    "history": 0,
+    "origins": 0
+   },
+   "worse": []
+  },
+  {
+   "company": "Lansweeper",
+   "status": "UNCHANGED",
+   "old": {
+    "final_class": "DECISION_GRADE_READING",
+    "history_level": "B",
+    "independent_origins": 4,
+    "core_s": 32.4,
+    "defects": []
+   },
+   "new": {
+    "final_class": "DECISION_GRADE_READING",
+    "history_level": "B",
+    "independent_origins": 4,
+    "core_s": 50.1,
+    "defects": []
+   },
+   "delta": {
+    "class": 0,
+    "history": 0,
+    "origins": 0
+   },
+   "worse": []
+  },
+  {
+   "company": "MSCI",
+   "status": "UNCHANGED",
+   "old": {
+    "final_class": "DEFENSIBLE_ABSTENTION",
+    "history_level": "A",
+    "independent_origins": 0,
+    "core_s": 32.6,
+    "defects": []
+   },
+   "new": {
+    "final_class": "DEFENSIBLE_ABSTENTION",
+    "history_level": "A",
+    "independent_origins": 0,
+    "core_s": 70.0,
+    "defects": []
+   },
+   "delta": {
+    "class": 0,
+    "history": 0,
+    "origins": 0
+   },
+   "worse": []
+  },
+  {
+   "company": "Matillion",
+   "status": "IMPROVED",
+   "old": {
+    "final_class": "DECISION_GRADE_READING",
+    "history_level": "C",
+    "independent_origins": 1,
+    "core_s": 20.5,
+    "defects": []
+   },
+   "new": {
+    "final_class": "DECISION_GRADE_READING",
+    "history_level": "B",
+    "independent_origins": 2,
+    "core_s": 65.6,
+    "defects": []
+   },
+   "delta": {
+    "class": 0,
+    "history": 1,
+    "origins": 1
+   },
+   "worse": []
+  },
+  {
+   "company": "Moody's",
+   "status": "UNCHANGED",
+   "old": {
+    "final_class": "DEFENSIBLE_ABSTENTION",
+    "history_level": "A",
+    "independent_origins": 0,
+    "core_s": 33.1,
+    "defects": []
+   },
+   "new": {
+    "final_class": "DEFENSIBLE_ABSTENTION",
+    "history_level": "A",
+    "independent_origins": 0,
+    "core_s": 61.5,
+    "defects": []
+   },
+   "delta": {
+    "class": 0,
+    "history": 0,
+    "origins": 0
+   },
+   "worse": []
+  },
+  {
+   "company": "Morningstar",
+   "status": "REGRESSED",
+   "old": {
+    "final_class": "DECISION_GRADE_READING",
+    "history_level": "A",
+    "independent_origins": 1,
+    "core_s": 32.7,
+    "defects": []
+   },
+   "new": {
+    "final_class": "DEFENSIBLE_ABSTENTION",
+    "history_level": "A",
+    "independent_origins": 0,
+    "core_s": 57.8,
+    "defects": []
+   },
+   "delta": {
+    "class": -1,
+    "history": 0,
+    "origins": -1
+   },
+   "worse": [
+    "class",
+    "origins"
+   ]
+  },
+  {
+   "company": "N-able",
+   "status": "REGRESSED",
+   "old": {
+    "final_class": "DECISION_GRADE_READING",
+    "history_level": "A",
+    "independent_origins": 1,
+    "core_s": 28.2,
+    "defects": []
+   },
+   "new": {
+    "final_class": "DEFENSIBLE_ABSTENTION",
+    "history_level": "A",
+    "independent_origins": 0,
+    "core_s": 50.4,
+    "defects": []
+   },
+   "delta": {
+    "class": -1,
+    "history": 0,
+    "origins": -1
+   },
+   "worse": [
+    "class",
+    "origins"
+   ]
+  },
+  {
+   "company": "Neo4j",
+   "status": "IMPROVED",
+   "old": {
+    "final_class": "DECISION_GRADE_READING",
+    "history_level": "B",
+    "independent_origins": 1,
+    "core_s": 28.5,
+    "defects": []
+   },
+   "new": {
+    "final_class": "DECISION_GRADE_READING",
+    "history_level": "B",
+    "independent_origins": 3,
+    "core_s": 28.7,
+    "defects": []
+   },
+   "delta": {
+    "class": 0,
+    "history": 0,
+    "origins": 2
+   },
+   "worse": []
+  },
+  {
+   "company": "Pax8",
+   "status": "IMPROVED",
+   "old": {
+    "final_class": "DEFENSIBLE_ABSTENTION",
+    "history_level": "B",
+    "independent_origins": 0,
+    "core_s": 41.0,
+    "defects": []
+   },
+   "new": {
+    "final_class": "DECISION_GRADE_READING",
+    "history_level": "B",
+    "independent_origins": 2,
+    "core_s": 53.6,
+    "defects": []
+   },
+   "delta": {
+    "class": 1,
+    "history": 0,
+    "origins": 2
+   },
+   "worse": []
+  },
+  {
+   "company": "Paycor",
+   "status": "IMPROVED",
+   "old": {
+    "final_class": "DECISION_GRADE_READING",
+    "history_level": "B",
+    "independent_origins": 1,
+    "core_s": 28.5,
+    "defects": []
+   },
+   "new": {
+    "final_class": "DECISION_GRADE_READING",
+    "history_level": "B",
+    "independent_origins": 2,
+    "core_s": 62.5,
+    "defects": []
+   },
+   "delta": {
+    "class": 0,
+    "history": 0,
+    "origins": 1
+   },
+   "worse": []
+  },
+  {
+   "company": "Pellera Technologies",
+   "status": "UNCHANGED",
+   "old": {
+    "final_class": "DECISION_GRADE_READING",
+    "history_level": "B",
+    "independent_origins": 1,
+    "core_s": 12.2,
+    "defects": []
+   },
+   "new": {
+    "final_class": "DECISION_GRADE_READING",
+    "history_level": "B",
+    "independent_origins": 1,
+    "core_s": 28.9,
+    "defects": []
+   },
+   "delta": {
+    "class": 0,
+    "history": 0,
+    "origins": 0
+   },
+   "worse": []
+  },
+  {
+   "company": "Persefoni",
+   "status": "IMPROVED",
+   "old": {
+    "final_class": "INSUFFICIENT_EVIDENCE_HANDLED_CORRECTLY",
+    "history_level": "C",
+    "independent_origins": 0,
+    "core_s": 24.3,
+    "defects": []
+   },
+   "new": {
+    "final_class": "DECISION_GRADE_READING",
+    "history_level": "C",
+    "independent_origins": 1,
+    "core_s": 75.7,
+    "defects": []
+   },
+   "delta": {
+    "class": 1,
+    "history": 0,
+    "origins": 1
+   },
+   "worse": []
+  },
+  {
+   "company": "Pigment",
+   "status": "IMPROVED",
+   "old": {
+    "final_class": "DECISION_GRADE_READING",
+    "history_level": "C",
+    "independent_origins": 1,
+    "core_s": 28.2,
+    "defects": []
+   },
+   "new": {
+    "final_class": "DECISION_GRADE_READING",
+    "history_level": "B",
+    "independent_origins": 2,
+    "core_s": 49.1,
+    "defects": []
+   },
+   "delta": {
+    "class": 0,
+    "history": 1,
+    "origins": 1
+   },
+   "worse": []
+  },
+  {
+   "company": "Planful",
+   "status": "IMPROVED",
+   "old": {
+    "final_class": "INSUFFICIENT_EVIDENCE_HANDLED_CORRECTLY",
+    "history_level": "C",
+    "independent_origins": 0,
+    "core_s": 16.1,
+    "defects": []
+   },
+   "new": {
+    "final_class": "DEFENSIBLE_ABSTENTION",
+    "history_level": "B",
+    "independent_origins": 0,
+    "core_s": 61.8,
+    "defects": []
+   },
+   "delta": {
+    "class": 0,
+    "history": 1,
+    "origins": 0
+   },
+   "worse": []
+  },
+  {
+   "company": "Plex",
+   "status": "UNCHANGED",
+   "old": {
+    "final_class": "RETRIEVAL_LIMITATION_HANDLED_CORRECTLY",
+    "history_level": "?",
+    "independent_origins": 0,
+    "core_s": 20.2,
+    "defects": [
+     "PRODUCT_DEFECT:HISTORY_REWIND: level=? simulator=False no_chart=False",
+     "PRODUCT_DEFECT:PROFILE_CONSISTENCY: a surface names a different company: ['",
+     "PRODUCT_DEFECT:ROLE_VIEWS: CEO and Strategy render identically on a run wit"
+    ]
+   },
+   "new": {
+    "final_class": "RETRIEVAL_LIMITATION_HANDLED_CORRECTLY",
+    "history_level": "?",
+    "independent_origins": 0,
+    "core_s": 28.4,
+    "defects": [
+     "PRODUCT_DEFECT:HISTORY_REWIND: level=? simulator=False no_chart=False",
+     "PRODUCT_DEFECT:PROFILE_CONSISTENCY: a surface names a different company: ['",
+     "PRODUCT_DEFECT:ROLE_VIEWS: CEO and Strategy render identically on a run wit"
+    ]
+   },
+   "delta": {
+    "class": 0,
+    "history": 0,
+    "origins": 0
+   },
+   "worse": []
+  },
+  {
+   "company": "Precisely",
+   "status": "IMPROVED",
+   "old": {
+    "final_class": "DECISION_GRADE_READING",
+    "history_level": "B",
+    "independent_origins": 1,
+    "core_s": 64.9,
+    "defects": []
+   },
+   "new": {
+    "final_class": "DECISION_GRADE_READING",
+    "history_level": "B",
+    "independent_origins": 2,
+    "core_s": 73.7,
+    "defects": []
+   },
+   "delta": {
+    "class": 0,
+    "history": 0,
+    "origins": 1
+   },
+   "worse": []
+  },
+  {
+   "company": "Presidio",
+   "status": "IMPROVED",
+   "old": {
+    "final_class": "DECISION_GRADE_READING",
+    "history_level": "B",
+    "independent_origins": 1,
+    "core_s": 28.7,
+    "defects": []
+   },
+   "new": {
+    "final_class": "DECISION_GRADE_READING",
+    "history_level": "B",
+    "independent_origins": 2,
+    "core_s": 83.7,
+    "defects": []
+   },
+   "delta": {
+    "class": 0,
+    "history": 0,
+    "origins": 1
+   },
+   "worse": []
+  },
+  {
+   "company": "Privacera",
+   "status": "UNCHANGED",
+   "old": {
+    "final_class": "DECISION_GRADE_READING",
+    "history_level": "C",
+    "independent_origins": 1,
+    "core_s": 32.2,
+    "defects": []
+   },
+   "new": {
+    "final_class": "DECISION_GRADE_READING",
+    "history_level": "C",
+    "independent_origins": 1,
+    "core_s": 46.2,
+    "defects": []
+   },
+   "delta": {
+    "class": 0,
+    "history": 0,
+    "origins": 0
+   },
+   "worse": []
+  },
+  {
+   "company": "QAD",
+   "status": "IMPROVED",
+   "old": {
+    "final_class": "INSUFFICIENT_EVIDENCE_HANDLED_CORRECTLY",
+    "history_level": "C",
+    "independent_origins": 0,
+    "core_s": 40.5,
+    "defects": []
+   },
+   "new": {
+    "final_class": "DECISION_GRADE_READING",
+    "history_level": "C",
+    "independent_origins": 1,
+    "core_s": 24.8,
+    "defects": []
+   },
+   "delta": {
+    "class": 1,
+    "history": 0,
+    "origins": 1
+   },
+   "worse": []
+  },
+  {
+   "company": "Qlik",
+   "status": "IMPROVED",
+   "old": {
+    "final_class": "INSUFFICIENT_EVIDENCE_HANDLED_CORRECTLY",
+    "history_level": "C",
+    "independent_origins": 0,
+    "core_s": 36.9,
+    "defects": []
+   },
+   "new": {
+    "final_class": "DECISION_GRADE_READING",
+    "history_level": "B",
+    "independent_origins": 2,
+    "core_s": 58.1,
+    "defects": []
+   },
+   "delta": {
+    "class": 1,
+    "history": 1,
+    "origins": 2
+   },
+   "worse": []
+  },
+  {
+   "company": "Rackspace Technology",
+   "status": "UNCHANGED",
+   "old": {
+    "final_class": "DEFENSIBLE_ABSTENTION",
+    "history_level": "A",
+    "independent_origins": 0,
+    "core_s": 49.8,
+    "defects": []
+   },
+   "new": {
+    "final_class": "DEFENSIBLE_ABSTENTION",
+    "history_level": "A",
+    "independent_origins": 0,
+    "core_s": 49.0,
+    "defects": []
+   },
+   "delta": {
+    "class": 0,
+    "history": 0,
+    "origins": 0
+   },
+   "worse": []
+  },
+  {
+   "company": "Ramp",
+   "status": "IMPROVED",
+   "old": {
+    "final_class": "DECISION_GRADE_READING",
+    "history_level": "C",
+    "independent_origins": 1,
+    "core_s": 24.2,
+    "defects": []
+   },
+   "new": {
+    "final_class": "DECISION_GRADE_READING",
+    "history_level": "B",
+    "independent_origins": 3,
+    "core_s": 69.8,
+    "defects": []
+   },
+   "delta": {
+    "class": 0,
+    "history": 1,
+    "origins": 2
+   },
+   "worse": []
+  },
+  {
+   "company": "ReliaQuest",
+   "status": "IMPROVED",
+   "old": {
+    "final_class": "DECISION_GRADE_READING",
+    "history_level": "B",
+    "independent_origins": 1,
+    "core_s": 12.1,
+    "defects": []
+   },
+   "new": {
+    "final_class": "DECISION_GRADE_READING",
+    "history_level": "B",
+    "independent_origins": 4,
+    "core_s": 50.0,
+    "defects": []
+   },
+   "delta": {
+    "class": 0,
+    "history": 0,
+    "origins": 3
+   },
+   "worse": []
+  },
+  {
+   "company": "Reltio",
+   "status": "UNCHANGED",
+   "old": {
+    "final_class": "DECISION_GRADE_READING",
+    "history_level": "B",
+    "independent_origins": 1,
+    "core_s": 20.3,
+    "defects": []
+   },
+   "new": {
+    "final_class": "DECISION_GRADE_READING",
+    "history_level": "B",
+    "independent_origins": 1,
+    "core_s": 36.4,
+    "defects": []
+   },
+   "delta": {
+    "class": 0,
+    "history": 0,
+    "origins": 0
+   },
+   "worse": []
+  },
+  {
+   "company": "Resilinc",
+   "status": "UNCHANGED",
+   "old": {
+    "final_class": "DEFENSIBLE_ABSTENTION",
+    "history_level": "B",
+    "independent_origins": 0,
+    "core_s": 25.1,
+    "defects": []
+   },
+   "new": {
+    "final_class": "DEFENSIBLE_ABSTENTION",
+    "history_level": "B",
+    "independent_origins": 0,
+    "core_s": 41.7,
+    "defects": []
+   },
+   "delta": {
+    "class": 0,
+    "history": 0,
+    "origins": 0
+   },
+   "worse": []
+  },
+  {
+   "company": "Rippling",
+   "status": "IMPROVED",
+   "old": {
+    "final_class": "INSUFFICIENT_EVIDENCE_HANDLED_CORRECTLY",
+    "history_level": "C",
+    "independent_origins": 0,
+    "core_s": 20.1,
+    "defects": []
+   },
+   "new": {
+    "final_class": "DECISION_GRADE_READING",
+    "history_level": "B",
+    "independent_origins": 1,
+    "core_s": 62.7,
+    "defects": []
+   },
+   "delta": {
+    "class": 1,
+    "history": 1,
+    "origins": 1
+   },
+   "worse": []
+  },
+  {
+   "company": "Rystad Energy",
+   "status": "IMPROVED",
+   "old": {
+    "final_class": "DECISION_GRADE_READING",
+    "history_level": "B",
+    "independent_origins": 1,
+    "core_s": 28.2,
+    "defects": []
+   },
+   "new": {
+    "final_class": "DECISION_GRADE_READING",
+    "history_level": "B",
+    "independent_origins": 2,
+    "core_s": 69.8,
+    "defects": []
+   },
+   "delta": {
+    "class": 0,
+    "history": 0,
+    "origins": 1
+   },
+   "worse": []
+  },
+  {
+   "company": "S&P Global",
+   "status": "UNCHANGED",
+   "old": {
+    "final_class": "DEFENSIBLE_ABSTENTION",
+    "history_level": "A",
+    "independent_origins": 0,
+    "core_s": 28.7,
+    "defects": []
+   },
+   "new": {
+    "final_class": "DEFENSIBLE_ABSTENTION",
+    "history_level": "A",
+    "independent_origins": 0,
+    "core_s": 45.0,
+    "defects": []
+   },
+   "delta": {
+    "class": 0,
+    "history": 0,
+    "origins": 0
+   },
+   "worse": []
+  },
+  {
+   "company": "Sayari",
+   "status": "UNCHANGED",
+   "old": {
+    "final_class": "DEFENSIBLE_ABSTENTION",
+    "history_level": "B",
+    "independent_origins": 0,
+    "core_s": 28.2,
+    "defects": []
+   },
+   "new": {
+    "final_class": "DEFENSIBLE_ABSTENTION",
+    "history_level": "B",
+    "independent_origins": 0,
+    "core_s": 61.8,
+    "defects": []
+   },
+   "delta": {
+    "class": 0,
+    "history": 0,
+    "origins": 0
+   },
+   "worse": []
+  },
+  {
+   "company": "Securiti",
+   "status": "IMPROVED",
+   "old": {
+    "final_class": "DECISION_GRADE_READING",
+    "history_level": "B",
+    "independent_origins": 1,
+    "core_s": 41.1,
+    "defects": []
+   },
+   "new": {
+    "final_class": "DECISION_GRADE_READING",
+    "history_level": "B",
+    "independent_origins": 3,
+    "core_s": 65.8,
+    "defects": []
+   },
+   "delta": {
+    "class": 0,
+    "history": 0,
+    "origins": 2
+   },
+   "worse": []
+  },
+  {
+   "company": "Sherweb",
+   "status": "IMPROVED",
+   "old": {
+    "final_class": "INSUFFICIENT_EVIDENCE_HANDLED_CORRECTLY",
+    "history_level": "C",
+    "independent_origins": 0,
+    "core_s": 20.2,
+    "defects": []
+   },
+   "new": {
+    "final_class": "DEFENSIBLE_ABSTENTION",
+    "history_level": "B",
+    "independent_origins": 0,
+    "core_s": 48.7,
+    "defects": []
+   },
+   "delta": {
+    "class": 0,
+    "history": 1,
+    "origins": 0
+   },
+   "worse": []
+  },
+  {
+   "company": "SingleStore",
+   "status": "IMPROVED",
+   "old": {
+    "final_class": "DEFENSIBLE_ABSTENTION",
+    "history_level": "B",
+    "independent_origins": 0,
+    "core_s": 32.6,
+    "defects": []
+   },
+   "new": {
+    "final_class": "DECISION_GRADE_READING",
+    "history_level": "B",
+    "independent_origins": 3,
+    "core_s": 80.8,
+    "defects": []
+   },
+   "delta": {
+    "class": 1,
+    "history": 0,
+    "origins": 3
+   },
+   "worse": []
+  },
+  {
+   "company": "Soda",
+   "status": "IMPROVED",
+   "old": {
+    "final_class": "DECISION_GRADE_READING",
+    "history_level": "B",
+    "independent_origins": 1,
+    "core_s": 32.7,
+    "defects": []
+   },
+   "new": {
+    "final_class": "DECISION_GRADE_READING",
+    "history_level": "B",
+    "independent_origins": 2,
+    "core_s": 61.5,
+    "defects": []
+   },
+   "delta": {
+    "class": 0,
+    "history": 0,
+    "origins": 1
+   },
+   "worse": []
+  },
+  {
+   "company": "Softchoice",
+   "status": "IMPROVED",
+   "old": {
+    "final_class": "DECISION_GRADE_READING",
+    "history_level": "B",
+    "independent_origins": 2,
+    "core_s": 28.5,
+    "defects": []
+   },
+   "new": {
+    "final_class": "DECISION_GRADE_READING",
+    "history_level": "B",
+    "independent_origins": 3,
+    "core_s": 84.2,
+    "defects": []
+   },
+   "delta": {
+    "class": 0,
+    "history": 0,
+    "origins": 1
+   },
+   "worse": []
+  },
+  {
+   "company": "Swimlane",
+   "status": "IMPROVED",
+   "old": {
+    "final_class": "DEFENSIBLE_ABSTENTION",
+    "history_level": "B",
+    "independent_origins": 0,
+    "core_s": 37.3,
+    "defects": []
+   },
+   "new": {
+    "final_class": "DECISION_GRADE_READING",
+    "history_level": "B",
+    "independent_origins": 3,
+    "core_s": 74.6,
+    "defects": []
+   },
+   "delta": {
+    "class": 1,
+    "history": 0,
+    "origins": 3
+   },
+   "worse": []
+  },
+  {
+   "company": "Tanium",
+   "status": "IMPROVED",
+   "old": {
+    "final_class": "DECISION_GRADE_READING",
+    "history_level": "B",
+    "independent_origins": 1,
+    "core_s": 36.3,
+    "defects": []
+   },
+   "new": {
+    "final_class": "DECISION_GRADE_READING",
+    "history_level": "B",
+    "independent_origins": 3,
+    "core_s": 46.1,
+    "defects": []
+   },
+   "delta": {
+    "class": 0,
+    "history": 0,
+    "origins": 2
+   },
+   "worse": []
+  },
+  {
+   "company": "TigerGraph",
+   "status": "UNCHANGED",
+   "old": {
+    "final_class": "DECISION_GRADE_READING",
+    "history_level": "B",
+    "independent_origins": 1,
+    "core_s": 32.4,
+    "defects": []
+   },
+   "new": {
+    "final_class": "DECISION_GRADE_READING",
+    "history_level": "B",
+    "independent_origins": 1,
+    "core_s": 63.2,
+    "defects": []
+   },
+   "delta": {
+    "class": 0,
+    "history": 0,
+    "origins": 0
+   },
+   "worse": []
+  },
+  {
+   "company": "Tines",
+   "status": "IMPROVED",
+   "old": {
+    "final_class": "DECISION_GRADE_READING",
+    "history_level": "C",
+    "independent_origins": 1,
+    "core_s": 28.2,
+    "defects": []
+   },
+   "new": {
+    "final_class": "DECISION_GRADE_READING",
+    "history_level": "B",
+    "independent_origins": 2,
+    "core_s": 70.3,
+    "defects": []
+   },
+   "delta": {
+    "class": 0,
+    "history": 1,
+    "origins": 1
+   },
+   "worse": []
+  },
+  {
+   "company": "Torq",
+   "status": "REGRESSED",
+   "old": {
+    "final_class": "DECISION_GRADE_READING",
+    "history_level": "B",
+    "independent_origins": 1,
+    "core_s": 28.4,
+    "defects": []
+   },
+   "new": {
+    "final_class": "DEFENSIBLE_ABSTENTION",
+    "history_level": "B",
+    "independent_origins": 0,
+    "core_s": 45.8,
+    "defects": []
+   },
+   "delta": {
+    "class": -1,
+    "history": 0,
+    "origins": -1
+   },
+   "worse": [
+    "class",
+    "origins"
+   ]
+  },
+  {
+   "company": "Trace3",
+   "status": "UNCHANGED",
+   "old": {
+    "final_class": "DECISION_GRADE_READING",
+    "history_level": "C",
+    "independent_origins": 1,
+    "core_s": 32.3,
+    "defects": []
+   },
+   "new": {
+    "final_class": "DECISION_GRADE_READING",
+    "history_level": "C",
+    "independent_origins": 1,
+    "core_s": 25.0,
+    "defects": []
+   },
+   "delta": {
+    "class": 0,
+    "history": 0,
+    "origins": 0
+   },
+   "worse": []
+  },
+  {
+   "company": "Vena",
+   "status": "IMPROVED",
+   "old": {
+    "final_class": "DECISION_GRADE_READING",
+    "history_level": "B",
+    "independent_origins": 1,
+    "core_s": 20.2,
+    "defects": []
+   },
+   "new": {
+    "final_class": "DECISION_GRADE_READING",
+    "history_level": "B",
+    "independent_origins": 3,
+    "core_s": 48.8,
+    "defects": []
+   },
+   "delta": {
+    "class": 0,
+    "history": 0,
+    "origins": 2
+   },
+   "worse": []
+  },
+  {
+   "company": "Verisk",
+   "status": "UNCHANGED",
+   "old": {
+    "final_class": "DEFENSIBLE_ABSTENTION",
+    "history_level": "A",
+    "independent_origins": 0,
+    "core_s": 45.0,
+    "defects": []
+   },
+   "new": {
+    "final_class": "DEFENSIBLE_ABSTENTION",
+    "history_level": "A",
+    "independent_origins": 0,
+    "core_s": 62.8,
+    "defects": []
+   },
+   "delta": {
+    "class": 0,
+    "history": 0,
+    "origins": 0
+   },
+   "worse": []
+  },
+  {
+   "company": "WEKA",
+   "status": "IMPROVED",
+   "old": {
+    "final_class": "DECISION_GRADE_READING",
+    "history_level": "B",
+    "independent_origins": 1,
+    "core_s": 24.1,
+    "defects": []
+   },
+   "new": {
+    "final_class": "DECISION_GRADE_READING",
+    "history_level": "B",
+    "independent_origins": 2,
+    "core_s": 44.6,
+    "defects": []
+   },
+   "delta": {
+    "class": 0,
+    "history": 0,
+    "origins": 1
+   },
+   "worse": []
+  },
+  {
+   "company": "Watershed",
+   "status": "IMPROVED",
+   "old": {
+    "final_class": "INSUFFICIENT_EVIDENCE_HANDLED_CORRECTLY",
+    "history_level": "C",
+    "independent_origins": 0,
+    "core_s": 58.4,
+    "defects": []
+   },
+   "new": {
+    "final_class": "DECISION_GRADE_READING",
+    "history_level": "B",
+    "independent_origins": 2,
+    "core_s": 82.6,
+    "defects": []
+   },
+   "delta": {
+    "class": 1,
+    "history": 1,
+    "origins": 2
+   },
+   "worse": []
+  },
+  {
+   "company": "Wood Mackenzie",
+   "status": "UNCHANGED",
+   "old": {
+    "final_class": "DECISION_GRADE_READING",
+    "history_level": "B",
+    "independent_origins": 2,
+    "core_s": 41.2,
+    "defects": []
+   },
+   "new": {
+    "final_class": "DECISION_GRADE_READING",
+    "history_level": "B",
+    "independent_origins": 2,
+    "core_s": 76.5,
+    "defects": []
+   },
+   "delta": {
+    "class": 0,
+    "history": 0,
+    "origins": 0
+   },
+   "worse": []
+  },
+  {
+   "company": "Workday",
+   "status": "IMPROVED",
+   "old": {
+    "final_class": "DECISION_GRADE_READING",
+    "history_level": "A",
+    "independent_origins": 1,
+    "core_s": 24.6,
+    "defects": []
+   },
+   "new": {
+    "final_class": "DECISION_GRADE_READING",
+    "history_level": "A",
+    "independent_origins": 3,
+    "core_s": 37.0,
+    "defects": []
+   },
+   "delta": {
+    "class": 0,
+    "history": 0,
+    "origins": 2
+   },
+   "worse": []
+  },
+  {
+   "company": "World Wide Technology",
+   "status": "IMPROVED",
+   "old": {
+    "final_class": "DECISION_GRADE_READING",
+    "history_level": "B",
+    "independent_origins": 2,
+    "core_s": 56.7,
+    "defects": []
+   },
+   "new": {
+    "final_class": "DECISION_GRADE_READING",
+    "history_level": "B",
+    "independent_origins": 3,
+    "core_s": 40.5,
+    "defects": []
+   },
+   "delta": {
+    "class": 0,
+    "history": 0,
+    "origins": 1
+   },
+   "worse": []
+  },
+  {
+   "company": "eSentire",
+   "status": "IMPROVED",
+   "old": {
+    "final_class": "DECISION_GRADE_READING",
+    "history_level": "B",
+    "independent_origins": 1,
+    "core_s": 16.4,
+    "defects": []
+   },
+   "new": {
+    "final_class": "DECISION_GRADE_READING",
+    "history_level": "B",
+    "independent_origins": 3,
+    "core_s": 41.0,
+    "defects": []
+   },
+   "delta": {
+    "class": 0,
+    "history": 0,
+    "origins": 2
+   },
+   "worse": []
+  }
+ ]
+}

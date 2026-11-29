@@ -137,8 +137,17 @@ def _passage(document: dict) -> str:
             excerpt = ""
         excerpt = " ".join(excerpt.split())
         if len(excerpt) >= 40:
-            return (trim_to_word(excerpt, MAX_PASSAGE)
-                    if len(excerpt) > MAX_PASSAGE else elide(excerpt))
+            excerpt = (trim_to_word(excerpt, MAX_PASSAGE)
+                       if len(excerpt) > MAX_PASSAGE else elide(excerpt))
+        # IT MUST STAND AS A QUOTATION. MEASURED 2026-11-28 (previous-universe
+        # regression, Emerson Electric): a Watsco 10-K excerpt began "and its
+        # subsidiaries (collectively, Watsco...)" -- the section start dropped
+        # the company name that opened the sentence. `spans.is_quotable` is the
+        # rule every other quoting path uses; an excerpt that fails it falls
+        # through to the page's own description below.
+        from intent_engine.adaptive.spans import is_quotable as _quotable
+        if len(excerpt) >= 40 and _quotable(excerpt):
+            return excerpt
     for key in ("meta_description", "text_content"):
         text = " ".join(str(document.get(key) or "").split())
         # WHAT A BROWSER PRODUCED IS NOT WHAT A PUBLISHER SAID. Coveo's
