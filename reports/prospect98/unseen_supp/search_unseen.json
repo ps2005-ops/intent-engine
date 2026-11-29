@@ -1,0 +1,239 @@
+{
+ "summary": {
+  "note": "original metric: PASS requires the catalog entity id; an unseen company has none, so FAIL by construction"
+ },
+ "rows": [
+  {
+   "prospect_id": 1,
+   "entity_id": "<unregistered>",
+   "typed": "Hex",
+   "split": "SUPPLEMENTAL_UNSEEN",
+   "queries": [
+    {
+     "typed": "Hex",
+     "verdict": "WRONG_FIRST",
+     "top": "Hexcel Corp"
+    },
+    {
+     "typed": "hex",
+     "verdict": "WRONG_FIRST",
+     "top": "Hexcel Corp"
+    },
+    {
+     "typed": "HEX",
+     "verdict": "WRONG_FIRST",
+     "top": "Hexcel Corp"
+    },
+    {
+     "typed": "Hex",
+     "verdict": "WRONG_FIRST",
+     "top": "Hexcel Corp"
+    }
+   ],
+   "search_status": "FAIL"
+  },
+  {
+   "prospect_id": 2,
+   "entity_id": "<unregistered>",
+   "typed": "Hightouch",
+   "split": "SUPPLEMENTAL_UNSEEN",
+   "queries": [
+    {
+     "typed": "High",
+     "verdict": "WRONG_FIRST",
+     "top": "Highspot"
+    },
+    {
+     "typed": "hightouch",
+     "verdict": "EMPTY",
+     "top": null
+    },
+    {
+     "typed": "HIGHTOUCH",
+     "verdict": "EMPTY",
+     "top": null
+    },
+    {
+     "typed": "Hightouch",
+     "verdict": "EMPTY",
+     "top": null
+    }
+   ],
+   "search_status": "FAIL"
+  },
+  {
+   "prospect_id": 3,
+   "entity_id": "<unregistered>",
+   "typed": "Keelvar",
+   "split": "SUPPLEMENTAL_UNSEEN",
+   "queries": [
+    {
+     "typed": "Kee",
+     "verdict": "WRONG_FIRST",
+     "top": "Motive Technologies, Inc."
+    },
+    {
+     "typed": "keelvar",
+     "verdict": "EMPTY",
+     "top": null
+    },
+    {
+     "typed": "KEELVAR",
+     "verdict": "EMPTY",
+     "top": null
+    },
+    {
+     "typed": "Keelvar",
+     "verdict": "EMPTY",
+     "top": null
+    }
+   ],
+   "search_status": "FAIL"
+  },
+  {
+   "prospect_id": 4,
+   "entity_id": "<unregistered>",
+   "typed": "Pactum",
+   "split": "SUPPLEMENTAL_UNSEEN",
+   "queries": [
+    {
+     "typed": "Pac",
+     "verdict": "WRONG_FIRST",
+     "top": "Pacific Airport Group"
+    },
+    {
+     "typed": "pactum",
+     "verdict": "EMPTY",
+     "top": null
+    },
+    {
+     "typed": "PACTUM",
+     "verdict": "EMPTY",
+     "top": null
+    },
+    {
+     "typed": "Pactum",
+     "verdict": "EMPTY",
+     "top": null
+    }
+   ],
+   "search_status": "FAIL"
+  },
+  {
+   "prospect_id": 5,
+   "entity_id": "<unregistered>",
+   "typed": "Tipalti",
+   "split": "SUPPLEMENTAL_UNSEEN",
+   "queries": [
+    {
+     "typed": "Tip",
+     "verdict": "WRONG_FIRST",
+     "top": "Tiptree Inc."
+    },
+    {
+     "typed": "tipalti",
+     "verdict": "EMPTY",
+     "top": null
+    },
+    {
+     "typed": "TIPALTI",
+     "verdict": "EMPTY",
+     "top": null
+    },
+    {
+     "typed": "Tipalti",
+     "verdict": "EMPTY",
+     "top": null
+    }
+   ],
+   "search_status": "FAIL"
+  },
+  {
+   "prospect_id": 6,
+   "entity_id": "<unregistered>",
+   "typed": "Workiva",
+   "split": "SUPPLEMENTAL_UNSEEN",
+   "queries": [
+    {
+     "typed": "Wor",
+     "verdict": "WRONG_FIRST",
+     "top": "Worthington Enterprises, Inc."
+    },
+    {
+     "typed": "workiva",
+     "verdict": "RIGHT_COMPANY_UNREGISTERED",
+     "top": "Workiva Inc"
+    },
+    {
+     "typed": "WORKIVA",
+     "verdict": "RIGHT_COMPANY_UNREGISTERED",
+     "top": "Workiva Inc"
+    },
+    {
+     "typed": "Workiva",
+     "verdict": "RIGHT_COMPANY_UNREGISTERED",
+     "top": "Workiva Inc"
+    }
+   ],
+   "search_status": "FAIL"
+  },
+  {
+   "prospect_id": 7,
+   "entity_id": "<unregistered>",
+   "typed": "Drata",
+   "split": "SUPPLEMENTAL_UNSEEN",
+   "queries": [
+    {
+     "typed": "Dra",
+     "verdict": "WRONG_FIRST",
+     "top": "Dragos, Inc."
+    },
+    {
+     "typed": "drata",
+     "verdict": "EMPTY",
+     "top": null
+    },
+    {
+     "typed": "DRATA",
+     "verdict": "EMPTY",
+     "top": null
+    },
+    {
+     "typed": "Drata",
+     "verdict": "EMPTY",
+     "top": null
+    }
+   ],
+   "search_status": "FAIL"
+  },
+  {
+   "prospect_id": 8,
+   "entity_id": "<unregistered>",
+   "typed": "Thoughtworks",
+   "split": "SUPPLEMENTAL_UNSEEN",
+   "queries": [
+    {
+     "typed": "Though",
+     "verdict": "WRONG_FIRST",
+     "top": "ThoughtSpot, Inc."
+    },
+    {
+     "typed": "thoughtworks",
+     "verdict": "EMPTY",
+     "top": null
+    },
+    {
+     "typed": "THOUGHTWORKS",
+     "verdict": "EMPTY",
+     "top": null
+    },
+    {
+     "typed": "Thoughtworks",
+     "verdict": "EMPTY",
+     "top": null
+    }
+   ],
+   "search_status": "FAIL"
+  }
+ ]
+}

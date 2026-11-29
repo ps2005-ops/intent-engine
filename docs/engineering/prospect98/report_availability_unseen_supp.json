@@ -1,0 +1,427 @@
+{
+ "why_no_deck": {},
+ "companies": {
+  "Hex": {
+   "prospect_id": 1,
+   "run_id": "01M8JD173Y2VQN2MBC4C1MYTCC",
+   "final_class": "INSUFFICIENT_EVIDENCE_HANDLED_CORRECTLY",
+   "may_synthesize": true,
+   "readiness_state": "READY_FOR_FULL_REPORT",
+   "readiness_reason": null,
+   "readiness_inputs": {
+    "dropped_not_ok": 0,
+    "dropped_empty": 0,
+    "dropped_duplicate": 0,
+    "dropped_language": 0,
+    "documents_at_compose": 13,
+    "usable_at_compose": 13,
+    "families_at_compose": [
+     "commercial",
+     "customers",
+     "identity",
+     "independent",
+     "investor",
+     "product",
+     "strategy",
+     "talent"
+    ],
+    "source_ids": [
+     "src-80fdfcd5b161",
+     "src-bc1758c24d2a",
+     "src-88b9a9a90431",
+     "src-75b314aed41f",
+     "src-2d120838c040",
+     "src-aa4ae8fd9064",
+     "src-290f6da4b172",
+     "src-83b09080f6cf",
+     "src-d93ad9aeef1d",
+     "src-dc65e0cfb54a",
+     "src-95a618781477",
+     "src-d14393b38fb7",
+     "src-387d18183b7e"
+    ],
+    "attempt": 1,
+    "language_rejected": [],
+    "dropped_unexplained": 0
+   },
+   "has_report": true,
+   "deep_status": "PENDING",
+   "observation_classes": {
+    "investor_material": 1,
+    "company_owned": 6
+   },
+   "decision_readiness": null,
+   "availability": {
+    "state": "PARTIAL",
+    "has_report": true,
+    "slides_ready": true
+   }
+  },
+  "Hightouch": {
+   "prospect_id": 2,
+   "run_id": "01M8JD208GC10FPEJ53NKG8DHK",
+   "final_class": "DECISION_GRADE_READING",
+   "may_synthesize": true,
+   "readiness_state": "READY_FOR_FULL_REPORT",
+   "readiness_reason": null,
+   "readiness_inputs": {
+    "dropped_not_ok": 0,
+    "dropped_empty": 0,
+    "dropped_duplicate": 0,
+    "dropped_language": 0,
+    "documents_at_compose": 14,
+    "usable_at_compose": 14,
+    "families_at_compose": [
+     "commercial",
+     "customers",
+     "identity",
+     "independent",
+     "product",
+     "strategy",
+     "talent"
+    ],
+    "source_ids": [
+     "src-e3f46324eef5",
+     "src-699685f4fb41",
+     "src-0e48d70810a1",
+     "src-961090a3042c",
+     "src-d48d7e23ae6d",
+     "src-8dd2e2b22b7f",
+     "src-81cbca6c50a0",
+     "src-ca9a9c2e944b",
+     "src-933f076dab6e",
+     "src-13b6de3177c0",
+     "src-b4d7a7ddcd8c",
+     "src-d46791d08053",
+     "src-0e45047a7adf",
+     "src-56656f2cd651"
+    ],
+    "attempt": 1,
+    "language_rejected": [],
+    "dropped_unexplained": 0
+   },
+   "has_report": true,
+   "deep_status": "PENDING",
+   "observation_classes": {
+    "company_owned": 10,
+    "executive_statement": 1,
+    "independent_reporting": 2
+   },
+   "decision_readiness": null,
+   "availability": {
+    "state": "COMPLETE",
+    "has_report": true,
+    "slides_ready": true
+   }
+  },
+  "Keelvar": {
+   "prospect_id": 3,
+   "run_id": "01M8JD2MEY5FC1296XRPR32FSA",
+   "final_class": "INSUFFICIENT_EVIDENCE_HANDLED_CORRECTLY",
+   "may_synthesize": true,
+   "readiness_state": "READY_FOR_FULL_REPORT",
+   "readiness_reason": null,
+   "readiness_inputs": {
+    "dropped_not_ok": 0,
+    "dropped_empty": 0,
+    "dropped_duplicate": 1,
+    "dropped_language": 0,
+    "documents_at_compose": 11,
+    "usable_at_compose": 10,
+    "families_at_compose": [
+     "customers",
+     "identity",
+     "product",
+     "strategy"
+    ],
+    "source_ids": [
+     "src-3ca6dd85a4ab",
+     "src-f1a1762dcb08",
+     "src-320106066cac",
+     "src-b49e64ab05f1",
+     "src-4e5f886f2f06",
+     "src-3ad1117b0ed5",
+     "src-a41613b7f606",
+     "src-6f2bb729d77b",
+     "src-ac783d14836a",
+     "src-ef8c4cb2fe8e",
+     "src-c900ce957012"
+    ],
+    "attempt": 1,
+    "language_rejected": [],
+    "dropped_unexplained": 0
+   },
+   "has_report": true,
+   "deep_status": "PENDING",
+   "observation_classes": {
+    "company_owned": 6
+   },
+   "decision_readiness": null,
+   "availability": {
+    "state": "PARTIAL",
+    "has_report": true,
+    "slides_ready": true
+   }
+  },
+  "Pactum": {
+   "prospect_id": 4,
+   "run_id": "01M8JD3FPEYDFSP8SCK7J8NF5Q",
+   "final_class": "DECISION_GRADE_READING",
+   "may_synthesize": true,
+   "readiness_state": "READY_FOR_FULL_REPORT",
+   "readiness_reason": null,
+   "readiness_inputs": {
+    "dropped_not_ok": 0,
+    "dropped_empty": 0,
+    "dropped_duplicate": 0,
+    "dropped_language": 0,
+    "documents_at_compose": 14,
+    "usable_at_compose": 14,
+    "families_at_compose": [
+     "commercial",
+     "customers",
+     "identity",
+     "independent",
+     "product",
+     "strategy"
+    ],
+    "source_ids": [
+     "src-d062fd25234f",
+     "src-f48cc413c9c8",
+     "src-9635f9c42402",
+     "src-6a14a6768c48",
+     "src-21dc26297782",
+     "src-1f120490ebb3",
+     "src-400b99bb88df",
+     "src-86c085669754",
+     "src-ed764e838d8c",
+     "src-348adc2588cc",
+     "src-00b1d48bc936",
+     "src-5cc6f851ab4f",
+     "src-1a2da61f1bf5",
+     "src-329950448932"
+    ],
+    "attempt": 1,
+    "language_rejected": [],
+    "dropped_unexplained": 0
+   },
+   "has_report": true,
+   "deep_status": "PENDING",
+   "observation_classes": {
+    "company_owned": 7,
+    "independent_reporting": 1,
+    "executive_statement": 2
+   },
+   "decision_readiness": null,
+   "availability": {
+    "state": "COMPLETE",
+    "has_report": true,
+    "slides_ready": true
+   }
+  },
+  "Tipalti": {
+   "prospect_id": 5,
+   "run_id": "01M8JD47J4G3Z9BJY7MVP12FB2",
+   "final_class": "DECISION_GRADE_READING",
+   "may_synthesize": true,
+   "readiness_state": "READY_FOR_FULL_REPORT",
+   "readiness_reason": null,
+   "readiness_inputs": {
+    "dropped_not_ok": 0,
+    "dropped_empty": 0,
+    "dropped_duplicate": 0,
+    "dropped_language": 0,
+    "documents_at_compose": 13,
+    "usable_at_compose": 13,
+    "families_at_compose": [
+     "commercial",
+     "customers",
+     "identity",
+     "independent",
+     "investor",
+     "product"
+    ],
+    "source_ids": [
+     "src-34ad18bd2d71",
+     "src-4276a7e41fdf",
+     "src-411eb54822b5",
+     "src-31bbb325ceca",
+     "src-384fe140679f",
+     "src-abc555bdcadd",
+     "src-6b9cdff0fdf5",
+     "src-61a8416066e1",
+     "src-d4c3fa6868b8",
+     "src-cd3be16e83cf",
+     "src-379e81cb4941",
+     "src-e710a03c9f64",
+     "src-54e05173ca04"
+    ],
+    "attempt": 1,
+    "language_rejected": [],
+    "dropped_unexplained": 0
+   },
+   "has_report": true,
+   "deep_status": "PENDING",
+   "observation_classes": {
+    "company_owned": 8,
+    "investor_material": 1,
+    "independent_reporting": 2
+   },
+   "decision_readiness": null,
+   "availability": {
+    "state": "PARTIAL",
+    "has_report": true,
+    "slides_ready": true
+   }
+  },
+  "Workiva": {
+   "prospect_id": 6,
+   "run_id": "01M8JD515TJA32K7YG95QR1YEF",
+   "final_class": "DECISION_GRADE_READING",
+   "may_synthesize": true,
+   "readiness_state": "READY_FOR_FULL_REPORT",
+   "readiness_reason": null,
+   "readiness_inputs": {
+    "dropped_not_ok": 0,
+    "dropped_empty": 0,
+    "dropped_duplicate": 0,
+    "dropped_language": 0,
+    "documents_at_compose": 14,
+    "usable_at_compose": 14,
+    "families_at_compose": [
+     "identity",
+     "independent",
+     "investor",
+     "strategy",
+     "talent"
+    ],
+    "source_ids": [
+     "src-aae27bd0bd96",
+     "src-42d5606ae02a",
+     "src-ed0be4be0c51",
+     "src-020609fb8458",
+     "src-3720b65c8537",
+     "src-992beb098ca4",
+     "src-0093619e7b00",
+     "src-7d5f79412ef1",
+     "src-85c40b14eb00",
+     "src-f74e6c403ffd",
+     "src-2418ccae611b",
+     "src-0fb2ec0ac89b",
+     "src-a1390d004deb",
+     "src-6038964e969f"
+    ],
+    "attempt": 1,
+    "language_rejected": [],
+    "dropped_unexplained": 0
+   },
+   "has_report": true,
+   "deep_status": "PENDING",
+   "observation_classes": {
+    "investor_material": 5,
+    "independent_reporting": 3
+   },
+   "decision_readiness": null,
+   "availability": {
+    "state": "PARTIAL",
+    "has_report": true,
+    "slides_ready": true
+   }
+  },
+  "Drata": {
+   "prospect_id": 7,
+   "run_id": "01M8JD6C0PVHRDKXWKV1N2JP3G",
+   "final_class": "DECISION_GRADE_READING",
+   "may_synthesize": true,
+   "readiness_state": "RETRYABLE_EVIDENCE_GAP",
+   "readiness_reason": null,
+   "readiness_inputs": {
+    "dropped_not_ok": 0,
+    "dropped_empty": 0,
+    "dropped_duplicate": 0,
+    "dropped_language": 0,
+    "documents_at_compose": 7,
+    "usable_at_compose": 7,
+    "families_at_compose": [
+     "independent"
+    ],
+    "source_ids": [
+     "src-c8fce110e60f",
+     "src-eb0b5c71c5f9",
+     "src-e07ea86aa1ce",
+     "src-67988923c5b5",
+     "src-86d23fde485c",
+     "src-3c4c81dd2ba5",
+     "src-d7de91834f57"
+    ],
+    "attempt": 1,
+    "language_rejected": [],
+    "dropped_unexplained": 0
+   },
+   "has_report": true,
+   "deep_status": "PENDING",
+   "observation_classes": {
+    "independent_reporting": 6
+   },
+   "decision_readiness": null,
+   "availability": {
+    "state": "PARTIAL",
+    "has_report": true,
+    "slides_ready": true
+   }
+  },
+  "Thoughtworks": {
+   "prospect_id": 8,
+   "run_id": "01M8JD6SASCWXG2034SD16FXWW",
+   "final_class": "DECISION_GRADE_READING",
+   "may_synthesize": true,
+   "readiness_state": "READY_FOR_FULL_REPORT",
+   "readiness_reason": null,
+   "readiness_inputs": {
+    "dropped_not_ok": 0,
+    "dropped_empty": 0,
+    "dropped_duplicate": 0,
+    "dropped_language": 0,
+    "documents_at_compose": 13,
+    "usable_at_compose": 13,
+    "families_at_compose": [
+     "customers",
+     "identity",
+     "independent",
+     "product",
+     "strategy"
+    ],
+    "source_ids": [
+     "src-bf26a43ba6e2",
+     "src-d76763ca268c",
+     "src-b70028f53975",
+     "src-a70d473498ae",
+     "src-5774e818b0f2",
+     "src-d3bcccbc25cc",
+     "src-b436e93919a1",
+     "src-f9a3f6e82a13",
+     "src-87b32322dd1c",
+     "src-3eff1adb4e47",
+     "src-5975bd128467",
+     "src-22be61b9d324",
+     "src-bacb3e01c774"
+    ],
+    "attempt": 1,
+    "language_rejected": [],
+    "dropped_unexplained": 0
+   },
+   "has_report": true,
+   "deep_status": "PENDING",
+   "observation_classes": {
+    "independent_reporting": 3,
+    "company_owned": 3
+   },
+   "decision_readiness": null,
+   "availability": {
+    "state": "PARTIAL",
+    "has_report": true,
+    "slides_ready": true
+   }
+  }
+ }
+}

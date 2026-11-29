@@ -1,0 +1,57 @@
+{
+ "frozen_at": "2026-11-28T19:50-05:00",
+ "candidate": "c6 (tree 9913d346), frozen before any journey",
+ "selection": "two per category; each name and domain checked absent from CATALOG_REGISTRY, the validation manifest, the prospect-100 unseen universe and every research-memory directory (16 checked, 8 overlapping candidates discarded: Sigma Computing, Airbyte, Fivetran, o9 Solutions, Kinaxis, Huntress, Vanta, Slalom; then Monte Carlo, Prewave, Cyera, Island)",
+ "entry": "typed name + website only (no catalog row, no curated identity)",
+ "scoring": "original ten-metric rubric unchanged (qualify100.grade), strengthened standards reported separately",
+ "companies": [
+  {
+   "position": 1,
+   "category": "C1",
+   "typed": "Hex",
+   "primary_domain": "hex.tech"
+  },
+  {
+   "position": 2,
+   "category": "C1",
+   "typed": "Hightouch",
+   "primary_domain": "hightouch.com"
+  },
+  {
+   "position": 3,
+   "category": "C2",
+   "typed": "Keelvar",
+   "primary_domain": "keelvar.com"
+  },
+  {
+   "position": 4,
+   "category": "C2",
+   "typed": "Pactum",
+   "primary_domain": "pactum.com"
+  },
+  {
+   "position": 5,
+   "category": "C3",
+   "typed": "Tipalti",
+   "primary_domain": "tipalti.com"
+  },
+  {
+   "position": 6,
+   "category": "C3",
+   "typed": "Workiva",
+   "primary_domain": "workiva.com"
+  },
+  {
+   "position": 7,
+   "category": "C4",
+   "typed": "Drata",
+   "primary_domain": "drata.com"
+  },
+  {
+   "position": 8,
+   "category": "C4",
+   "typed": "Thoughtworks",
+   "primary_domain": "thoughtworks.com"
+  }
+ ]
+}

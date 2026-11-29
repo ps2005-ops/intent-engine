@@ -1,0 +1,146 @@
+{
+ "summary": {
+  "original": {
+   "BOUNDED": 7,
+   "PASS": 1
+  },
+  "expanded": {
+   "FAIL": 2,
+   "PASS": 3,
+   "BOUNDED": 3
+  },
+  "blocking_reasons": {
+   "no bounded rewind": 2,
+   "a 19-month span": 1,
+   "a 9-month span": 1,
+   "dated stop(s)": 1,
+   "a 22-month span": 1
+  }
+ },
+ "companies": [
+  {
+   "prospect_id": 1,
+   "company": "Hex",
+   "level": "C",
+   "original": "BOUNDED",
+   "expanded": "FAIL",
+   "why": "no bounded rewind",
+   "stops": 0,
+   "earliest": null,
+   "latest": null,
+   "economic_links": 0,
+   "reconstructed_links": 0,
+   "econ_states": {}
+  },
+  {
+   "prospect_id": 2,
+   "company": "Hightouch",
+   "level": "B",
+   "original": "BOUNDED",
+   "expanded": "PASS",
+   "why": "4 stops over 46 months; economy: 2 reconstructed (release-timed)",
+   "stops": 4,
+   "earliest": "2022-09-14",
+   "latest": "2026-07-06",
+   "economic_links": 0,
+   "reconstructed_links": 2,
+   "econ_states": {
+    "ECONOMIC_CONTEXT_RECONSTRUCTED": 2,
+    "NO_ECONOMIC_STATE_PUBLISHED_FOR_THIS_DATE": 2
+   }
+  },
+  {
+   "prospect_id": 3,
+   "company": "Keelvar",
+   "level": "C",
+   "original": "BOUNDED",
+   "expanded": "FAIL",
+   "why": "no bounded rewind",
+   "stops": 0,
+   "earliest": null,
+   "latest": null,
+   "economic_links": 0,
+   "reconstructed_links": 0,
+   "econ_states": {}
+  },
+  {
+   "prospect_id": 4,
+   "company": "Pactum",
+   "level": "B",
+   "original": "BOUNDED",
+   "expanded": "BOUNDED",
+   "why": "a 19-month span of 24",
+   "stops": 4,
+   "earliest": "2025-04-30",
+   "latest": "2026-11-13",
+   "economic_links": 0,
+   "reconstructed_links": 4,
+   "econ_states": {
+    "ECONOMIC_CONTEXT_RECONSTRUCTED": 4
+   }
+  },
+  {
+   "prospect_id": 5,
+   "company": "Tipalti",
+   "level": "B",
+   "original": "BOUNDED",
+   "expanded": "PASS",
+   "why": "6 stops over 156 months; economy: 5 reconstructed (release-timed)",
+   "stops": 6,
+   "earliest": "2013-11-05",
+   "latest": "2026-11-20",
+   "economic_links": 0,
+   "reconstructed_links": 5,
+   "econ_states": {
+    "ECONOMIC_CONTEXT_RECONSTRUCTED": 5,
+    "NO_ECONOMIC_STATE_PUBLISHED_FOR_THIS_DATE": 1
+   }
+  },
+  {
+   "prospect_id": 6,
+   "company": "Workiva",
+   "level": "A",
+   "original": "PASS",
+   "expanded": "PASS",
+   "why": "a filed multi-year series (original level A)",
+   "stops": 0,
+   "earliest": "2019-02-20",
+   "latest": "2026-11-05",
+   "economic_links": 0,
+   "reconstructed_links": 0,
+   "econ_states": {}
+  },
+  {
+   "prospect_id": 7,
+   "company": "Drata",
+   "level": "B",
+   "original": "BOUNDED",
+   "expanded": "BOUNDED",
+   "why": "a 9-month span of 24",
+   "stops": 6,
+   "earliest": "2025-11-30",
+   "latest": "2026-08-04",
+   "economic_links": 0,
+   "reconstructed_links": 6,
+   "econ_states": {
+    "ECONOMIC_CONTEXT_RECONSTRUCTED": 6
+   }
+  },
+  {
+   "prospect_id": 8,
+   "company": "Thoughtworks",
+   "level": "B",
+   "original": "BOUNDED",
+   "expanded": "BOUNDED",
+   "why": "3 dated stop(s) of 4; a 22-month span of 24",
+   "stops": 3,
+   "earliest": "2024-07-01",
+   "latest": "2026-05-08",
+   "economic_links": 0,
+   "reconstructed_links": 3,
+   "econ_states": {
+    "ECONOMIC_CONTEXT_RECONSTRUCTED": 3
+   }
+  }
+ ]
+}

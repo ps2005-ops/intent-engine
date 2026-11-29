@@ -25,12 +25,18 @@ def main():
     ap.add_argument("--search")
     ap.add_argument("--out", required=True)
     ap.add_argument("--split", default="DEVELOPMENT")
+    ap.add_argument("--universe", default="", help="a frozen supplemental universe (UNSEEN_SUPPLEMENT.json) "
+                    "in place of the 98 registry; the rubric is the same")
     ap.add_argument("--captures", default="", help="a re-rendered capture set (with index.json); "
                     "default: the journey's own captures merged into captures_final")
     a = ap.parse_args()
     P = (ROOT / a.p) if not pathlib.Path(a.p).is_absolute() else pathlib.Path(a.p)
     reg = json.loads((ROOT / "docs/engineering/prospect98/IDENTITY_REGISTRY.json").read_text())["companies"]
     reg = [c for c in reg if c["split"] in a.split.split(",")]
+    if a.universe:
+        reg = [{"position": c["position"], "category": c["category"], "analysis_target": c["typed"],
+                "name_as_listed": c["typed"], "split": "SUPPLEMENTAL_UNSEEN"}
+               for c in json.loads(pathlib.Path(a.universe).read_text())["companies"]]
     rows = {}
     for f in sorted(P.glob("s*/state.json")) + [P / "rerun/state.json"]:
         s = Q._load(f, {}) or {}
