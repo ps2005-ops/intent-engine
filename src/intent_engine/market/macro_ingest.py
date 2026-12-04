@@ -459,6 +459,82 @@ def bureau_of_labor_statistics(*, retrieved_at: str, periods: int = 24,
     return out
 
 
+#: KEYLESS FRED SERIES THROUGH ALFRED (`market.alfred`, the same adapter the
+#: paper-validation panel uses). Added 2026-11-28 for the two channels the
+#: founder side could map company exposures to but never received: currency
+#: and industrial production (prospect-98: "international revenue" and
+#: "customer procurement / supply-chain budgets" exposures read UNMEASURED).
+#: Both verified by a live call on 2026-11-28 (INDPRO 1,294 monthly rows to
+#: 2026-10; DTWEXBGS 5,236 daily rows to 2026-11-20).
+#:
+#: AVAILABILITY IS ASSUMED LATE, NEVER EARLY. INDPRO for month M is released
+#: mid-M+1 (G.17); it is treated as knowable 20 days after M+1 begins.
+#: DTWEXBGS is published weekly (H.10) for the prior week; a daily figure is
+#: treated as knowable 8 days after the date it describes. The daily dollar
+#: is reduced to its LAST observation in each month -- a month-end level,
+#: stated as such -- so the channel is not 500 near-identical readings.
+ALFRED_SERIES = {
+    "INDPRO": (MS.INDUSTRIAL_PRODUCTION, "US industrial production index",
+               "index (2017=100)", "monthly"),
+    "DTWEXBGS": (MS.CURRENCY, "US dollar, broad trade-weighted index "
+                 "(month-end level)", "index (Jan 2006=100)", "daily"),
+}
+_INDPRO_LAG_AFTER_NEXT_MONTH_START = 20
+_DAILY_LAG_DAYS = 8
+
+
+def _next_month_start(period: str) -> datetime.date:
+    d = datetime.date.fromisoformat(period[:10])
+    return datetime.date(d.year + (d.month == 12), d.month % 12 + 1, 1)
+
+
+def federal_reserve_alfred(*, retrieved_at: str, months: int = 24,
+                           fetcher: Optional[Callable] = None
+                           ) -> List[MS.MacroObservation]:
+    """US industrial production and the broad dollar, keyless via ALFRED."""
+    from . import alfred as AL
+    cutoff = (datetime.date.fromisoformat(retrieved_at[:10])
+              - datetime.timedelta(days=31 * months)).isoformat()
+    out: List[MS.MacroObservation] = []
+    for sid, (kind, label, unit, freq) in ALFRED_SERIES.items():
+        _col, rows = AL.fetch_series(sid, fetcher=fetcher)
+        rows = [(d, v) for d, v in rows if d >= cutoff and v is not None]
+        if freq == "daily":
+            # Knowability FIRST, then the month's last knowable figure: reducing
+            # first dropped a whole month whenever its final row was too new.
+            today = retrieved_at[:10]
+            rows = [(d, v) for d, v in rows if (
+                datetime.date.fromisoformat(d) + datetime.timedelta(
+                    days=_DAILY_LAG_DAYS)).isoformat() <= today]
+            last = {}
+            for d, v in rows:
+                last[d[:7]] = (d, v)          # rows are chronological
+            rows = [last[m] for m in sorted(last)]
+        for period, value in rows:
+            if freq == "daily":
+                published = (datetime.date.fromisoformat(period)
+                             + datetime.timedelta(days=_DAILY_LAG_DAYS))
+                note = (f"weekly H.10 publication; assumed knowable "
+                        f"{_DAILY_LAG_DAYS} days after the observation date")
+            else:
+                published = (_next_month_start(period) + datetime.timedelta(
+                    days=_INDPRO_LAG_AFTER_NEXT_MONTH_START))
+                note = (f"monthly G.17 release; assumed knowable "
+                        f"{_INDPRO_LAG_AFTER_NEXT_MONTH_START} days after the "
+                        f"following month begins")
+            if published.isoformat() > retrieved_at[:10]:
+                continue                       # not knowable yet by our own rule
+            out.append(MS.MacroObservation(
+                state_kind=kind, area=MS.US, series_id=f"FRED_{sid}",
+                label=label, value=float(value), unit=unit, measure=MS.LEVEL,
+                standing=MS.OBSERVED, reference_period=period[:10],
+                published_at=published.isoformat(),
+                publication_basis=MS.ASSUMED_LAG, retrieved_at=retrieved_at,
+                source="Federal Reserve Economic Data (ALFRED, keyless)",
+                note=note))
+    return out
+
+
 #: series key -> builder. A new keyless publisher is one entry here.
 SERIES = {
     "treasury_note_rate": treasury_note_rate,
@@ -467,6 +543,7 @@ SERIES = {
     "bank_of_canada": bank_of_canada,
     "statistics_canada": statistics_canada,
     "bureau_of_labor_statistics": bureau_of_labor_statistics,
+    "federal_reserve_alfred": federal_reserve_alfred,
 }
 
 
@@ -475,11 +552,16 @@ SERIES = {
 #: called with the wrong arity — and a test that injected one would pass
 #: against half the sources and TypeError against the other half.
 POST_SERIES = frozenset({"statistics_canada", "bureau_of_labor_statistics"})
+#: Adapters whose fetcher returns CSV text (ALFRED), not JSON. They take their
+#: own injected double; a caller that injected only the JSON fetcher (a test)
+#: skips them rather than letting them reach the live network.
+CSV_SERIES = frozenset({"federal_reserve_alfred"})
 
 
 def collect(*, retrieved_at: str, only: Sequence[str] = (),
             fetcher: Optional[Callable] = None,
-            poster: Optional[Callable] = None) -> dict:
+            poster: Optional[Callable] = None,
+            csv_fetcher: Optional[Callable] = None) -> dict:
     """Fetch every configured series, and report what failed rather than
     silently returning fewer observations.
 
@@ -488,11 +570,19 @@ def collect(*, retrieved_at: str, only: Sequence[str] = (),
     move, and treating them alike is how a dead feed goes unnoticed for weeks.
     `series_failed` is therefore part of the return value and not a log line.
     """
+    injected_mode = fetcher is not None or poster is not None
     wanted = [k for k in SERIES if not only or k in only]
     observations: List[MS.MacroObservation] = []
     failures = {}
     for key in wanted:
-        injected = poster if key in POST_SERIES else fetcher
+        if key in CSV_SERIES and injected_mode and csv_fetcher is None:
+            # NAMED, NOT SILENT: an injected JSON double cannot serve a CSV
+            # adapter, and letting it reach the live network from a test is
+            # worse. It is reported as not attempted, by name.
+            failures[key] = "not attempted: no CSV fetcher injected"
+            continue
+        injected = (poster if key in POST_SERIES else
+                    csv_fetcher if key in CSV_SERIES else fetcher)
         try:
             observations.extend(
                 SERIES[key](retrieved_at=retrieved_at, fetcher=injected))
