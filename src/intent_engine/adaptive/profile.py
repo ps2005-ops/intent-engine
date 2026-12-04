@@ -225,6 +225,20 @@ _ACCOLADE = re.compile(
     r")\b", re.I)
 
 
+#: LEGAL, HR AND CORPORATE-STRUCTURE BOILERPLATE is grammatically a
+#: self-description and says nothing about the business. MEASURED 2026-12-04
+#: (commercial-51 baseline): executives would have read, as what their
+#: company IS, "Marten is an equal opportunity employer", "Twin Disc is a
+#: defendant in certain product liability or related claims" and "Insteel is
+#: the parent holding company of two wholly-owned subsidiaries".
+_NOT_A_BUSINESS = re.compile(
+    r"\b(?:equal opportunity|affirmative action|employer\b|drug[- ]free|"
+    r"defendant|plaintiff|lawsuit|litigation|claims? (?:of|against)|"
+    r"holding company|wholly[- ]owned|subsidiar(?:y|ies)|registrant|"
+    r"forward[- ]looking|cookies?\b|privacy (?:policy|notice)|"
+    r"party to (?:a|an|certain)|subject to (?:a|an|certain))", re.I)
+
+
 def _self_description(text: str, company: str):
     """(sentence, quoted span) -- how this company describes itself, or None.
 
@@ -262,45 +276,47 @@ def _self_description(text: str, company: str):
         for template in _SELF_PATTERNS:
             pattern = re.compile(
                 template.format(name=re.escape(variant)), re.I)
-            m = pattern.search(text)
-            if m is None:
-                continue
-            phrase = " ".join(m.group(1).split())
-            if len(phrase.split()) < 3:
-                continue
-            # A TESTIMONIAL IS NOT A SELF-DESCRIPTION. Measured on Cyera's own
-            # site: a customer quote reading "what Cyera gives me is almost
-            # immeasurable" matched the verb pattern and would have been
-            # printed to an executive as "in its own words". Two tells, both
-            # grammatical rather than semantic: the clause opens on a personal
-            # pronoun, or it carries its own finite verb in the first few
-            # words, which means the match cut across a clause boundary.
-            head = phrase.split()
-            if head[0].lower() in ("me", "us", "you", "them", "him", "her",
-                                   "my", "your", "their", "his", "our"):
-                continue
-            if any(w.lower() in ("is", "was", "are", "were", "has", "have")
-                   for w in head[:3]):
-                continue
-            # AN ACCOLADE IS NOT A DESCRIPTION OF A BUSINESS. Measured on
-            # Druva's own site: "Druva is a Strong Performer in The Forrester
-            # Wave" matched perfectly and would have been printed to an
-            # executive as what the company IS. It is a third party's rating,
-            # in the same family as the customer testimonial this filter
-            # already refuses -- grammatically a self-description, and about
-            # how the company was ranked rather than about what it sells.
-            if _ACCOLADE.search(phrase):
-                continue
-            # THE WHOLE CLAUSE, VERB INCLUDED, so it can be QUOTED rather than
-            # paraphrased. Returning the object alone produced "BigID
-            # describes itself as organizations discover and govern their
-            # data" -- a sentence with the verb removed from the middle of
-            # it. A quotation cannot be ungrammatical, because it is what the
-            # company wrote.
-            said = " ".join(text[m.start():m.end()].split()).rstrip(" .,;:")
-            from intent_engine.adaptive.spans import quote_around
-            return said + ".", quote_around(text, m.start(), m.end(),
-                                            max_chars=280)
+            # EVERY MATCH, not the first: a refused sentence (boilerplate,
+            # testimonial, accolade) must not hide the description after it.
+            for m in pattern.finditer(text):
+                phrase = " ".join(m.group(1).split())
+                if len(phrase.split()) < 3:
+                    continue
+                # A TESTIMONIAL IS NOT A SELF-DESCRIPTION. Measured on Cyera's own
+                # site: a customer quote reading "what Cyera gives me is almost
+                # immeasurable" matched the verb pattern and would have been
+                # printed to an executive as "in its own words". Two tells, both
+                # grammatical rather than semantic: the clause opens on a personal
+                # pronoun, or it carries its own finite verb in the first few
+                # words, which means the match cut across a clause boundary.
+                head = phrase.split()
+                if head[0].lower() in ("me", "us", "you", "them", "him", "her",
+                                       "my", "your", "their", "his", "our"):
+                    continue
+                if any(w.lower() in ("is", "was", "are", "were", "has", "have")
+                       for w in head[:3]):
+                    continue
+                # AN ACCOLADE IS NOT A DESCRIPTION OF A BUSINESS. Measured on
+                # Druva's own site: "Druva is a Strong Performer in The Forrester
+                # Wave" matched perfectly and would have been printed to an
+                # executive as what the company IS. It is a third party's rating,
+                # in the same family as the customer testimonial this filter
+                # already refuses -- grammatically a self-description, and about
+                # how the company was ranked rather than about what it sells.
+                if _ACCOLADE.search(phrase):
+                    continue
+                if _NOT_A_BUSINESS.search(phrase):
+                    continue
+                # THE WHOLE CLAUSE, VERB INCLUDED, so it can be QUOTED rather than
+                # paraphrased. Returning the object alone produced "BigID
+                # describes itself as organizations discover and govern their
+                # data" -- a sentence with the verb removed from the middle of
+                # it. A quotation cannot be ungrammatical, because it is what the
+                # company wrote.
+                said = " ".join(text[m.start():m.end()].split()).rstrip(" .,;:")
+                from intent_engine.adaptive.spans import quote_around
+                return said + ".", quote_around(text, m.start(), m.end(),
+                                                max_chars=280)
     return None
 
 

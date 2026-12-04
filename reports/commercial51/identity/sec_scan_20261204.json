@@ -1,0 +1,417 @@
+{
+ "WDAY": {
+  "name": "Workday, Inc.",
+  "sic": "Services-Computer Processing & Data Preparation",
+  "fye": "0131",
+  "state": "DE",
+  "last10k": "2026-03-06",
+  "flags": [
+   "8-K:2026-10-23:1.01,2.03,9.01",
+   "8-K:2026-10-01:1.01,1.02,2.03,9.01"
+  ],
+  "website": ""
+ },
+ "OKTA": {
+  "name": "Okta, Inc.",
+  "sic": "Services-Prepackaged Software",
+  "fye": "0131",
+  "state": "DE",
+  "last10k": "2026-03-05",
+  "flags": [],
+  "website": ""
+ },
+ "RBRK": {
+  "name": "Rubrik, Inc.",
+  "sic": "Services-Prepackaged Software",
+  "fye": "0131",
+  "state": "DE",
+  "last10k": "2026-03-19",
+  "flags": [
+   "8-K:2025-06-13:1.01,2.03,3.02,8.01,9.01"
+  ],
+  "website": ""
+ },
+ "FDS": {
+  "name": "FACTSET RESEARCH SYSTEMS INC",
+  "sic": "Services-Computer Programming, Data Processing, Etc.",
+  "fye": "0831",
+  "state": "DE",
+  "last10k": "2026-10-20",
+  "flags": [
+   "8-K:2026-08-31:1.01,2.03,9.01"
+  ],
+  "website": ""
+ },
+ "TTAN": {
+  "name": "ServiceTitan, Inc.",
+  "sic": "Services-Prepackaged Software",
+  "fye": "0131",
+  "state": "DE",
+  "last10k": "2026-03-25",
+  "flags": [
+   "8-K:2026-02-03:1.01,2.03"
+  ],
+  "website": ""
+ },
+ "RUSHA": {
+  "name": "RUSH ENTERPRISES INC \\TX\\",
+  "sic": "Retail-Auto Dealers & Gasoline Stations",
+  "fye": "1231",
+  "state": "TX",
+  "last10k": "2026-02-25",
+  "flags": [
+   "8-K:2026-08-06:1.01,9.01",
+   "8-K:2026-06-22:1.01,9.01",
+   "8-K:2025-10-03:1.01,9.01",
+   "8-K:2025-06-18:1.01,9.01"
+  ],
+  "website": ""
+ },
+ "HWKN": {
+  "name": "HAWKINS INC",
+  "sic": "Wholesale-Chemicals & Allied Products",
+  "fye": "0328",
+  "state": "MN",
+  "last10k": "2026-05-13",
+  "flags": [],
+  "website": ""
+ },
+ "COCO": {
+  "name": "Vita Coco Company, Inc.",
+  "sic": "Beverages",
+  "fye": "1231",
+  "state": "DE",
+  "last10k": "2026-02-18",
+  "flags": [
+   "8-K:2026-07-22:1.01,2.01,3.02,7.01,9.01",
+   "8-K:2025-06-13:1.01"
+  ],
+  "website": ""
+ },
+ "SXI": {
+  "name": "STANDEX INTERNATIONAL CORP/DE/",
+  "sic": "Refrigeration & Service Industry Machinery",
+  "fye": "0630",
+  "state": "DE",
+  "last10k": "2026-08-14",
+  "flags": [
+   "8-K:2026-07-02:1.01,1.02,2.01,7.01,9.01"
+  ],
+  "website": ""
+ },
+ "DXPE": {
+  "name": "DXP ENTERPRISES INC",
+  "sic": "Wholesale-Industrial Machinery & Equipment",
+  "fye": "1231",
+  "state": "TX",
+  "last10k": "2026-02-26",
+  "flags": [
+   "8-K:2026-07-10:1.01,2.03,8.01,9.01",
+   "8-K:2025-12-22:1.01,2.03,8.01,9.01",
+   "8-K:2025-07-09:1.01,2.03,8.01,9.01"
+  ],
+  "website": ""
+ },
+ "UFPT": {
+  "name": "UFP TECHNOLOGIES INC",
+  "sic": "Surgical & Medical Instruments & Apparatus",
+  "fye": "1231",
+  "state": "DE",
+  "last10k": "2026-02-27",
+  "flags": [
+   "8-K:2026-02-24:1.01,9.01"
+  ],
+  "website": ""
+ },
+ "GIC": {
+  "name": "GLOBAL INDUSTRIAL Co",
+  "sic": "Wholesale-Industrial Machinery & Equipment",
+  "fye": "1231",
+  "state": "DE",
+  "last10k": "2026-02-27",
+  "flags": [
+   "8-K:2026-07-07:1.01,2.03"
+  ],
+  "website": ""
+ },
+ "JJSF": {
+  "name": "J&J SNACK FOODS CORP",
+  "sic": "Cookies & Crackers",
+  "fye": "0926",
+  "state": "NJ",
+  "last10k": "2026-11-25",
+  "flags": [
+   "8-K:2026-06-10:1.01,2.03,5.02,9.01"
+  ],
+  "website": ""
+ },
+ "HLIO": {
+  "name": "HELIOS TECHNOLOGIES, INC.",
+  "sic": "Miscellaneous Fabricated Metal Products",
+  "fye": "1230",
+  "state": "FL",
+  "last10k": "2026-03-03",
+  "flags": [],
+  "website": ""
+ },
+ "MYE": {
+  "name": "MYERS INDUSTRIES INC",
+  "sic": "Plastics Products, NEC",
+  "fye": "1231",
+  "state": "OH",
+  "last10k": "2026-03-05",
+  "flags": [
+   "8-K:2026-08-31:1.01,7.01,9.01",
+   "8-K:2026-07-30:1.01,2.02,2.03,7.01,9.01"
+  ],
+  "website": ""
+ },
+ "TRNS": {
+  "name": "TRANSCAT INC",
+  "sic": "Instruments For Meas & Testing of  Electricity & Elec Signals",
+  "fye": "0327",
+  "state": "OH",
+  "last10k": "2026-05-27",
+  "flags": [
+   "8-K:2026-03-09:1.01,5.02,7.01,9.01",
+   "8-K:2025-08-05:1.01,2.01,7.01,9.01",
+   "8-K:2025-07-29:1.01,2.03,7.01,9.01"
+  ],
+  "website": ""
+ },
+ "LNN": {
+  "name": "LINDSAY CORP",
+  "sic": "Farm Machinery & Equipment",
+  "fye": "0831",
+  "state": "DE",
+  "last10k": "2026-10-22",
+  "flags": [
+   "8-K:2026-11-05:1.01,7.01,9.01",
+   "8-K:2025-08-27:1.01,2.03,9.01"
+  ],
+  "website": ""
+ },
+ "MRTN": {
+  "name": "MARTEN TRANSPORT LTD",
+  "sic": "Trucking (No Local)",
+  "fye": "1231",
+  "state": "DE",
+  "last10k": "2026-02-27",
+  "flags": [
+   "8-K:2026-08-25:1.01,2.03",
+   "8-K:2026-06-18:1.01,2.03,9.01"
+  ],
+  "website": ""
+ },
+ "ROCK": {
+  "name": "GIBRALTAR INDUSTRIES, INC.",
+  "sic": "Steel Works, Blast Furnaces & Rolling & Finishing Mills",
+  "fye": "1231",
+  "state": "DE",
+  "last10k": "2026-02-26",
+  "flags": [
+   "8-K:2026-10-15:1.01,7.01,9.01",
+   "8-K:2026-02-02:1.01,1.02,2.01,2.03,7.01,9.01",
+   "8-K:2025-11-17:1.01,7.01,9.01"
+  ],
+  "website": ""
+ },
+ "ASTE": {
+  "name": "ASTEC INDUSTRIES INC",
+  "sic": "Construction Machinery & Equip",
+  "fye": "1231",
+  "state": "TN",
+  "last10k": "2026-02-25",
+  "flags": [
+   "8-K:2026-11-12:1.01,7.01,9.01",
+   "8-K:2025-07-01:1.01,2.01,2.03,7.01,9.01"
+  ],
+  "website": ""
+ },
+ "NX": {
+  "name": "Quanex Building Products CORP",
+  "sic": "Rolling Drawing & Extruding of  Nonferrous Metals",
+  "fye": "1031",
+  "state": "DE",
+  "last10k": "2025-12-12",
+  "flags": [],
+  "website": ""
+ },
+ "CVLG": {
+  "name": "COVENANT LOGISTICS GROUP, INC.",
+  "sic": "Trucking (No Local)",
+  "fye": "1231",
+  "state": "NV",
+  "last10k": "2026-02-27",
+  "flags": [
+   "8-K:2026-06-23:1.01"
+  ],
+  "website": ""
+ },
+ "HTLD": {
+  "name": "HEARTLAND EXPRESS INC",
+  "sic": "Trucking (No Local)",
+  "fye": "1231",
+  "state": "NV",
+  "last10k": "2026-03-03",
+  "flags": [],
+  "website": ""
+ },
+ "JBSS": {
+  "name": "SANFILIPPO JOHN B & SON INC",
+  "sic": "Sugar & Confectionery Products",
+  "fye": "0628",
+  "state": "DE",
+  "last10k": "2026-08-19",
+  "flags": [],
+  "website": ""
+ },
+ "CMCO": {
+  "name": "COLUMBUS MCKINNON CORP",
+  "sic": "Construction Machinery & Equip",
+  "fye": "0331",
+  "state": "NY",
+  "last10k": "2026-06-08",
+  "flags": [
+   "8-K:2026-09-22:1.01,2.03,7.01,9.01",
+   "8-K:2026-03-04:2.01,9.01",
+   "8-K:2026-02-04:1.01,1.02,2.01,2.03,3.02,3.03,5.02,5.03,7.01,9.01",
+   "8-K:2026-01-14:1.01,7.01,9.01",
+   "8-K:2025-09-24:1.01,2.03,9.01",
+   "8-K:2025-08-12:1.01,2.03,9.01"
+  ],
+  "website": ""
+ },
+ "LYTS": {
+  "name": "LSI INDUSTRIES INC",
+  "sic": "Electric Lighting & Wiring Equipment",
+  "fye": "0630",
+  "state": "OH",
+  "last10k": "2026-09-03",
+  "flags": [
+   "8-K:2026-03-24:1.01,2.01,2.03,7.01,9.01",
+   "8-K:2026-03-02:1.01,8.01,9.01",
+   "8-K:2026-02-25:1.01,7.01,8.01,9.01",
+   "8-K:2025-11-05:1.01,2.03,9.01"
+  ],
+  "website": ""
+ },
+ "TITN": {
+  "name": "Titan Machinery Inc.",
+  "sic": "Retail-Retail Stores, NEC",
+  "fye": "0131",
+  "state": "DE",
+  "last10k": "2026-03-31",
+  "flags": [],
+  "website": ""
+ },
+ "IIIN": {
+  "name": "INSTEEL INDUSTRIES INC",
+  "sic": "Steel Works, Blast Furnaces & Rolling & Finishing Mills",
+  "fye": "1003",
+  "state": "NC",
+  "last10k": "2026-10-29",
+  "flags": [],
+  "website": ""
+ },
+ "TWIN": {
+  "name": "TWIN DISC INC",
+  "sic": "General Industrial Machinery & Equipment",
+  "fye": "0630",
+  "state": "WI",
+  "last10k": "2026-09-04",
+  "flags": [
+   "8-K:2026-07-06:1.01,2.03,9.01"
+  ],
+  "website": ""
+ },
+ "MEC": {
+  "name": "Mayville Engineering Company, Inc.",
+  "sic": "Metal Forgings & Stampings",
+  "fye": "1231",
+  "state": "",
+  "last10k": "2026-03-04",
+  "flags": [
+   "8-K:2026-05-21:1.01,7.01,9.01",
+   "8-K:2026-02-26:1.01,2.03,9.01",
+   "8-K:2025-07-01:2.01,9.01",
+   "8-K:2025-06-27:1.01,2.03,9.01"
+  ],
+  "website": ""
+ },
+ "LWAY": {
+  "name": "Lifeway Foods, Inc.",
+  "sic": "Dairy Products",
+  "fye": "1231",
+  "state": "IL",
+  "last10k": "2026-03-17",
+  "flags": [
+   "8-K:2026-07-07:1.01,2.03,9.01",
+   "8-K:2026-05-14:1.01,8.01,9.01",
+   "8-K:2025-12-30:1.01,2.03,9.01",
+   "8-K:2025-10-30:1.01,3.03,7.01,9.01",
+   "8-K:2025-10-01:1.01,7.01,9.01",
+   "8-K:2025-06-23:1.01,9.01"
+  ],
+  "website": ""
+ },
+ "CMT": {
+  "name": "CORE MOLDING TECHNOLOGIES INC",
+  "sic": "Plastics Products, NEC",
+  "fye": "1231",
+  "state": "DE",
+  "last10k": "2026-03-10",
+  "flags": [
+   "8-K:2026-07-07:1.01,7.01,9.01",
+   "8-K:2026-02-17:1.01,9.01"
+  ],
+  "website": ""
+ },
+ "HURC": {
+  "name": "HURCO COMPANIES INC",
+  "sic": "Industrial Instruments For Measurement, Display, and Control",
+  "fye": "1031",
+  "state": "IN",
+  "last10k": "2026-01-09",
+  "flags": [],
+  "website": ""
+ },
+ "JELD": {
+  "name": "JELD-WEN Holding, Inc.",
+  "sic": "Millwood, Veneer, Plywood, & Structural Wood Members",
+  "fye": "1231",
+  "state": "DE",
+  "last10k": "2026-02-23",
+  "flags": [
+   "8-K:2026-12-01:1.01,2.03,9.01",
+   "8-K:2026-11-23:1.01,2.03,9.01",
+   "8-K:2026-09-29:1.01,7.01,9.01"
+  ],
+  "website": ""
+ },
+ "AVD": {
+  "name": "AMERICAN VANGUARD CORP",
+  "sic": "Agricultural Chemicals",
+  "fye": "1231",
+  "state": "DE",
+  "last10k": "2026-03-16",
+  "flags": [
+   "8-K:2026-03-19:1.01,1.02,2.03,9.01",
+   "8-K:2025-08-19:1.01,2.03,7.01,9.01"
+  ],
+  "website": ""
+ },
+ "DNB": {
+  "name": "Dun & Bradstreet Holdings, Inc.",
+  "sic": "Services-Consumer Credit Reporting, Collection Agencies",
+  "fye": "1231",
+  "state": "",
+  "last10k": "2025-02-21",
+  "flags": [
+   "15-12G:2025-09-08:",
+   "8-K:2025-08-26:1.01,1.02,2.01,2.03,3.01,3.03,5.01,5.02,5.03,8.01,9.01",
+   "25-NSE:2025-08-26:"
+  ],
+  "website": ""
+ }
+}

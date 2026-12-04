@@ -76,11 +76,36 @@ CURRENCY = "CURRENCY"
 FISCAL = "FISCAL"
 TRADE = "TRADE"
 HOUSING = "HOUSING"
+# PHYSICAL-ECONOMY CONDITIONS (commercial-51, 2026-12-04). Each is populated by
+# one named keyless US series (`macro_ingest.ALFRED_SERIES`); none existed
+# before because no series fed it, and the rule above still holds: a kind is
+# added only together with the series that measures it. They exist because
+# manufacturers, distributors, carriers and food producers are reached by
+# these quantities and by nothing the engine published (five conditions on
+# 2026-12-03: fiscal, inflation, unemployment, 10y yield, wages).
+CONSTRUCTION = "CONSTRUCTION"
+CAPACITY_UTILIZATION = "CAPACITY_UTILIZATION"
+STEEL_PRICE = "STEEL_PRICE"
+ALUMINUM_PRICE = "ALUMINUM_PRICE"
+RESIN_PRICE = "RESIN_PRICE"
+CHEMICAL_PRICE = "CHEMICAL_PRICE"
+DIESEL_PRICE = "DIESEL_PRICE"
+FREIGHT_RATE = "FREIGHT_RATE"
+FREIGHT_VOLUME = "FREIGHT_VOLUME"
+FOOD_PRICE = "FOOD_PRICE"
+FARM_PRICE = "FARM_PRICE"
+HEAVY_TRUCK_DEMAND = "HEAVY_TRUCK_DEMAND"
+MORTGAGE_RATE = "MORTGAGE_RATE"
+
+PHYSICAL_KINDS = (CONSTRUCTION, CAPACITY_UTILIZATION, STEEL_PRICE,
+                  ALUMINUM_PRICE, RESIN_PRICE, CHEMICAL_PRICE, DIESEL_PRICE,
+                  FREIGHT_RATE, FREIGHT_VOLUME, FOOD_PRICE, FARM_PRICE,
+                  HEAVY_TRUCK_DEMAND, MORTGAGE_RATE)
 
 STATE_KINDS = (GROWTH, INFLATION, POLICY_RATE, MARKET_RATE, CREDIT_CONDITIONS,
                EMPLOYMENT, WAGES, CONSUMER_DEMAND, BUSINESS_INVESTMENT,
                INDUSTRIAL_PRODUCTION, INVENTORY, COMMODITY_PRICE,
-               ENERGY_PRICE, CURRENCY, FISCAL, TRADE, HOUSING)
+               ENERGY_PRICE, CURRENCY, FISCAL, TRADE, HOUSING) + PHYSICAL_KINDS
 
 # --- how well the engine actually knows it ---------------------------------
 OBSERVED = "OBSERVED"          # a named series published a figure
@@ -484,9 +509,13 @@ _WORLDWIDE = (COMMODITY_PRICE, ENERGY_PRICE, CURRENCY, TRADE)
 #: measures and nobody intended to measure, and a coverage figure computed
 #: against them understates coverage by describing absences that are not
 #: gaps. A gap is a condition the engine MEANT to hold and does not.
+#: The physical-economy kinds are measured for the US only (FRED/BLS/Census
+#: series). Tracking them for Canada would manufacture twelve "gaps" no
+#: configured publisher was ever meant to fill.
 TRACKED_CONDITIONS = tuple(
     [(US, k) for k in _NATIONAL if k not in _WORLDWIDE]
-    + [(CA, k) for k in _NATIONAL if k not in _WORLDWIDE]
+    + [(CA, k) for k in _NATIONAL if k not in _WORLDWIDE
+       and k not in PHYSICAL_KINDS]
     + [(GLOBAL, k) for k in _WORLDWIDE])
 
 

@@ -43,7 +43,12 @@ REGISTRY = "entity registry"
 MANIFEST = "validation manifest"
 REGISTRANT = "SEC registrant table"
 
-SOURCE_RANK = {REGISTRY: 0, MANIFEST: 1, REGISTRANT: 2}
+#: Companies a customer resolved through open-world discovery whose identity
+#: two independent sources corroborated (`admitted.py`). Below the curated
+#: sources, above the bare registrant table.
+ADMITTED = "verified admissions"
+
+SOURCE_RANK = {REGISTRY: 0, MANIFEST: 1, ADMITTED: 1.5, REGISTRANT: 2}
 
 #: How well the typed text matched. Drives ordering within a source.
 EXACT = 0
@@ -126,9 +131,16 @@ _SUFFIXES = frozenset({
 _IN_WORD_PUNCTUATION = str.maketrans({"'": "", "\u2019": "", "\u02bc": ""})
 
 
+_HYPHENS = __import__("re").compile(r"(?<=[a-z0-9])[-/\u2010\u2011\u2013](?=[a-z0-9])")
+
+
 def _words(text: str) -> List[str]:
     out = []
-    for raw in str(text or "").lower().replace(",", " ").split():
+    # A HYPHEN OR SLASH SEPARATES WORDS. MEASURED 2026-12-04 (commercial-51):
+    # "Jeld Wen" found nothing because the registrant is "JELD-WEN" and the
+    # hyphenated form was kept as ONE word, so the spelling an executive
+    # types without the hyphen could never match it.
+    for raw in _HYPHENS.sub(" ", str(text or "").lower().replace(",", " ")).split():
         word = raw.strip(".,&").translate(_IN_WORD_PUNCTUATION)
         if word and word not in _SUFFIXES:
             out.append(word)
@@ -241,6 +253,18 @@ def _match(typed: str, name: str, ticker: str = "") -> Optional[int]:
             and name_words[:len(typed_words) - 1] == typed_words[:-1] \
             and name_words[len(typed_words) - 1].startswith(typed_words[-1]):
         return LEADING
+    # THE SAME LETTERS WITHOUT THE SEPARATORS ("jeldwen", "ufptechnologies").
+    # Only when the typed text spells the WHOLE leading run of the name's
+    # words: a compact form that stops mid-word is not a name.
+    compact = "".join(typed_words)
+    if len(compact) >= 5:
+        run = ""
+        for w in name_words:
+            run += w
+            if run == compact:
+                return LEADING
+            if len(run) >= len(compact):
+                break
     if len(typed_words) == 1 and len(typed_words[0]) >= 2 \
             and _initialism(name) == typed_words[0]:
         return INITIALISM
@@ -256,12 +280,27 @@ def _match(typed: str, name: str, ticker: str = "") -> Optional[int]:
     if any(word.startswith(typed_words[0]) for word in name_words) \
             and joined in haystack:
         return CONTAINS
+    # THE REGULATOR'S WORD ORDER IS NOT THE COMPANY'S. MEASURED 2026-12-04
+    # (commercial-51): EDGAR files John B. Sanfilippo & Son as "SANFILIPPO
+    # JOHN B & SON INC", so the name on the company's own letterhead found
+    # nothing. Every typed word must be a WHOLE word of the title, and at
+    # least one of them distinctive (4+ letters), so "john b" alone cannot
+    # match every John on the register.
+    if len(typed_words) >= 2 and set(typed_words) <= set(name_words) \
+            and any(len(w) >= 4 for w in typed_words):
+        return CONTAINS
     return None
 
 
 # ===========================================================================
 # sources
 # ===========================================================================
+def _from_admitted(typed: str) -> List[Suggestion]:
+    """Verified open-world resolutions (empty when admission is off)."""
+    from intent_engine.company_ingestion import admitted
+    return admitted.suggestions(typed)
+
+
 def _from_registry(typed: str) -> List[Suggestion]:
     try:
         from intent_engine.company_ingestion import entities as E
@@ -594,7 +633,11 @@ def _candidate_rows(typed: str, transport=None, resolver=None):
     """The rows worth testing for this query. A superset of the matches."""
     table, index = _registrant_index(transport, resolver)
     words = _words(typed)
-    key = words[0][:2] if words else ""
+    # The first word of TWO OR MORE letters picks the bucket: every word of a
+    # title is indexed, so any typed whole word addresses its row. Using only
+    # the first word made "t-mobile" (now split at the hyphen) a one-letter
+    # key and a full-table scan.
+    key = next((w[:2] for w in words if len(w) >= 2), "")
     if len(key) < 2:
         # A one-character first word cannot address a two-character bucket.
         # Fall back to the whole table rather than return nothing: correctness
@@ -631,7 +674,7 @@ def suggest(typed: str, *, limit: int = 8, allow_registrant: bool = True,
     if len(typed) < 2:
         return ()
     rows: List[Suggestion] = []
-    for source in (_from_registry, _from_manifest):
+    for source in (_from_registry, _from_manifest, _from_admitted):
         try:
             rows.extend(source(typed))
         except Exception:                                   # noqa: BLE001
@@ -712,6 +755,15 @@ _KEEP_UPPER = frozenset({
     "AT&T", "3M", "CVS", "UPS", "PNC", "KKR", "EOG", "DXC", "NA", "FSB",
 })
 
+#: Short English words that open real company names and are NOT acronyms.
+_SHORT_WORDS = frozenset({
+    "THE", "NEW", "BIG", "RED", "SUN", "OAK", "ONE", "TWO", "AIR", "ALL", "BAY",
+    "BOX", "CAR", "DAY", "FOX", "KEY", "SEA", "SKY", "TOP", "WAY", "ACE", "AGE",
+    "ART", "BIO", "CAT", "DOG", "ELF", "FAR", "FUN", "GAS", "HOT", "ICE", "INK",
+    "JOY", "LAB", "MAX", "NET", "OIL", "OLD", "PAN", "PET", "PRO", "RAY", "RUN",
+    "SUB", "TEN", "TIN", "WEB", "ZEN", "OF", "IN", "ON", "TO", "AT", "AN", "OR",
+    "BY", "MY", "GO", "UP", "SIX", "MET", "ALT", "ARC", "AXE", "BEE", "EYE"})
+
 #: EDGAR appends the state of incorporation to some registrant titles —
 #: "BANK OF AMERICA CORP /DE", "GENERAL MOTORS CO /DE/". It is filing-index
 #: furniture, not part of the name, and it reaches a customer as noise.
@@ -729,15 +781,30 @@ def _readable(legal: str) -> str:
     """
     import re as _re
     flat = " ".join(str(legal or "").split())
-    flat = _re.sub(r"\s*/[A-Z]{2}/?$", "", flat).strip()
-    letters = [c for c in flat if c.isalpha()]
+    flat = _re.sub(r"\s*[/\\][A-Z]{2}[/\\]?$", "", flat).strip()
+    # A BARE STATE CODE after the legal form ("RUSH ENTERPRISES INC TX") is the
+    # same index furniture without its slashes. Only after a legal form, so a
+    # name that ends in two capitals of its own is untouched.
+    flat = _re.sub(r"\b(INC|CORP|CO|LTD)\.?\s+[A-Z]{2}$", r"\1", flat).strip()
+    # SHOUTING IS JUDGED WITHOUT THE LEGAL FORM: "GLOBAL INDUSTRIAL Co" is an
+    # all-caps title whose index appended a mixed-case suffix.
+    letters = [c for w in flat.split(" ") if w.strip(".,").lower() not in _LEGAL_FORMS
+               for c in w if c.isalpha()]
     if not letters or any(c.islower() for c in letters):
         return flat
     out = []
-    for word in flat.split(" "):
+    for i, word in enumerate(flat.split(" ")):
         bare = word.strip(".,").upper()
+        alpha = "".join(c for c in bare if c.isalpha())
         if bare in _KEEP_UPPER or not any(c.isalpha() for c in word):
             out.append(word.upper() if bare in _KEEP_UPPER else word)
+        elif "&" in bare and len(alpha) <= 4:
+            out.append(word.upper())                     # J&J, S&P, D&B
+        elif 2 <= len(alpha) <= 3 and alpha == bare and alpha not in _SHORT_WORDS \
+                and (not set(alpha) & set("AEIOU") or i == 0 and len(flat.split(" ")) > 1):
+            out.append(word.upper())                     # UFP, DXP, LSI
+        elif bare.startswith("MC") and len(alpha) >= 4:
+            out.append("Mc" + word[2:].capitalize())     # McKinnon, McCormick
         else:
-            out.append(word.capitalize())
+            out.append("-".join(part.capitalize() for part in word.split("-")))
     return " ".join(out)

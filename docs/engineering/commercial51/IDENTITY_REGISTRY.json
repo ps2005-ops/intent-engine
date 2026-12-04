@@ -1,0 +1,2603 @@
+{
+ "program": "commercial51",
+ "generated_by": "scripts/commercial51/identity_registry.py",
+ "rules": "Verified identity for the 51 commercial positions.\n\nWrites docs/engineering/commercial51/IDENTITY_REGISTRY.json (same row schema as\nprospect-98, so the existing journey, scoring and catalog tooling apply).\n\nChecked 2026-12-04:\n  * SEC identity: sec.gov company_tickers_exchange.json (current listing) and\n    data.sec.gov submissions for every public CIK (saved under\n    reports/commercial51/identity/sec_submissions_<TICKER>.json);\n  * corporate events since 2025-09: every 8-K with Item 2.01, or 1.01 with\n    1.02/5.02/7.01, read (reports/commercial51/identity/material_8k_items.txt);\n  * domain: fetched through the product's own safe_fetch\n    (reports/commercial51/identity/domain_verification*.json);\n  * private ownership: the acquirer's or company's own announcement first;\n    a report that names no primary source is recorded UNCONFIRMED, never as\n    an ownership change.\n\nPosition, batch, category and the as-listed name are the user's list and are\nnever edited. 51 positions = 51 companies; the 78 outreach addresses are not\ncompanies and play no part here.\n",
+ "companies": [
+  {
+   "position": 1,
+   "batch": 1,
+   "category": "A",
+   "category_name": "Security, IT and consulting",
+   "name_as_listed": "Illumio",
+   "split": "COMMERCIAL",
+   "analysis_target": "Illumio",
+   "legal_name": "Illumio, Inc.",
+   "primary_domain": "illumio.com",
+   "hq_country": "United States",
+   "public_listing": null,
+   "former_sec_filer": null,
+   "ownership": {
+    "state": "INDEPENDENT",
+    "effective": "",
+    "counterparty": "",
+    "summary": "no ownership change found in the 2026-12-04 sweep (absence of a finding, not proof that none exists)",
+    "evidence": []
+   },
+   "corporate_events_2025_09_on": [],
+   "prior_exposure": "regression75",
+   "aliases": [
+    "illumio",
+    "illumio, inc."
+   ],
+   "collision_risks": [],
+   "notes": "private; IPO talk only -- an S-1 claim from one aggregator is unconfirmed and conflicts with others",
+   "site_access": "readable by safe_fetch",
+   "domain_probes": [
+    {
+     "candidate_domain": "illumio.com",
+     "final_host": "www.illumio.com",
+     "safe_fetch_status": 200,
+     "safe_fetch_failure": "",
+     "title": "Breach Containment & Cloud Detection and Response | Illumio"
+    }
+   ],
+   "identity_status": "VERIFIED",
+   "identity_confidence": "HIGH",
+   "last_verified": "2026-12-04"
+  },
+  {
+   "position": 2,
+   "batch": 1,
+   "category": "A",
+   "category_name": "Security, IT and consulting",
+   "name_as_listed": "ReliaQuest",
+   "split": "COMMERCIAL",
+   "analysis_target": "ReliaQuest",
+   "legal_name": "ReliaQuest, LLC",
+   "primary_domain": "reliaquest.com",
+   "hq_country": "United States",
+   "public_listing": null,
+   "former_sec_filer": null,
+   "ownership": {
+    "state": "INDEPENDENT",
+    "effective": "",
+    "counterparty": "",
+    "summary": "no ownership change found in the 2026-12-04 sweep (absence of a finding, not proof that none exists)",
+    "evidence": []
+   },
+   "corporate_events_2025_09_on": [],
+   "prior_exposure": "prospect100#85",
+   "aliases": [
+    "reliaquest",
+    "reliaquest, llc"
+   ],
+   "collision_risks": [],
+   "notes": "private; last round Mar 2025 ($500M+ at $3.4B, EQT Growth lead)",
+   "site_access": "readable by safe_fetch",
+   "domain_probes": [
+    {
+     "candidate_domain": "reliaquest.com",
+     "final_host": "reliaquest.com",
+     "safe_fetch_status": 200,
+     "safe_fetch_failure": "",
+     "title": "Home | ReliaQuest GreyMatter: The Agentic AI Security Operations Platform for Agentic Defense"
+    }
+   ],
+   "identity_status": "VERIFIED",
+   "identity_confidence": "HIGH",
+   "last_verified": "2026-12-04"
+  },
+  {
+   "position": 3,
+   "batch": 1,
+   "category": "A",
+   "category_name": "Security, IT and consulting",
+   "name_as_listed": "Barracuda",
+   "split": "COMMERCIAL",
+   "analysis_target": "Barracuda Networks",
+   "legal_name": "Barracuda Networks, Inc.",
+   "primary_domain": "barracuda.com",
+   "hq_country": "United States",
+   "public_listing": null,
+   "former_sec_filer": null,
+   "ownership": {
+    "state": "PE_OWNED",
+    "effective": "2022",
+    "counterparty": "KKR",
+    "summary": "owned by KKR since 2022 (bought from Thoma Bravo)",
+    "evidence": []
+   },
+   "corporate_events_2025_09_on": [
+    "https://siliconangle.com/2026/07/07/barracuda-networks-acquires-access-management-startup-evo-security/"
+   ],
+   "prior_exposure": "prospect100#81",
+   "aliases": [
+    "barracuda",
+    "barracuda networks",
+    "barracuda networks, inc."
+   ],
+   "collision_risks": [
+    "barracuda (fish)"
+   ],
+   "notes": "acquired Evo Security 2026-07-07 (identity/PAM for MSPs)",
+   "site_access": "readable by safe_fetch",
+   "domain_probes": [
+    {
+     "candidate_domain": "barracuda.com",
+     "final_host": "www.barracuda.com",
+     "safe_fetch_status": 200,
+     "safe_fetch_failure": "",
+     "title": "Cybersecurity Solutions: Email, Apps, Network, Data | Barracuda Networks"
+    }
+   ],
+   "identity_status": "VERIFIED_WITH_CHANGE",
+   "identity_confidence": "HIGH",
+   "last_verified": "2026-12-04"
+  },
+  {
+   "position": 4,
+   "batch": 1,
+   "category": "A",
+   "category_name": "Security, IT and consulting",
+   "name_as_listed": "Rubrik",
+   "split": "COMMERCIAL",
+   "analysis_target": "Rubrik",
+   "legal_name": "Rubrik, Inc.",
+   "primary_domain": "rubrik.com",
+   "hq_country": "United States",
+   "public_listing": {
+    "ticker": "RBRK",
+    "cik": "1943896",
+    "exchange": "NYSE",
+    "sec_name": "Rubrik, Inc.",
+    "sic": "Services-Prepackaged Software",
+    "fiscal_year_end": "0131",
+    "last_annual_report": "2026-03-19"
+   },
+   "former_sec_filer": null,
+   "ownership": {
+    "state": "INDEPENDENT",
+    "effective": "",
+    "counterparty": "",
+    "summary": "no ownership change found in the 2026-12-04 sweep (absence of a finding, not proof that none exists)",
+    "evidence": []
+   },
+   "corporate_events_2025_09_on": [],
+   "prior_exposure": "regression75",
+   "aliases": [
+    "rbrk",
+    "rubrik",
+    "rubrik, inc."
+   ],
+   "collision_risks": [],
+   "notes": "rubrik.com refuses the product fetcher (403); SEC filings readable; FY ends Jan 31",
+   "site_access": "REFUSES the product fetcher (403/redirect) -- recorded, not bypassed",
+   "domain_probes": [
+    {
+     "candidate_domain": "rubrik.com",
+     "final_host": "rubrik.com",
+     "safe_fetch_status": 403,
+     "safe_fetch_failure": "http_status",
+     "title": ""
+    },
+    {
+     "candidate_domain": "www.rubrik.com",
+     "final_host": "www.rubrik.com",
+     "safe_fetch_status": 403,
+     "safe_fetch_failure": "http_status",
+     "title": ""
+    }
+   ],
+   "identity_status": "VERIFIED",
+   "identity_confidence": "HIGH",
+   "last_verified": "2026-12-04"
+  },
+  {
+   "position": 5,
+   "batch": 1,
+   "category": "A",
+   "category_name": "Security, IT and consulting",
+   "name_as_listed": "Dragos",
+   "split": "COMMERCIAL",
+   "analysis_target": "Dragos",
+   "legal_name": "Dragos, Inc.",
+   "primary_domain": "dragos.com",
+   "hq_country": "United States",
+   "public_listing": null,
+   "former_sec_filer": null,
+   "ownership": {
+    "state": "MAJORITY_OWNED_OPERATING",
+    "effective": "2026-09",
+    "counterparty": "Accenture plc",
+    "summary": "Accenture took a majority stake (announced Jun 2026, $3.25B valuation); Dragos operates independently under CEO Robert M. Lee; completed NetRise and runZero acquisitions (Sep 2026)",
+    "evidence": [
+     "https://www.securityweek.com/dragos-completes-netrise-and-runzero-acquisitions-following-accenture-deal/",
+     "https://www.dragos.com/press-release/dragos-acquires-runzero-netrise"
+    ]
+   },
+   "corporate_events_2025_09_on": [],
+   "prior_exposure": "regression75",
+   "aliases": [
+    "dragos",
+    "dragos, inc."
+   ],
+   "collision_risks": [
+    "Drago\u0219 (Romanian given name)"
+   ],
+   "notes": "catalog lacks the Accenture majority status -- a stale-ownership gap",
+   "site_access": "readable by safe_fetch",
+   "domain_probes": [
+    {
+     "candidate_domain": "dragos.com",
+     "final_host": "www.dragos.com",
+     "safe_fetch_status": 200,
+     "safe_fetch_failure": "",
+     "title": "Your Partner in OT Cybersecurity - Dragos"
+    }
+   ],
+   "identity_status": "VERIFIED_WITH_CHANGE",
+   "identity_confidence": "HIGH",
+   "last_verified": "2026-12-04"
+  },
+  {
+   "position": 6,
+   "batch": 1,
+   "category": "A",
+   "category_name": "Security, IT and consulting",
+   "name_as_listed": "Okta",
+   "split": "COMMERCIAL",
+   "analysis_target": "Okta",
+   "legal_name": "Okta, Inc.",
+   "primary_domain": "okta.com",
+   "hq_country": "United States",
+   "public_listing": {
+    "ticker": "OKTA",
+    "cik": "1660134",
+    "exchange": "Nasdaq",
+    "sec_name": "Okta, Inc.",
+    "sic": "Services-Prepackaged Software",
+    "fiscal_year_end": "0131",
+    "last_annual_report": "2026-03-05"
+   },
+   "former_sec_filer": null,
+   "ownership": {
+    "state": "INDEPENDENT",
+    "effective": "",
+    "counterparty": "",
+    "summary": "no ownership change found in the 2026-12-04 sweep (absence of a finding, not proof that none exists)",
+    "evidence": []
+   },
+   "corporate_events_2025_09_on": [],
+   "prior_exposure": "regression75",
+   "aliases": [
+    "okta",
+    "okta, inc."
+   ],
+   "collision_risks": [],
+   "notes": "FY ends Jan 31",
+   "site_access": "readable by safe_fetch",
+   "domain_probes": [
+    {
+     "candidate_domain": "okta.com",
+     "final_host": "www.okta.com",
+     "safe_fetch_status": 200,
+     "safe_fetch_failure": "",
+     "title": "Secure Identity for Employees, Customers, and AI | Okta"
+    }
+   ],
+   "identity_status": "VERIFIED",
+   "identity_confidence": "HIGH",
+   "last_verified": "2026-12-04"
+  },
+  {
+   "position": 7,
+   "batch": 1,
+   "category": "A",
+   "category_name": "Security, IT and consulting",
+   "name_as_listed": "OneTrust",
+   "split": "COMMERCIAL",
+   "analysis_target": "OneTrust",
+   "legal_name": "OneTrust LLC",
+   "primary_domain": "onetrust.com",
+   "hq_country": "United States",
+   "public_listing": null,
+   "former_sec_filer": null,
+   "ownership": {
+    "state": "INDEPENDENT",
+    "effective": "",
+    "counterparty": "",
+    "summary": "sale talks reported (The Information, Nov 2025); a $4.3B Thoma Bravo deal claimed by one site is UNCONFIRMED by any primary source; John Heyman CEO from 2026-02-09",
+    "evidence": [
+     "https://www.onetrust.com/news/onetrust-appoints-john-heyman-as-chief-executive-officer-to-drive-ai-ready-governance-platform-innovation"
+    ]
+   },
+   "corporate_events_2025_09_on": [],
+   "prior_exposure": "regression75",
+   "aliases": [
+    "onetrust",
+    "onetrust llc"
+   ],
+   "collision_risks": [],
+   "notes": "ownership UNCONFIRMED_CHANGE_REPORTED: do not state a sale",
+   "site_access": "readable by safe_fetch",
+   "domain_probes": [
+    {
+     "candidate_domain": "onetrust.com",
+     "final_host": "www.onetrust.com",
+     "safe_fetch_status": 200,
+     "safe_fetch_failure": "",
+     "title": "Responsible AI Governance & Compliance Solutions | OneTrust"
+    }
+   ],
+   "identity_status": "VERIFIED",
+   "identity_confidence": "HIGH",
+   "last_verified": "2026-12-04"
+  },
+  {
+   "position": 8,
+   "batch": 1,
+   "category": "B",
+   "category_name": "Finance and operations",
+   "name_as_listed": "Ramp",
+   "split": "COMMERCIAL",
+   "analysis_target": "Ramp",
+   "legal_name": "Ramp Business Corporation",
+   "primary_domain": "ramp.com",
+   "hq_country": "United States",
+   "public_listing": null,
+   "former_sec_filer": null,
+   "ownership": {
+    "state": "INDEPENDENT",
+    "effective": "",
+    "counterparty": "",
+    "summary": "no ownership change found in the 2026-12-04 sweep (absence of a finding, not proof that none exists)",
+    "evidence": []
+   },
+   "corporate_events_2025_09_on": [],
+   "prior_exposure": "prospect100#64",
+   "aliases": [
+    "ramp",
+    "ramp business corporation"
+   ],
+   "collision_risks": [
+    "generic word 'ramp' (ramp-up, ramp metering); Ramp Network (crypto on-ramp) is a different company"
+   ],
+   "notes": "private; Oct 2026 round reported at $60B (Dragoneer lead) -- reported, basis unsettled",
+   "site_access": "readable by safe_fetch",
+   "domain_probes": [
+    {
+     "candidate_domain": "ramp.com",
+     "final_host": "ramp.com",
+     "safe_fetch_status": 200,
+     "safe_fetch_failure": "",
+     "title": "Spend Management, Corporate Cards & Accounts Payable Solutions | Ramp"
+    }
+   ],
+   "identity_status": "VERIFIED",
+   "identity_confidence": "HIGH",
+   "last_verified": "2026-12-04"
+  },
+  {
+   "position": 9,
+   "batch": 1,
+   "category": "B",
+   "category_name": "Finance and operations",
+   "name_as_listed": "FactSet",
+   "split": "COMMERCIAL",
+   "analysis_target": "FactSet",
+   "legal_name": "FactSet Research Systems Inc.",
+   "primary_domain": "factset.com",
+   "hq_country": "United States",
+   "public_listing": {
+    "ticker": "FDS",
+    "cik": "1013237",
+    "exchange": "NYSE",
+    "sec_name": "FACTSET RESEARCH SYSTEMS INC",
+    "sic": "Services-Computer Programming, Data Processing, Etc.",
+    "fiscal_year_end": "0831",
+    "last_annual_report": "2026-10-20"
+   },
+   "former_sec_filer": null,
+   "ownership": {
+    "state": "INDEPENDENT",
+    "effective": "",
+    "counterparty": "",
+    "summary": "no ownership change found in the 2026-12-04 sweep (absence of a finding, not proof that none exists)",
+    "evidence": []
+   },
+   "corporate_events_2025_09_on": [],
+   "prior_exposure": "prospect100#36",
+   "aliases": [
+    "factset",
+    "factset research systems inc.",
+    "fds"
+   ],
+   "collision_risks": [],
+   "notes": "FY ends Aug 31",
+   "site_access": "readable by safe_fetch",
+   "domain_probes": [
+    {
+     "candidate_domain": "factset.com",
+     "final_host": "www.factset.com",
+     "safe_fetch_status": 200,
+     "safe_fetch_failure": "",
+     "title": "FactSet | Financial Data, Market Analytics & AI Solutions"
+    }
+   ],
+   "identity_status": "VERIFIED",
+   "identity_confidence": "HIGH",
+   "last_verified": "2026-12-04"
+  },
+  {
+   "position": 10,
+   "batch": 1,
+   "category": "B",
+   "category_name": "Finance and operations",
+   "name_as_listed": "Workday",
+   "split": "COMMERCIAL",
+   "analysis_target": "Workday",
+   "legal_name": "Workday, Inc.",
+   "primary_domain": "workday.com",
+   "hq_country": "United States",
+   "public_listing": {
+    "ticker": "WDAY",
+    "cik": "1327811",
+    "exchange": "Nasdaq",
+    "sec_name": "Workday, Inc.",
+    "sic": "Services-Computer Processing & Data Preparation",
+    "fiscal_year_end": "0131",
+    "last_annual_report": "2026-03-06"
+   },
+   "former_sec_filer": null,
+   "ownership": {
+    "state": "INDEPENDENT",
+    "effective": "",
+    "counterparty": "",
+    "summary": "no ownership change found in the 2026-12-04 sweep (absence of a finding, not proof that none exists)",
+    "evidence": []
+   },
+   "corporate_events_2025_09_on": [],
+   "prior_exposure": "prospect100#58",
+   "aliases": [
+    "wday",
+    "workday",
+    "workday, inc."
+   ],
+   "collision_risks": [],
+   "notes": "FY ends Jan 31; NOT in the curated catalog (prospect-100 ran it unregistered)",
+   "site_access": "readable by safe_fetch",
+   "domain_probes": [
+    {
+     "candidate_domain": "workday.com",
+     "final_host": "www.workday.com",
+     "safe_fetch_status": 200,
+     "safe_fetch_failure": "",
+     "title": "The Enterprise AI Platform for HR, Finance, and IT | Workday"
+    }
+   ],
+   "identity_status": "VERIFIED",
+   "identity_confidence": "HIGH",
+   "last_verified": "2026-12-04"
+  },
+  {
+   "position": 11,
+   "batch": 1,
+   "category": "B",
+   "category_name": "Finance and operations",
+   "name_as_listed": "Brex",
+   "split": "COMMERCIAL",
+   "analysis_target": "Brex",
+   "legal_name": "Brex Inc.",
+   "primary_domain": "brex.com",
+   "hq_country": "United States",
+   "public_listing": null,
+   "former_sec_filer": null,
+   "ownership": {
+    "state": "ACQUIRED_OPERATING",
+    "effective": "2026-04-07",
+    "counterparty": "Capital One Financial Corporation",
+    "summary": "part of Capital One since 2026-04-07 (~$4.5B per Capital One 10-Q); Pedro Franceschi remains CEO",
+    "evidence": [
+     "https://www.capitalone.com/about/newsroom/capital-one-completes-acquisition-of-brex/"
+    ]
+   },
+   "corporate_events_2025_09_on": [],
+   "prior_exposure": "prospect100#65",
+   "aliases": [
+    "brex",
+    "brex inc."
+   ],
+   "collision_risks": [],
+   "notes": "analyse the Brex business; Capital One's results are not Brex's",
+   "site_access": "readable by safe_fetch",
+   "domain_probes": [
+    {
+     "candidate_domain": "brex.com",
+     "final_host": "www.brex.com",
+     "safe_fetch_status": 200,
+     "safe_fetch_failure": "",
+     "title": "Brex: The Modern Finance Software Platform | Spend Smarter"
+    }
+   ],
+   "identity_status": "VERIFIED_WITH_CHANGE",
+   "identity_confidence": "HIGH",
+   "last_verified": "2026-12-04"
+  },
+  {
+   "position": 12,
+   "batch": 1,
+   "category": "B",
+   "category_name": "Finance and operations",
+   "name_as_listed": "Deel",
+   "split": "COMMERCIAL",
+   "analysis_target": "Deel",
+   "legal_name": "Deel, Inc.",
+   "primary_domain": "deel.com",
+   "hq_country": "United States",
+   "public_listing": null,
+   "former_sec_filer": null,
+   "ownership": {
+    "state": "INDEPENDENT",
+    "effective": "",
+    "counterparty": "",
+    "summary": "no ownership change found in the 2026-12-04 sweep (absence of a finding, not proof that none exists)",
+    "evidence": []
+   },
+   "corporate_events_2025_09_on": [],
+   "prior_exposure": "prospect100#62",
+   "aliases": [
+    "deel",
+    "deel, inc."
+   ],
+   "collision_risks": [
+    "'deel' is Dutch for 'part'"
+   ],
+   "notes": "private; IPO filing claims unconfirmed",
+   "site_access": "readable by safe_fetch",
+   "domain_probes": [
+    {
+     "candidate_domain": "deel.com",
+     "final_host": "www.deel.com",
+     "safe_fetch_status": 200,
+     "safe_fetch_failure": "",
+     "title": "Deel | Global Payroll, Compliance, HR Solutions | HRIS"
+    }
+   ],
+   "identity_status": "VERIFIED",
+   "identity_confidence": "HIGH",
+   "last_verified": "2026-12-04"
+  },
+  {
+   "position": 13,
+   "batch": 1,
+   "category": "B",
+   "category_name": "Finance and operations",
+   "name_as_listed": "ServiceTitan",
+   "split": "COMMERCIAL",
+   "analysis_target": "ServiceTitan",
+   "legal_name": "ServiceTitan, Inc.",
+   "primary_domain": "servicetitan.com",
+   "hq_country": "United States",
+   "public_listing": {
+    "ticker": "TTAN",
+    "cik": "1638826",
+    "exchange": "Nasdaq",
+    "sec_name": "ServiceTitan, Inc.",
+    "sic": "Services-Prepackaged Software",
+    "fiscal_year_end": "0131",
+    "last_annual_report": "2026-03-25"
+   },
+   "former_sec_filer": null,
+   "ownership": {
+    "state": "INDEPENDENT",
+    "effective": "",
+    "counterparty": "",
+    "summary": "no ownership change found in the 2026-12-04 sweep (absence of a finding, not proof that none exists)",
+    "evidence": []
+   },
+   "corporate_events_2025_09_on": [],
+   "prior_exposure": "regression75",
+   "aliases": [
+    "servicetitan",
+    "servicetitan, inc.",
+    "ttan"
+   ],
+   "collision_risks": [],
+   "notes": "FY ends Jan 31",
+   "site_access": "readable by safe_fetch",
+   "domain_probes": [
+    {
+     "candidate_domain": "servicetitan.com",
+     "final_host": "www.servicetitan.com",
+     "safe_fetch_status": 200,
+     "safe_fetch_failure": "",
+     "title": "ServiceTitan - Home and Commercial Software for the Trades"
+    }
+   ],
+   "identity_status": "VERIFIED",
+   "identity_confidence": "HIGH",
+   "last_verified": "2026-12-04"
+  },
+  {
+   "position": 14,
+   "batch": 1,
+   "category": "C",
+   "category_name": "Data and AI platforms",
+   "name_as_listed": "Gong",
+   "split": "COMMERCIAL",
+   "analysis_target": "Gong",
+   "legal_name": "Gong.io Inc.",
+   "primary_domain": "gong.io",
+   "hq_country": "United States",
+   "public_listing": null,
+   "former_sec_filer": null,
+   "ownership": {
+    "state": "INDEPENDENT",
+    "effective": "",
+    "counterparty": "",
+    "summary": "no ownership change found in the 2026-12-04 sweep (absence of a finding, not proof that none exists)",
+    "evidence": []
+   },
+   "corporate_events_2025_09_on": [],
+   "prior_exposure": "regression75",
+   "aliases": [
+    "gong",
+    "gong.io inc."
+   ],
+   "collision_risks": [
+    "generic word 'gong'"
+   ],
+   "notes": "private; ARR > $500M (company, May 2026)",
+   "site_access": "readable by safe_fetch",
+   "domain_probes": [
+    {
+     "candidate_domain": "gong.io",
+     "final_host": "www.gong.io",
+     "safe_fetch_status": 200,
+     "safe_fetch_failure": "",
+     "title": "Gong - Revenue AI"
+    }
+   ],
+   "identity_status": "VERIFIED",
+   "identity_confidence": "HIGH",
+   "last_verified": "2026-12-04"
+  },
+  {
+   "position": 15,
+   "batch": 1,
+   "category": "C",
+   "category_name": "Data and AI platforms",
+   "name_as_listed": "Fivetran",
+   "split": "COMMERCIAL",
+   "analysis_target": "Fivetran",
+   "legal_name": "Fivetran, Inc.",
+   "primary_domain": "fivetran.com",
+   "hq_country": "United States",
+   "public_listing": null,
+   "former_sec_filer": null,
+   "ownership": {
+    "state": "MERGED_OPERATING",
+    "effective": "2026-06-01",
+    "counterparty": "dbt Labs",
+    "summary": "all-stock merger with dbt Labs completed (announced 2025-10-13); George Fraser CEO, Tristan Handy president",
+    "evidence": [
+     "https://www.fivetran.com/press/fivetran-dbt-labs-complete-merger-to-create-the-data-infrastructure-for-trusted-ai-agents"
+    ]
+   },
+   "corporate_events_2025_09_on": [],
+   "prior_exposure": "regression75",
+   "aliases": [
+    "fivetran",
+    "fivetran, inc."
+   ],
+   "collision_risks": [],
+   "notes": "combined company; the catalog already routes 'dbt Labs' here",
+   "site_access": "readable by safe_fetch",
+   "domain_probes": [
+    {
+     "candidate_domain": "fivetran.com",
+     "final_host": "www.fivetran.com",
+     "safe_fetch_status": 200,
+     "safe_fetch_failure": "",
+     "title": "Fivetran | Automated data movement platform"
+    }
+   ],
+   "identity_status": "VERIFIED_WITH_CHANGE",
+   "identity_confidence": "HIGH",
+   "last_verified": "2026-12-04"
+  },
+  {
+   "position": 16,
+   "batch": 1,
+   "category": "C",
+   "category_name": "Data and AI platforms",
+   "name_as_listed": "Ataccama",
+   "split": "COMMERCIAL",
+   "analysis_target": "Ataccama",
+   "legal_name": "Ataccama Corporation",
+   "primary_domain": "ataccama.com",
+   "hq_country": "",
+   "public_listing": null,
+   "former_sec_filer": null,
+   "ownership": {
+    "state": "INDEPENDENT",
+    "effective": "",
+    "counterparty": "",
+    "summary": "no ownership change found in the 2026-12-04 sweep (absence of a finding, not proof that none exists)",
+    "evidence": []
+   },
+   "corporate_events_2025_09_on": [],
+   "prior_exposure": "prospect100#4",
+   "aliases": [
+    "ataccama",
+    "ataccama corporation"
+   ],
+   "collision_risks": [],
+   "notes": "private (Bain Capital Tech Opportunities; Snowflake Ventures Dec 2025)",
+   "site_access": "readable by safe_fetch",
+   "domain_probes": [
+    {
+     "candidate_domain": "ataccama.com",
+     "final_host": "www.ataccama.com",
+     "safe_fetch_status": 200,
+     "safe_fetch_failure": "",
+     "title": "Ataccama \u2013 Agentic Data Trust Software | AI built on quality data"
+    }
+   ],
+   "identity_status": "VERIFIED",
+   "identity_confidence": "HIGH",
+   "last_verified": "2026-12-04"
+  },
+  {
+   "position": 17,
+   "batch": 1,
+   "category": "C",
+   "category_name": "Data and AI platforms",
+   "name_as_listed": "Alation",
+   "split": "COMMERCIAL",
+   "analysis_target": "Alation",
+   "legal_name": "Alation, Inc.",
+   "primary_domain": "alation.com",
+   "hq_country": "United States",
+   "public_listing": null,
+   "former_sec_filer": null,
+   "ownership": {
+    "state": "INDEPENDENT",
+    "effective": "",
+    "counterparty": "",
+    "summary": "no ownership change found in the 2026-12-04 sweep (absence of a finding, not proof that none exists)",
+    "evidence": []
+   },
+   "corporate_events_2025_09_on": [],
+   "prior_exposure": "regression75",
+   "aliases": [
+    "alation",
+    "alation, inc."
+   ],
+   "collision_risks": [],
+   "notes": "private",
+   "site_access": "readable by safe_fetch",
+   "domain_probes": [
+    {
+     "candidate_domain": "alation.com",
+     "final_host": "www.alation.com",
+     "safe_fetch_status": 200,
+     "safe_fetch_failure": "",
+     "title": "Alation Intelligence Operating System"
+    }
+   ],
+   "identity_status": "VERIFIED",
+   "identity_confidence": "HIGH",
+   "last_verified": "2026-12-04"
+  },
+  {
+   "position": 18,
+   "batch": 1,
+   "category": "C",
+   "category_name": "Data and AI platforms",
+   "name_as_listed": "SnapLogic",
+   "split": "COMMERCIAL",
+   "analysis_target": "SnapLogic",
+   "legal_name": "SnapLogic, Inc.",
+   "primary_domain": "snaplogic.com",
+   "hq_country": "United States",
+   "public_listing": null,
+   "former_sec_filer": null,
+   "ownership": {
+    "state": "INDEPENDENT",
+    "effective": "",
+    "counterparty": "",
+    "summary": "no ownership change found in the 2026-12-04 sweep (absence of a finding, not proof that none exists)",
+    "evidence": []
+   },
+   "corporate_events_2025_09_on": [],
+   "prior_exposure": "regression75",
+   "aliases": [
+    "snaplogic",
+    "snaplogic, inc."
+   ],
+   "collision_risks": [],
+   "notes": "private; a 2025-11-01 Datasite transaction listing names no buyer (unresolved)",
+   "site_access": "readable by safe_fetch",
+   "domain_probes": [
+    {
+     "candidate_domain": "snaplogic.com",
+     "final_host": "www.snaplogic.com",
+     "safe_fetch_status": 200,
+     "safe_fetch_failure": "",
+     "title": "SnapLogic: The Agentic Integration and Applied AI Platform"
+    }
+   ],
+   "identity_status": "VERIFIED",
+   "identity_confidence": "HIGH",
+   "last_verified": "2026-12-04"
+  },
+  {
+   "position": 19,
+   "batch": 1,
+   "category": "D",
+   "category_name": "Supply chain and risk",
+   "name_as_listed": "Dun & Bradstreet",
+   "split": "COMMERCIAL",
+   "analysis_target": "Dun & Bradstreet",
+   "legal_name": "Dun & Bradstreet Holdings, Inc.",
+   "primary_domain": "dnb.com",
+   "hq_country": "United States",
+   "public_listing": null,
+   "former_sec_filer": {
+    "cik": "1799208",
+    "until": "2025-08-26"
+   },
+   "ownership": {
+    "state": "TAKEN_PRIVATE",
+    "effective": "2025-08-26",
+    "counterparty": "Clearlake Capital Group",
+    "summary": "taken private by Clearlake; NYSE delisting 25-NSE 2025-08-26; Form 15-12G 2025-09-08",
+    "evidence": [
+     "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1799208"
+    ]
+   },
+   "corporate_events_2025_09_on": [],
+   "prior_exposure": "prospect100#50",
+   "aliases": [
+    "dun & bradstreet",
+    "dun & bradstreet holdings, inc."
+   ],
+   "collision_risks": [],
+   "notes": "FORMER filer: filings to Feb 2025 are history, not current reporting",
+   "site_access": "readable by safe_fetch",
+   "domain_probes": [
+    {
+     "candidate_domain": "dnb.com",
+     "final_host": "www.dnb.com",
+     "safe_fetch_status": 200,
+     "safe_fetch_failure": "",
+     "title": "Dun & Bradstreet Canada: Intelligent Data for Business Performance"
+    }
+   ],
+   "identity_status": "VERIFIED_WITH_CHANGE",
+   "identity_confidence": "HIGH",
+   "last_verified": "2026-12-04"
+  },
+  {
+   "position": 20,
+   "batch": 1,
+   "category": "D",
+   "category_name": "Supply chain and risk",
+   "name_as_listed": "Benchmark Gensuite",
+   "split": "COMMERCIAL",
+   "analysis_target": "Benchmark Gensuite",
+   "legal_name": "Benchmark Digital Partners LLC",
+   "primary_domain": "benchmarkgensuite.com",
+   "hq_country": "United States",
+   "public_listing": null,
+   "former_sec_filer": null,
+   "ownership": {
+    "state": "PE_BACKED",
+    "effective": "2023",
+    "counterparty": "Vista Equity Partners (minority growth investment)",
+    "summary": "privately held; Vista minority investment",
+    "evidence": []
+   },
+   "corporate_events_2025_09_on": [],
+   "prior_exposure": "prospect100#46",
+   "aliases": [
+    "benchmark digital partners llc",
+    "benchmark gensuite"
+   ],
+   "collision_risks": [],
+   "notes": "",
+   "site_access": "readable by safe_fetch",
+   "domain_probes": [
+    {
+     "candidate_domain": "benchmarkgensuite.com",
+     "final_host": "benchmarkgensuite.com",
+     "safe_fetch_status": 200,
+     "safe_fetch_failure": "",
+     "title": "EHS Management & Sustainability Software | Benchmark Gensuite"
+    }
+   ],
+   "identity_status": "VERIFIED_WITH_CHANGE",
+   "identity_confidence": "HIGH",
+   "last_verified": "2026-12-04"
+  },
+  {
+   "position": 21,
+   "batch": 2,
+   "category": "E",
+   "category_name": "Industrial equipment",
+   "name_as_listed": "Columbus McKinnon",
+   "split": "COMMERCIAL",
+   "analysis_target": "Columbus McKinnon",
+   "legal_name": "Columbus McKinnon Corporation",
+   "primary_domain": "cmco.com",
+   "hq_country": "United States",
+   "public_listing": {
+    "ticker": "CMCO",
+    "cik": "1005229",
+    "exchange": "Nasdaq",
+    "sec_name": "COLUMBUS MCKINNON CORP",
+    "sic": "Construction Machinery & Equip",
+    "fiscal_year_end": "0331",
+    "last_annual_report": "2026-06-08"
+   },
+   "former_sec_filer": null,
+   "ownership": {
+    "state": "INDEPENDENT",
+    "effective": "",
+    "counterparty": "",
+    "summary": "no ownership change found in the 2026-12-04 sweep (absence of a finding, not proof that none exists)",
+    "evidence": []
+   },
+   "corporate_events_2025_09_on": [
+    "Kito Crosby acquisition completed 2026-02-03 (8-K 2026-02-04 Item 2.01)",
+    "US power chain hoist and chain manufacturing operations sold to Star Hoist (agreement 2026-01-13; closed 8-K 2026-03-04)"
+   ],
+   "prior_exposure": "none",
+   "aliases": [
+    "cmco",
+    "columbus mckinnon",
+    "columbus mckinnon corporation"
+   ],
+   "collision_risks": [],
+   "notes": "columbusmckinnon.com now 301s to cmco.com, which refuses the fetcher (403); FY ends Mar 31",
+   "site_access": "REFUSES the product fetcher (403/redirect) -- recorded, not bypassed",
+   "domain_probes": [
+    {
+     "candidate_domain": "columbusmckinnon.com",
+     "final_host": "columbusmckinnon.com",
+     "safe_fetch_status": null,
+     "safe_fetch_failure": "unsafe_redirect",
+     "title": ""
+    },
+    {
+     "candidate_domain": "cmco.com",
+     "final_host": "cmco.com",
+     "safe_fetch_status": 403,
+     "safe_fetch_failure": "http_status",
+     "title": ""
+    }
+   ],
+   "identity_status": "VERIFIED_WITH_CHANGE",
+   "identity_confidence": "HIGH",
+   "last_verified": "2026-12-04"
+  },
+  {
+   "position": 22,
+   "batch": 2,
+   "category": "E",
+   "category_name": "Industrial equipment",
+   "name_as_listed": "Astec Industries",
+   "split": "COMMERCIAL",
+   "analysis_target": "Astec Industries",
+   "legal_name": "Astec Industries, Inc.",
+   "primary_domain": "astecindustries.com",
+   "hq_country": "United States",
+   "public_listing": {
+    "ticker": "ASTE",
+    "cik": "792987",
+    "exchange": "Nasdaq",
+    "sec_name": "ASTEC INDUSTRIES INC",
+    "sic": "Construction Machinery & Equip",
+    "fiscal_year_end": "1231",
+    "last_annual_report": "2026-02-25"
+   },
+   "former_sec_filer": null,
+   "ownership": {
+    "state": "INDEPENDENT",
+    "effective": "",
+    "counterparty": "",
+    "summary": "no ownership change found in the 2026-12-04 sweep (absence of a finding, not proof that none exists)",
+    "evidence": []
+   },
+   "corporate_events_2025_09_on": [
+    "agreed 2026-11-12 to sell Roadtec and Carlson Paving Products to Komatsu America (8-K Item 1.01) -- signed, not closed"
+   ],
+   "prior_exposure": "none",
+   "aliases": [
+    "aste",
+    "astec industries",
+    "astec industries, inc."
+   ],
+   "collision_risks": [],
+   "notes": "",
+   "site_access": "readable by safe_fetch",
+   "domain_probes": [
+    {
+     "candidate_domain": "astecindustries.com",
+     "final_host": "astecindustries.com",
+     "safe_fetch_status": 200,
+     "safe_fetch_failure": "",
+     "title": "ASTEC | Aggregates, Asphalt, Concrete & Road Equipment"
+    }
+   ],
+   "identity_status": "VERIFIED_WITH_CHANGE",
+   "identity_confidence": "HIGH",
+   "last_verified": "2026-12-04"
+  },
+  {
+   "position": 23,
+   "batch": 2,
+   "category": "E",
+   "category_name": "Industrial equipment",
+   "name_as_listed": "Lindsay Corporation",
+   "split": "COMMERCIAL",
+   "analysis_target": "Lindsay",
+   "legal_name": "Lindsay Corporation",
+   "primary_domain": "lindsay.com",
+   "hq_country": "United States",
+   "public_listing": {
+    "ticker": "LNN",
+    "cik": "836157",
+    "exchange": "NYSE",
+    "sec_name": "LINDSAY CORP",
+    "sic": "Farm Machinery & Equipment",
+    "fiscal_year_end": "0831",
+    "last_annual_report": "2026-10-22"
+   },
+   "former_sec_filer": null,
+   "ownership": {
+    "state": "INDEPENDENT",
+    "effective": "",
+    "counterparty": "",
+    "summary": "no ownership change found in the 2026-12-04 sweep (absence of a finding, not proof that none exists)",
+    "evidence": []
+   },
+   "corporate_events_2025_09_on": [
+    "cooperation agreement with Vision One (activist) 2026-11-04 (8-K Item 1.01)"
+   ],
+   "prior_exposure": "none",
+   "aliases": [
+    "lindsay",
+    "lindsay corporation",
+    "lnn"
+   ],
+   "collision_risks": [
+    "Lindsay is a common surname and place name"
+   ],
+   "notes": "FY ends Aug 31",
+   "site_access": "readable by safe_fetch",
+   "domain_probes": [
+    {
+     "candidate_domain": "lindsay.com",
+     "final_host": "www.lindsay.com",
+     "safe_fetch_status": 200,
+     "safe_fetch_failure": "",
+     "title": "Global Partner For Irrigation & Infrastructure - Lindsay"
+    }
+   ],
+   "identity_status": "VERIFIED_WITH_CHANGE",
+   "identity_confidence": "HIGH",
+   "last_verified": "2026-12-04"
+  },
+  {
+   "position": 24,
+   "batch": 2,
+   "category": "E",
+   "category_name": "Industrial equipment",
+   "name_as_listed": "Hurco",
+   "split": "COMMERCIAL",
+   "analysis_target": "Hurco",
+   "legal_name": "Hurco Companies, Inc.",
+   "primary_domain": "hurco.com",
+   "hq_country": "United States",
+   "public_listing": {
+    "ticker": "HURC",
+    "cik": "315374",
+    "exchange": "Nasdaq",
+    "sec_name": "HURCO COMPANIES INC",
+    "sic": "Industrial Instruments For Measurement, Display, and Control",
+    "fiscal_year_end": "1031",
+    "last_annual_report": "2026-01-09"
+   },
+   "former_sec_filer": null,
+   "ownership": {
+    "state": "INDEPENDENT",
+    "effective": "",
+    "counterparty": "",
+    "summary": "no ownership change found in the 2026-12-04 sweep (absence of a finding, not proof that none exists)",
+    "evidence": []
+   },
+   "corporate_events_2025_09_on": [],
+   "prior_exposure": "none",
+   "aliases": [
+    "hurc",
+    "hurco",
+    "hurco companies, inc."
+   ],
+   "collision_risks": [],
+   "notes": "FY ends Oct 31",
+   "site_access": "readable by safe_fetch",
+   "domain_probes": [
+    {
+     "candidate_domain": "hurco.com",
+     "final_host": "hurco.com",
+     "safe_fetch_status": 200,
+     "safe_fetch_failure": "",
+     "title": "Hurco \u2022 Mind Over Metal | Mills, Lathes & 5-Axis Machining"
+    }
+   ],
+   "identity_status": "VERIFIED",
+   "identity_confidence": "HIGH",
+   "last_verified": "2026-12-04"
+  },
+  {
+   "position": 25,
+   "batch": 2,
+   "category": "E",
+   "category_name": "Industrial equipment",
+   "name_as_listed": "Mayville Engineering",
+   "split": "COMMERCIAL",
+   "analysis_target": "Mayville Engineering",
+   "legal_name": "Mayville Engineering Company, Inc.",
+   "primary_domain": "mecinc.com",
+   "hq_country": "United States",
+   "public_listing": {
+    "ticker": "MEC",
+    "cik": "1766368",
+    "exchange": "NYSE",
+    "sec_name": "Mayville Engineering Company, Inc.",
+    "sic": "Metal Forgings & Stampings",
+    "fiscal_year_end": "1231",
+    "last_annual_report": "2026-03-04"
+   },
+   "former_sec_filer": null,
+   "ownership": {
+    "state": "INDEPENDENT",
+    "effective": "",
+    "counterparty": "",
+    "summary": "no ownership change found in the 2026-12-04 sweep (absence of a finding, not proof that none exists)",
+    "evidence": []
+   },
+   "corporate_events_2025_09_on": [
+    "underwritten offering of 4,348,000 shares (8-K 2026-05-21)",
+    "8-K Item 2.01 2025-07-01 (acquisition)"
+   ],
+   "prior_exposure": "none",
+   "aliases": [
+    "mayville engineering",
+    "mayville engineering company, inc.",
+    "mec"
+   ],
+   "collision_risks": [],
+   "notes": "",
+   "site_access": "readable by safe_fetch",
+   "domain_probes": [
+    {
+     "candidate_domain": "mecinc.com",
+     "final_host": "www.mecinc.com",
+     "safe_fetch_status": 200,
+     "safe_fetch_failure": "",
+     "title": "MEC: The Leading Supply Chain Partner for OEM Manufacturers"
+    }
+   ],
+   "identity_status": "VERIFIED_WITH_CHANGE",
+   "identity_confidence": "HIGH",
+   "last_verified": "2026-12-04"
+  },
+  {
+   "position": 26,
+   "batch": 2,
+   "category": "E",
+   "category_name": "Industrial equipment",
+   "name_as_listed": "Twin Disc",
+   "split": "COMMERCIAL",
+   "analysis_target": "Twin Disc",
+   "legal_name": "Twin Disc, Incorporated",
+   "primary_domain": "twindisc.com",
+   "hq_country": "United States",
+   "public_listing": {
+    "ticker": "TWIN",
+    "cik": "100378",
+    "exchange": "Nasdaq",
+    "sec_name": "TWIN DISC INC",
+    "sic": "General Industrial Machinery & Equipment",
+    "fiscal_year_end": "0630",
+    "last_annual_report": "2026-09-04"
+   },
+   "former_sec_filer": null,
+   "ownership": {
+    "state": "INDEPENDENT",
+    "effective": "",
+    "counterparty": "",
+    "summary": "no ownership change found in the 2026-12-04 sweep (absence of a finding, not proof that none exists)",
+    "evidence": []
+   },
+   "corporate_events_2025_09_on": [],
+   "prior_exposure": "none",
+   "aliases": [
+    "twin",
+    "twin disc",
+    "twin disc, incorporated"
+   ],
+   "collision_risks": [],
+   "notes": "FY ends Jun 30",
+   "site_access": "readable by safe_fetch",
+   "domain_probes": [
+    {
+     "candidate_domain": "twindisc.com",
+     "final_host": "twindisc.com",
+     "safe_fetch_status": 200,
+     "safe_fetch_failure": "",
+     "title": "Twin Disc | Leader In Power Transmission Technology"
+    }
+   ],
+   "identity_status": "VERIFIED",
+   "identity_confidence": "HIGH",
+   "last_verified": "2026-12-04"
+  },
+  {
+   "position": 27,
+   "batch": 2,
+   "category": "E",
+   "category_name": "Industrial equipment",
+   "name_as_listed": "Helios Technologies",
+   "split": "COMMERCIAL",
+   "analysis_target": "Helios Technologies",
+   "legal_name": "Helios Technologies, Inc.",
+   "primary_domain": "heliostechnologies.com",
+   "hq_country": "United States",
+   "public_listing": {
+    "ticker": "HLIO",
+    "cik": "1024795",
+    "exchange": "NYSE",
+    "sec_name": "HELIOS TECHNOLOGIES, INC.",
+    "sic": "Miscellaneous Fabricated Metal Products",
+    "fiscal_year_end": "1230",
+    "last_annual_report": "2026-03-03"
+   },
+   "former_sec_filer": null,
+   "ownership": {
+    "state": "INDEPENDENT",
+    "effective": "",
+    "counterparty": "",
+    "summary": "no ownership change found in the 2026-12-04 sweep (absence of a finding, not proof that none exists)",
+    "evidence": []
+   },
+   "corporate_events_2025_09_on": [],
+   "prior_exposure": "none",
+   "aliases": [
+    "helios technologies",
+    "helios technologies, inc.",
+    "hlio"
+   ],
+   "collision_risks": [
+    "Helios (many unrelated firms)"
+   ],
+   "notes": "",
+   "site_access": "readable by safe_fetch",
+   "domain_probes": [
+    {
+     "candidate_domain": "heliostechnologies.com",
+     "final_host": "www.heliostechnologies.com",
+     "safe_fetch_status": 200,
+     "safe_fetch_failure": "",
+     "title": "Helios Technologies (HLIO)"
+    },
+    {
+     "candidate_domain": "hlio.com",
+     "final_host": "hlio.com",
+     "safe_fetch_status": null,
+     "safe_fetch_failure": "connection",
+     "title": ""
+    }
+   ],
+   "identity_status": "VERIFIED",
+   "identity_confidence": "HIGH",
+   "last_verified": "2026-12-04"
+  },
+  {
+   "position": 28,
+   "batch": 2,
+   "category": "E",
+   "category_name": "Industrial equipment",
+   "name_as_listed": "Standex International",
+   "split": "COMMERCIAL",
+   "analysis_target": "Standex",
+   "legal_name": "Standex International Corporation",
+   "primary_domain": "standex.com",
+   "hq_country": "United States",
+   "public_listing": {
+    "ticker": "SXI",
+    "cik": "310354",
+    "exchange": "NYSE",
+    "sec_name": "STANDEX INTERNATIONAL CORP/DE/",
+    "sic": "Refrigeration & Service Industry Machinery",
+    "fiscal_year_end": "0630",
+    "last_annual_report": "2026-08-14"
+   },
+   "former_sec_filer": null,
+   "ownership": {
+    "state": "INDEPENDENT",
+    "effective": "",
+    "counterparty": "",
+    "summary": "no ownership change found in the 2026-12-04 sweep (absence of a finding, not proof that none exists)",
+    "evidence": []
+   },
+   "corporate_events_2025_09_on": [
+    "bought the remaining 9.90% minority interest in Narayan (8-K 2026-07-02)"
+   ],
+   "prior_exposure": "none",
+   "aliases": [
+    "standex",
+    "standex international",
+    "standex international corporation",
+    "sxi"
+   ],
+   "collision_risks": [],
+   "notes": "FY ends Jun 30",
+   "site_access": "readable by safe_fetch",
+   "domain_probes": [
+    {
+     "candidate_domain": "standex.com",
+     "final_host": "standex.com",
+     "safe_fetch_status": 200,
+     "safe_fetch_failure": "",
+     "title": "Engineered Components Company | Standex"
+    }
+   ],
+   "identity_status": "VERIFIED_WITH_CHANGE",
+   "identity_confidence": "HIGH",
+   "last_verified": "2026-12-04"
+  },
+  {
+   "position": 29,
+   "batch": 2,
+   "category": "F",
+   "category_name": "Building products and metals",
+   "name_as_listed": "Quanex",
+   "split": "COMMERCIAL",
+   "analysis_target": "Quanex",
+   "legal_name": "Quanex Building Products Corporation",
+   "primary_domain": "quanex.com",
+   "hq_country": "United States",
+   "public_listing": {
+    "ticker": "NX",
+    "cik": "1423221",
+    "exchange": "NYSE",
+    "sec_name": "Quanex Building Products CORP",
+    "sic": "Rolling Drawing & Extruding of  Nonferrous Metals",
+    "fiscal_year_end": "1031",
+    "last_annual_report": "2025-12-12"
+   },
+   "former_sec_filer": null,
+   "ownership": {
+    "state": "INDEPENDENT",
+    "effective": "",
+    "counterparty": "",
+    "summary": "no ownership change found in the 2026-12-04 sweep (absence of a finding, not proof that none exists)",
+    "evidence": []
+   },
+   "corporate_events_2025_09_on": [],
+   "prior_exposure": "none",
+   "aliases": [
+    "nx",
+    "quanex",
+    "quanex building products corporation"
+   ],
+   "collision_risks": [
+    "Quanex Corporation (pre-2008 parent, steel) is the predecessor, not this company"
+   ],
+   "notes": "FY ends Oct 31; FY2026 10-K not yet filed on 2026-12-04",
+   "site_access": "readable by safe_fetch",
+   "domain_probes": [
+    {
+     "candidate_domain": "quanex.com",
+     "final_host": "www.quanex.com",
+     "safe_fetch_status": 200,
+     "safe_fetch_failure": "",
+     "title": "Quanex - Our Components are all a Part of Something Bigger"
+    }
+   ],
+   "identity_status": "VERIFIED",
+   "identity_confidence": "HIGH",
+   "last_verified": "2026-12-04"
+  },
+  {
+   "position": 30,
+   "batch": 2,
+   "category": "F",
+   "category_name": "Building products and metals",
+   "name_as_listed": "Gibraltar Industries",
+   "split": "COMMERCIAL",
+   "analysis_target": "Gibraltar Industries",
+   "legal_name": "Gibraltar Industries, Inc.",
+   "primary_domain": "gibraltar1.com",
+   "hq_country": "United States",
+   "public_listing": {
+    "ticker": "ROCK",
+    "cik": "912562",
+    "exchange": "Nasdaq",
+    "sec_name": "GIBRALTAR INDUSTRIES, INC.",
+    "sic": "Steel Works, Blast Furnaces & Rolling & Finishing Mills",
+    "fiscal_year_end": "1231",
+    "last_annual_report": "2026-02-26"
+   },
+   "former_sec_filer": null,
+   "ownership": {
+    "state": "INDEPENDENT",
+    "effective": "",
+    "counterparty": "",
+    "summary": "no ownership change found in the 2026-12-04 sweep (absence of a finding, not proof that none exists)",
+    "evidence": []
+   },
+   "corporate_events_2025_09_on": [
+    "acquisition completed 2026-02-02 under the 2025-11-16 securities purchase agreement (8-K Item 2.01)",
+    "agreed 2026-10-14 to sell The D.S. Brown Company to GCP Applied Technologies / Saint-Gobain (8-K Item 1.01) -- signed"
+   ],
+   "prior_exposure": "none",
+   "aliases": [
+    "gibraltar industries",
+    "gibraltar industries, inc.",
+    "rock"
+   ],
+   "collision_risks": [],
+   "notes": "",
+   "site_access": "readable by safe_fetch",
+   "domain_probes": [
+    {
+     "candidate_domain": "gibraltar1.com",
+     "final_host": "www.gibraltar1.com",
+     "safe_fetch_status": 200,
+     "safe_fetch_failure": "",
+     "title": "Home - Gibraltar Industries"
+    }
+   ],
+   "identity_status": "VERIFIED_WITH_CHANGE",
+   "identity_confidence": "HIGH",
+   "last_verified": "2026-12-04"
+  },
+  {
+   "position": 31,
+   "batch": 2,
+   "category": "F",
+   "category_name": "Building products and metals",
+   "name_as_listed": "Insteel Industries",
+   "split": "COMMERCIAL",
+   "analysis_target": "Insteel Industries",
+   "legal_name": "Insteel Industries Inc.",
+   "primary_domain": "insteel.com",
+   "hq_country": "United States",
+   "public_listing": {
+    "ticker": "IIIN",
+    "cik": "764401",
+    "exchange": "NYSE",
+    "sec_name": "INSTEEL INDUSTRIES INC",
+    "sic": "Steel Works, Blast Furnaces & Rolling & Finishing Mills",
+    "fiscal_year_end": "1003",
+    "last_annual_report": "2026-10-29"
+   },
+   "former_sec_filer": null,
+   "ownership": {
+    "state": "INDEPENDENT",
+    "effective": "",
+    "counterparty": "",
+    "summary": "no ownership change found in the 2026-12-04 sweep (absence of a finding, not proof that none exists)",
+    "evidence": []
+   },
+   "corporate_events_2025_09_on": [],
+   "prior_exposure": "none",
+   "aliases": [
+    "iiin",
+    "insteel industries",
+    "insteel industries inc."
+   ],
+   "collision_risks": [],
+   "notes": "FY ends ~Oct 3",
+   "site_access": "readable by safe_fetch",
+   "domain_probes": [
+    {
+     "candidate_domain": "insteel.com",
+     "final_host": "insteel.com",
+     "safe_fetch_status": 200,
+     "safe_fetch_failure": "",
+     "title": "Insteel Industries Inc. - Overview"
+    }
+   ],
+   "identity_status": "VERIFIED",
+   "identity_confidence": "HIGH",
+   "last_verified": "2026-12-04"
+  },
+  {
+   "position": 32,
+   "batch": 2,
+   "category": "F",
+   "category_name": "Building products and metals",
+   "name_as_listed": "LSI Industries",
+   "split": "COMMERCIAL",
+   "analysis_target": "LSI Industries",
+   "legal_name": "LSI Industries Inc.",
+   "primary_domain": "lsicorp.com",
+   "hq_country": "United States",
+   "public_listing": {
+    "ticker": "LYTS",
+    "cik": "763532",
+    "exchange": "Nasdaq",
+    "sec_name": "LSI INDUSTRIES INC",
+    "sic": "Electric Lighting & Wiring Equipment",
+    "fiscal_year_end": "0630",
+    "last_annual_report": "2026-09-03"
+   },
+   "former_sec_filer": null,
+   "ownership": {
+    "state": "INDEPENDENT",
+    "effective": "",
+    "counterparty": "",
+    "summary": "no ownership change found in the 2026-12-04 sweep (absence of a finding, not proof that none exists)",
+    "evidence": []
+   },
+   "corporate_events_2025_09_on": [
+    "acquired SRR Holdings (Royston) -- merger agreement 2026-02-20, closed 2026-03-24 (8-K Item 2.01)"
+   ],
+   "prior_exposure": "none",
+   "aliases": [
+    "lsi industries",
+    "lsi industries inc.",
+    "lyts"
+   ],
+   "collision_risks": [],
+   "notes": "FY ends Jun 30",
+   "site_access": "readable by safe_fetch",
+   "domain_probes": [
+    {
+     "candidate_domain": "lsicorp.com",
+     "final_host": "lsicorp.com",
+     "safe_fetch_status": 200,
+     "safe_fetch_failure": "",
+     "title": "LSI Industries - Powerful Solutions for Your Business"
+    }
+   ],
+   "identity_status": "VERIFIED_WITH_CHANGE",
+   "identity_confidence": "HIGH",
+   "last_verified": "2026-12-04"
+  },
+  {
+   "position": 33,
+   "batch": 2,
+   "category": "F",
+   "category_name": "Building products and metals",
+   "name_as_listed": "JELD-WEN",
+   "split": "COMMERCIAL",
+   "analysis_target": "JELD-WEN",
+   "legal_name": "JELD-WEN Holding, Inc.",
+   "primary_domain": "jeld-wen.com",
+   "hq_country": "United States",
+   "public_listing": {
+    "ticker": "JELD",
+    "cik": "1674335",
+    "exchange": "NYSE",
+    "sec_name": "JELD-WEN Holding, Inc.",
+    "sic": "Millwood, Veneer, Plywood, & Structural Wood Members",
+    "fiscal_year_end": "1231",
+    "last_annual_report": "2026-02-23"
+   },
+   "former_sec_filer": null,
+   "ownership": {
+    "state": "INDEPENDENT",
+    "effective": "",
+    "counterparty": "",
+    "summary": "no ownership change found in the 2026-12-04 sweep (absence of a finding, not proof that none exists)",
+    "evidence": []
+   },
+   "corporate_events_2025_09_on": [
+    "debt exchange closed 2026-11-20: 2027 notes exchanged for first-lien notes due 2031 (8-K); management had cited going-concern risk if not completed"
+   ],
+   "prior_exposure": "none",
+   "aliases": [
+    "jeld",
+    "jeld-wen",
+    "jeld-wen holding, inc."
+   ],
+   "collision_risks": [],
+   "notes": "",
+   "site_access": "readable by safe_fetch",
+   "domain_probes": [
+    {
+     "candidate_domain": "jeld-wen.com",
+     "final_host": "www.jeld-wen.com",
+     "safe_fetch_status": 200,
+     "safe_fetch_failure": "",
+     "title": ""
+    }
+   ],
+   "identity_status": "VERIFIED_WITH_CHANGE",
+   "identity_confidence": "HIGH",
+   "last_verified": "2026-12-04"
+  },
+  {
+   "position": 34,
+   "batch": 2,
+   "category": "G",
+   "category_name": "Food and consumer",
+   "name_as_listed": "J&J Snack Foods",
+   "split": "COMMERCIAL",
+   "analysis_target": "J&J Snack Foods",
+   "legal_name": "J&J Snack Foods Corp.",
+   "primary_domain": "jjsnack.com",
+   "hq_country": "United States",
+   "public_listing": {
+    "ticker": "JJSF",
+    "cik": "785956",
+    "exchange": "Nasdaq",
+    "sec_name": "J&J SNACK FOODS CORP",
+    "sic": "Cookies & Crackers",
+    "fiscal_year_end": "0926",
+    "last_annual_report": "2026-11-25"
+   },
+   "former_sec_filer": null,
+   "ownership": {
+    "state": "INDEPENDENT",
+    "effective": "",
+    "counterparty": "",
+    "summary": "no ownership change found in the 2026-12-04 sweep (absence of a finding, not proof that none exists)",
+    "evidence": []
+   },
+   "corporate_events_2025_09_on": [],
+   "prior_exposure": "none",
+   "aliases": [
+    "j&j snack foods",
+    "j&j snack foods corp.",
+    "jjsf"
+   ],
+   "collision_risks": [],
+   "notes": "FY ends late Sep; FY2026 10-K filed 2026-11-25",
+   "site_access": "readable by safe_fetch",
+   "domain_probes": [
+    {
+     "candidate_domain": "jjsnack.com",
+     "final_host": "www.jjsnack.com",
+     "safe_fetch_status": 200,
+     "safe_fetch_failure": "",
+     "title": "J&J Snack Foods | Fun Served Here"
+    }
+   ],
+   "identity_status": "VERIFIED",
+   "identity_confidence": "HIGH",
+   "last_verified": "2026-12-04"
+  },
+  {
+   "position": 35,
+   "batch": 2,
+   "category": "G",
+   "category_name": "Food and consumer",
+   "name_as_listed": "John B. Sanfilippo & Son",
+   "split": "COMMERCIAL",
+   "analysis_target": "John B. Sanfilippo & Son",
+   "legal_name": "John B. Sanfilippo & Son, Inc.",
+   "primary_domain": "jbssinc.com",
+   "hq_country": "United States",
+   "public_listing": {
+    "ticker": "JBSS",
+    "cik": "880117",
+    "exchange": "Nasdaq",
+    "sec_name": "SANFILIPPO JOHN B & SON INC",
+    "sic": "Sugar & Confectionery Products",
+    "fiscal_year_end": "0628",
+    "last_annual_report": "2026-08-19"
+   },
+   "former_sec_filer": null,
+   "ownership": {
+    "state": "INDEPENDENT",
+    "effective": "",
+    "counterparty": "",
+    "summary": "no ownership change found in the 2026-12-04 sweep (absence of a finding, not proof that none exists)",
+    "evidence": []
+   },
+   "corporate_events_2025_09_on": [],
+   "prior_exposure": "none",
+   "aliases": [
+    "jbss",
+    "john b. sanfilippo & son",
+    "john b. sanfilippo & son, inc."
+   ],
+   "collision_risks": [],
+   "notes": "FY ends late Jun",
+   "site_access": "readable by safe_fetch",
+   "domain_probes": [
+    {
+     "candidate_domain": "jbssinc.com",
+     "final_host": "jbssinc.com",
+     "safe_fetch_status": 200,
+     "safe_fetch_failure": "",
+     "title": "The Global Source for Nuts | John B. Sanfilippo & Son, Inc."
+    }
+   ],
+   "identity_status": "VERIFIED",
+   "identity_confidence": "HIGH",
+   "last_verified": "2026-12-04"
+  },
+  {
+   "position": 36,
+   "batch": 2,
+   "category": "G",
+   "category_name": "Food and consumer",
+   "name_as_listed": "Utz Brands",
+   "split": "COMMERCIAL",
+   "analysis_target": "Utz Brands",
+   "legal_name": "Utz Brands, Inc.",
+   "primary_domain": "utzbrands.com",
+   "hq_country": "United States",
+   "public_listing": null,
+   "former_sec_filer": {
+    "cik": "1739566",
+    "until": "2026-11-20"
+   },
+   "ownership": {
+    "state": "ACQUIRED_OPERATING",
+    "effective": "2026-11-20",
+    "counterparty": "Intersnack Group GmbH & Co. KG",
+    "summary": "acquired for $14.25 per Class A share in cash (merger agreement 2026-07-20); NYSE delisting 25-NSE 2026-11-20; Form 15-12G 2026-11-30; now an indirect wholly-owned subsidiary of Intersnack",
+    "evidence": [
+     "https://www.sec.gov/Archives/edgar/data/1739566/000119312526470261/d165801d8k.htm"
+    ]
+   },
+   "corporate_events_2025_09_on": [],
+   "prior_exposure": "none",
+   "aliases": [
+    "utz brands",
+    "utz brands, inc."
+   ],
+   "collision_risks": [],
+   "notes": "FORMER filer since 2026-11-30: the last 10-Q (2026-09-27) is the final public financial record; consumer site utzsnacks.com",
+   "site_access": "readable by safe_fetch",
+   "domain_probes": [
+    {
+     "candidate_domain": "utzbrands.com",
+     "final_host": "www.utzbrands.com",
+     "safe_fetch_status": 200,
+     "safe_fetch_failure": "",
+     "title": "Utz Brands | Corporate Home"
+    },
+    {
+     "candidate_domain": "utzsnacks.com",
+     "final_host": "www.utzsnacks.com",
+     "safe_fetch_status": 200,
+     "safe_fetch_failure": "",
+     "title": "Utz | American Snack Brand, Est. 1921 \u2013 Utz Quality Foods"
+    }
+   ],
+   "identity_status": "VERIFIED_WITH_CHANGE",
+   "identity_confidence": "HIGH",
+   "last_verified": "2026-12-04"
+  },
+  {
+   "position": 37,
+   "batch": 2,
+   "category": "G",
+   "category_name": "Food and consumer",
+   "name_as_listed": "Vita Coco",
+   "split": "COMMERCIAL",
+   "analysis_target": "Vita Coco",
+   "legal_name": "The Vita Coco Company, Inc.",
+   "primary_domain": "vitacoco.com",
+   "hq_country": "United States",
+   "public_listing": {
+    "ticker": "COCO",
+    "cik": "1482981",
+    "exchange": "Nasdaq",
+    "sec_name": "Vita Coco Company, Inc.",
+    "sic": "Beverages",
+    "fiscal_year_end": "1231",
+    "last_annual_report": "2026-02-18"
+   },
+   "former_sec_filer": null,
+   "ownership": {
+    "state": "INDEPENDENT",
+    "effective": "",
+    "counterparty": "",
+    "summary": "no ownership change found in the 2026-12-04 sweep (absence of a finding, not proof that none exists)",
+    "evidence": []
+   },
+   "corporate_events_2025_09_on": [
+    "merger with Copra closed 2026-07-22 with stock consideration (8-K Items 1.01/2.01/3.02)"
+   ],
+   "prior_exposure": "none",
+   "aliases": [
+    "coco",
+    "the vita coco company, inc.",
+    "vita coco"
+   ],
+   "collision_risks": [],
+   "notes": "thevitacococompany.com refuses the fetcher (403); vitacoco.com readable",
+   "site_access": "readable by safe_fetch",
+   "domain_probes": [
+    {
+     "candidate_domain": "thevitacococompany.com",
+     "final_host": "thevitacococompany.com",
+     "safe_fetch_status": 403,
+     "safe_fetch_failure": "http_status",
+     "title": ""
+    },
+    {
+     "candidate_domain": "vitacoco.com",
+     "final_host": "vitacoco.com",
+     "safe_fetch_status": 200,
+     "safe_fetch_failure": "",
+     "title": "Vita Coco"
+    },
+    {
+     "candidate_domain": "investors.thevitacococompany.com",
+     "final_host": "investors.thevitacococompany.com",
+     "safe_fetch_status": 403,
+     "safe_fetch_failure": "http_status",
+     "title": ""
+    }
+   ],
+   "identity_status": "VERIFIED_WITH_CHANGE",
+   "identity_confidence": "HIGH",
+   "last_verified": "2026-12-04"
+  },
+  {
+   "position": 38,
+   "batch": 2,
+   "category": "G",
+   "category_name": "Food and consumer",
+   "name_as_listed": "Lifeway Foods",
+   "split": "COMMERCIAL",
+   "analysis_target": "Lifeway Foods",
+   "legal_name": "Lifeway Foods, Inc.",
+   "primary_domain": "lifewaykefir.com",
+   "hq_country": "United States",
+   "public_listing": {
+    "ticker": "LWAY",
+    "cik": "814586",
+    "exchange": "Nasdaq",
+    "sec_name": "Lifeway Foods, Inc.",
+    "sic": "Dairy Products",
+    "fiscal_year_end": "1231",
+    "last_annual_report": "2026-03-17"
+   },
+   "former_sec_filer": null,
+   "ownership": {
+    "state": "INDEPENDENT",
+    "effective": "",
+    "counterparty": "",
+    "summary": "no ownership change found in the 2026-12-04 sweep (absence of a finding, not proof that none exists)",
+    "evidence": []
+   },
+   "corporate_events_2025_09_on": [
+    "cooperation agreement with Danone North America 2025-09-30; rights plan amended 2025-10-29 (Danone is a major holder)"
+   ],
+   "prior_exposure": "none",
+   "aliases": [
+    "lifeway foods",
+    "lifeway foods, inc.",
+    "lway"
+   ],
+   "collision_risks": [],
+   "notes": "lifewayfoods.com redirects to lifewaykefir.com",
+   "site_access": "readable by safe_fetch",
+   "domain_probes": [
+    {
+     "candidate_domain": "lifewayfoods.com",
+     "final_host": "lifewaykefir.com",
+     "safe_fetch_status": 200,
+     "safe_fetch_failure": "",
+     "title": "Lifeway Kefir"
+    },
+    {
+     "candidate_domain": "lifewaykefir.com",
+     "final_host": "lifewaykefir.com",
+     "safe_fetch_status": 200,
+     "safe_fetch_failure": "",
+     "title": "Lifeway Kefir"
+    }
+   ],
+   "identity_status": "VERIFIED_WITH_CHANGE",
+   "identity_confidence": "HIGH",
+   "last_verified": "2026-12-04"
+  },
+  {
+   "position": 39,
+   "batch": 2,
+   "category": "H",
+   "category_name": "Distribution and dealers",
+   "name_as_listed": "DXP Enterprises",
+   "split": "COMMERCIAL",
+   "analysis_target": "DXP Enterprises",
+   "legal_name": "DXP Enterprises, Inc.",
+   "primary_domain": "dxpe.com",
+   "hq_country": "United States",
+   "public_listing": {
+    "ticker": "DXPE",
+    "cik": "1020710",
+    "exchange": "Nasdaq",
+    "sec_name": "DXP ENTERPRISES INC",
+    "sic": "Wholesale-Industrial Machinery & Equipment",
+    "fiscal_year_end": "1231",
+    "last_annual_report": "2026-02-26"
+   },
+   "former_sec_filer": null,
+   "ownership": {
+    "state": "INDEPENDENT",
+    "effective": "",
+    "counterparty": "",
+    "summary": "no ownership change found in the 2026-12-04 sweep (absence of a finding, not proof that none exists)",
+    "evidence": []
+   },
+   "corporate_events_2025_09_on": [],
+   "prior_exposure": "none",
+   "aliases": [
+    "dxp enterprises",
+    "dxp enterprises, inc.",
+    "dxpe"
+   ],
+   "collision_risks": [],
+   "notes": "",
+   "site_access": "readable by safe_fetch",
+   "domain_probes": [
+    {
+     "candidate_domain": "dxpe.com",
+     "final_host": "www.dxpe.com",
+     "safe_fetch_status": 200,
+     "safe_fetch_failure": "",
+     "title": "MRO Industrial Distribution and Supply - DXP Enterprises"
+    }
+   ],
+   "identity_status": "VERIFIED",
+   "identity_confidence": "HIGH",
+   "last_verified": "2026-12-04"
+  },
+  {
+   "position": 40,
+   "batch": 2,
+   "category": "H",
+   "category_name": "Distribution and dealers",
+   "name_as_listed": "Global Industrial",
+   "split": "COMMERCIAL",
+   "analysis_target": "Global Industrial",
+   "legal_name": "Global Industrial Company",
+   "primary_domain": "globalindustrial.com",
+   "hq_country": "United States",
+   "public_listing": {
+    "ticker": "GIC",
+    "cik": "945114",
+    "exchange": "NYSE",
+    "sec_name": "GLOBAL INDUSTRIAL Co",
+    "sic": "Wholesale-Industrial Machinery & Equipment",
+    "fiscal_year_end": "1231",
+    "last_annual_report": "2026-02-27"
+   },
+   "former_sec_filer": null,
+   "ownership": {
+    "state": "INDEPENDENT",
+    "effective": "",
+    "counterparty": "",
+    "summary": "no ownership change found in the 2026-12-04 sweep (absence of a finding, not proof that none exists)",
+    "evidence": []
+   },
+   "corporate_events_2025_09_on": [],
+   "prior_exposure": "none",
+   "aliases": [
+    "gic",
+    "global industrial",
+    "global industrial company"
+   ],
+   "collision_risks": [
+    "generic phrase; Global Industries Ltd (offshore construction, acquired 2011) is unrelated"
+   ],
+   "notes": "globalindustrial.com refuses the fetcher (403); SEC filings readable",
+   "site_access": "REFUSES the product fetcher (403/redirect) -- recorded, not bypassed",
+   "domain_probes": [
+    {
+     "candidate_domain": "globalindustrial.com",
+     "final_host": "www.globalindustrial.com",
+     "safe_fetch_status": 403,
+     "safe_fetch_failure": "http_status",
+     "title": ""
+    },
+    {
+     "candidate_domain": "www.globalindustrial.com",
+     "final_host": "www.globalindustrial.com",
+     "safe_fetch_status": 403,
+     "safe_fetch_failure": "http_status",
+     "title": ""
+    }
+   ],
+   "identity_status": "VERIFIED",
+   "identity_confidence": "HIGH",
+   "last_verified": "2026-12-04"
+  },
+  {
+   "position": 41,
+   "batch": 2,
+   "category": "H",
+   "category_name": "Distribution and dealers",
+   "name_as_listed": "Transcat",
+   "split": "COMMERCIAL",
+   "analysis_target": "Transcat",
+   "legal_name": "Transcat, Inc.",
+   "primary_domain": "transcat.com",
+   "hq_country": "United States",
+   "public_listing": {
+    "ticker": "TRNS",
+    "cik": "99302",
+    "exchange": "Nasdaq",
+    "sec_name": "TRANSCAT INC",
+    "sic": "Instruments For Meas & Testing of  Electricity & Elec Signals",
+    "fiscal_year_end": "0327",
+    "last_annual_report": "2026-05-27"
+   },
+   "former_sec_filer": null,
+   "ownership": {
+    "state": "INDEPENDENT",
+    "effective": "",
+    "counterparty": "",
+    "summary": "no ownership change found in the 2026-12-04 sweep (absence of a finding, not proof that none exists)",
+    "evidence": []
+   },
+   "corporate_events_2025_09_on": [
+    "CEO transition 2026-03-06 (8-K Item 5.02)",
+    "acquisition 8-K Item 2.01 2025-08-05"
+   ],
+   "prior_exposure": "none",
+   "aliases": [
+    "transcat",
+    "transcat, inc.",
+    "trns"
+   ],
+   "collision_risks": [],
+   "notes": "FY ends late Mar",
+   "site_access": "readable by safe_fetch",
+   "domain_probes": [
+    {
+     "candidate_domain": "transcat.com",
+     "final_host": "www.transcat.com",
+     "safe_fetch_status": 200,
+     "safe_fetch_failure": "",
+     "title": "Accredited Calibration & Test Equipment Solutions | Transcat"
+    }
+   ],
+   "identity_status": "VERIFIED_WITH_CHANGE",
+   "identity_confidence": "HIGH",
+   "last_verified": "2026-12-04"
+  },
+  {
+   "position": 42,
+   "batch": 2,
+   "category": "H",
+   "category_name": "Distribution and dealers",
+   "name_as_listed": "Titan Machinery",
+   "split": "COMMERCIAL",
+   "analysis_target": "Titan Machinery",
+   "legal_name": "Titan Machinery Inc.",
+   "primary_domain": "titanmachinery.com",
+   "hq_country": "United States",
+   "public_listing": {
+    "ticker": "TITN",
+    "cik": "1409171",
+    "exchange": "Nasdaq",
+    "sec_name": "Titan Machinery Inc.",
+    "sic": "Retail-Retail Stores, NEC",
+    "fiscal_year_end": "0131",
+    "last_annual_report": "2026-03-31"
+   },
+   "former_sec_filer": null,
+   "ownership": {
+    "state": "INDEPENDENT",
+    "effective": "",
+    "counterparty": "",
+    "summary": "no ownership change found in the 2026-12-04 sweep (absence of a finding, not proof that none exists)",
+    "evidence": []
+   },
+   "corporate_events_2025_09_on": [],
+   "prior_exposure": "none",
+   "aliases": [
+    "titan machinery",
+    "titan machinery inc.",
+    "titn"
+   ],
+   "collision_risks": [],
+   "notes": "FY ends Jan 31",
+   "site_access": "readable by safe_fetch",
+   "domain_probes": [
+    {
+     "candidate_domain": "titanmachinery.com",
+     "final_host": "www.titanmachinery.com",
+     "safe_fetch_status": 200,
+     "safe_fetch_failure": "",
+     "title": "Farm and Construction Equipment Dealer | Titan Machinery"
+    }
+   ],
+   "identity_status": "VERIFIED",
+   "identity_confidence": "HIGH",
+   "last_verified": "2026-12-04"
+  },
+  {
+   "position": 43,
+   "batch": 2,
+   "category": "H",
+   "category_name": "Distribution and dealers",
+   "name_as_listed": "Rush Enterprises",
+   "split": "COMMERCIAL",
+   "analysis_target": "Rush Enterprises",
+   "legal_name": "Rush Enterprises, Inc.",
+   "primary_domain": "rushenterprises.com",
+   "hq_country": "United States",
+   "public_listing": {
+    "ticker": "RUSHA",
+    "cik": "1012019",
+    "exchange": "Nasdaq",
+    "sec_name": "RUSH ENTERPRISES INC \\TX\\",
+    "sic": "Retail-Auto Dealers & Gasoline Stations",
+    "fiscal_year_end": "1231",
+    "last_annual_report": "2026-02-25"
+   },
+   "former_sec_filer": null,
+   "ownership": {
+    "state": "INDEPENDENT",
+    "effective": "",
+    "counterparty": "",
+    "summary": "no ownership change found in the 2026-12-04 sweep (absence of a finding, not proof that none exists)",
+    "evidence": []
+   },
+   "corporate_events_2025_09_on": [],
+   "prior_exposure": "none",
+   "aliases": [
+    "rush enterprises",
+    "rush enterprises, inc.",
+    "rusha"
+   ],
+   "collision_risks": [],
+   "notes": "two share classes RUSHA/RUSHB, one CIK",
+   "site_access": "readable by safe_fetch",
+   "domain_probes": [
+    {
+     "candidate_domain": "rushenterprises.com",
+     "final_host": "www.rushenterprises.com",
+     "safe_fetch_status": 200,
+     "safe_fetch_failure": "",
+     "title": "Commercial Truck Sales, Leasing & Rental | Rush Enterprises"
+    }
+   ],
+   "identity_status": "VERIFIED",
+   "identity_confidence": "HIGH",
+   "last_verified": "2026-12-04"
+  },
+  {
+   "position": 44,
+   "batch": 2,
+   "category": "I",
+   "category_name": "Trucking and logistics",
+   "name_as_listed": "Heartland Express",
+   "split": "COMMERCIAL",
+   "analysis_target": "Heartland Express",
+   "legal_name": "Heartland Express, Inc.",
+   "primary_domain": "heartlandexpress.com",
+   "hq_country": "United States",
+   "public_listing": {
+    "ticker": "HTLD",
+    "cik": "799233",
+    "exchange": "Nasdaq",
+    "sec_name": "HEARTLAND EXPRESS INC",
+    "sic": "Trucking (No Local)",
+    "fiscal_year_end": "1231",
+    "last_annual_report": "2026-03-03"
+   },
+   "former_sec_filer": null,
+   "ownership": {
+    "state": "INDEPENDENT",
+    "effective": "",
+    "counterparty": "",
+    "summary": "no ownership change found in the 2026-12-04 sweep (absence of a finding, not proof that none exists)",
+    "evidence": []
+   },
+   "corporate_events_2025_09_on": [],
+   "prior_exposure": "none",
+   "aliases": [
+    "heartland express",
+    "heartland express, inc.",
+    "htld"
+   ],
+   "collision_risks": [],
+   "notes": "",
+   "site_access": "readable by safe_fetch",
+   "domain_probes": [
+    {
+     "candidate_domain": "heartlandexpress.com",
+     "final_host": "www.heartlandexpress.com",
+     "safe_fetch_status": 200,
+     "safe_fetch_failure": "",
+     "title": "Heartland Express - We\u2019re giving truck drivers the best pay, the best trucks, and the best experience."
+    }
+   ],
+   "identity_status": "VERIFIED",
+   "identity_confidence": "HIGH",
+   "last_verified": "2026-12-04"
+  },
+  {
+   "position": 45,
+   "batch": 2,
+   "category": "I",
+   "category_name": "Trucking and logistics",
+   "name_as_listed": "Marten Transport",
+   "split": "COMMERCIAL",
+   "analysis_target": "Marten Transport",
+   "legal_name": "Marten Transport, Ltd.",
+   "primary_domain": "marten.com",
+   "hq_country": "United States",
+   "public_listing": {
+    "ticker": "MRTN",
+    "cik": "799167",
+    "exchange": "Nasdaq",
+    "sec_name": "MARTEN TRANSPORT LTD",
+    "sic": "Trucking (No Local)",
+    "fiscal_year_end": "1231",
+    "last_annual_report": "2026-02-27"
+   },
+   "former_sec_filer": null,
+   "ownership": {
+    "state": "INDEPENDENT",
+    "effective": "",
+    "counterparty": "",
+    "summary": "no ownership change found in the 2026-12-04 sweep (absence of a finding, not proof that none exists)",
+    "evidence": []
+   },
+   "corporate_events_2025_09_on": [],
+   "prior_exposure": "none",
+   "aliases": [
+    "marten transport",
+    "marten transport, ltd.",
+    "mrtn"
+   ],
+   "collision_risks": [],
+   "notes": "",
+   "site_access": "readable by safe_fetch",
+   "domain_probes": [
+    {
+     "candidate_domain": "marten.com",
+     "final_host": "www.marten.com",
+     "safe_fetch_status": 200,
+     "safe_fetch_failure": "",
+     "title": "Marten Transport - Expect the Best"
+    }
+   ],
+   "identity_status": "VERIFIED",
+   "identity_confidence": "HIGH",
+   "last_verified": "2026-12-04"
+  },
+  {
+   "position": 46,
+   "batch": 2,
+   "category": "I",
+   "category_name": "Trucking and logistics",
+   "name_as_listed": "Covenant Logistics",
+   "split": "COMMERCIAL",
+   "analysis_target": "Covenant Logistics",
+   "legal_name": "Covenant Logistics Group, Inc.",
+   "primary_domain": "covenantlogistics.com",
+   "hq_country": "United States",
+   "public_listing": {
+    "ticker": "CVLG",
+    "cik": "928658",
+    "exchange": "NYSE",
+    "sec_name": "COVENANT LOGISTICS GROUP, INC.",
+    "sic": "Trucking (No Local)",
+    "fiscal_year_end": "1231",
+    "last_annual_report": "2026-02-27"
+   },
+   "former_sec_filer": null,
+   "ownership": {
+    "state": "INDEPENDENT",
+    "effective": "",
+    "counterparty": "",
+    "summary": "no ownership change found in the 2026-12-04 sweep (absence of a finding, not proof that none exists)",
+    "evidence": []
+   },
+   "corporate_events_2025_09_on": [],
+   "prior_exposure": "none",
+   "aliases": [
+    "covenant logistics",
+    "covenant logistics group, inc.",
+    "cvlg"
+   ],
+   "collision_risks": [
+    "Covenant Health, Covenant Physician Partners are unrelated"
+   ],
+   "notes": "",
+   "site_access": "readable by safe_fetch",
+   "domain_probes": [
+    {
+     "candidate_domain": "covenantlogistics.com",
+     "final_host": "www.covenantlogistics.com",
+     "safe_fetch_status": 200,
+     "safe_fetch_failure": "",
+     "title": "Supply Chain & Logistics Solutions | Covenant Logistics"
+    }
+   ],
+   "identity_status": "VERIFIED",
+   "identity_confidence": "HIGH",
+   "last_verified": "2026-12-04"
+  },
+  {
+   "position": 47,
+   "batch": 2,
+   "category": "J",
+   "category_name": "Chemicals and materials",
+   "name_as_listed": "Hawkins",
+   "split": "COMMERCIAL",
+   "analysis_target": "Hawkins",
+   "legal_name": "Hawkins, Inc.",
+   "primary_domain": "hawkinsinc.com",
+   "hq_country": "United States",
+   "public_listing": {
+    "ticker": "HWKN",
+    "cik": "46250",
+    "exchange": "Nasdaq",
+    "sec_name": "HAWKINS INC",
+    "sic": "Wholesale-Chemicals & Allied Products",
+    "fiscal_year_end": "0328",
+    "last_annual_report": "2026-05-13"
+   },
+   "former_sec_filer": null,
+   "ownership": {
+    "state": "INDEPENDENT",
+    "effective": "",
+    "counterparty": "",
+    "summary": "no ownership change found in the 2026-12-04 sweep (absence of a finding, not proof that none exists)",
+    "evidence": []
+   },
+   "corporate_events_2025_09_on": [],
+   "prior_exposure": "none",
+   "aliases": [
+    "hawkins",
+    "hawkins, inc.",
+    "hwkn"
+   ],
+   "collision_risks": [
+    "Hawkins Cookers (India), Hawkins Delafield & Wood (law firm) are different companies"
+   ],
+   "notes": "FY ends late Mar",
+   "site_access": "readable by safe_fetch",
+   "domain_probes": [
+    {
+     "candidate_domain": "hawkinsinc.com",
+     "final_host": "www.hawkinsinc.com",
+     "safe_fetch_status": 200,
+     "safe_fetch_failure": "",
+     "title": "Quality Chemicals, Ingredients, Equipment & Service - Hawkins"
+    }
+   ],
+   "identity_status": "VERIFIED",
+   "identity_confidence": "HIGH",
+   "last_verified": "2026-12-04"
+  },
+  {
+   "position": 48,
+   "batch": 2,
+   "category": "J",
+   "category_name": "Chemicals and materials",
+   "name_as_listed": "Core Molding Technologies",
+   "split": "COMMERCIAL",
+   "analysis_target": "Core Molding Technologies",
+   "legal_name": "Core Molding Technologies, Inc.",
+   "primary_domain": "coremt.com",
+   "hq_country": "United States",
+   "public_listing": {
+    "ticker": "CMT",
+    "cik": "1026655",
+    "exchange": "NYSE",
+    "sec_name": "CORE MOLDING TECHNOLOGIES INC",
+    "sic": "Plastics Products, NEC",
+    "fiscal_year_end": "1231",
+    "last_annual_report": "2026-03-10"
+   },
+   "former_sec_filer": null,
+   "ownership": {
+    "state": "INDEPENDENT",
+    "effective": "",
+    "counterparty": "",
+    "summary": "no ownership change found in the 2026-12-04 sweep (absence of a finding, not proof that none exists)",
+    "evidence": []
+   },
+   "corporate_events_2025_09_on": [],
+   "prior_exposure": "none",
+   "aliases": [
+    "cmt",
+    "core molding technologies",
+    "core molding technologies, inc."
+   ],
+   "collision_risks": [],
+   "notes": "",
+   "site_access": "readable by safe_fetch",
+   "domain_probes": [
+    {
+     "candidate_domain": "coremt.com",
+     "final_host": "coremt.com",
+     "safe_fetch_status": 200,
+     "safe_fetch_failure": "",
+     "title": "Thermoset & Thermoplastic Compression & Injection Molding"
+    }
+   ],
+   "identity_status": "VERIFIED",
+   "identity_confidence": "HIGH",
+   "last_verified": "2026-12-04"
+  },
+  {
+   "position": 49,
+   "batch": 2,
+   "category": "J",
+   "category_name": "Chemicals and materials",
+   "name_as_listed": "Myers Industries",
+   "split": "COMMERCIAL",
+   "analysis_target": "Myers Industries",
+   "legal_name": "Myers Industries, Inc.",
+   "primary_domain": "myersindustries.com",
+   "hq_country": "United States",
+   "public_listing": {
+    "ticker": "MYE",
+    "cik": "69488",
+    "exchange": "NYSE",
+    "sec_name": "MYERS INDUSTRIES INC",
+    "sic": "Plastics Products, NEC",
+    "fiscal_year_end": "1231",
+    "last_annual_report": "2026-03-05"
+   },
+   "former_sec_filer": null,
+   "ownership": {
+    "state": "INDEPENDENT",
+    "effective": "",
+    "counterparty": "",
+    "summary": "no ownership change found in the 2026-12-04 sweep (absence of a finding, not proof that none exists)",
+    "evidence": []
+   },
+   "corporate_events_2025_09_on": [
+    "sold Myers Tire Supply to TAPS Holdings 2026-08-31 (8-K Item 1.01): the Distribution segment's main business left"
+   ],
+   "prior_exposure": "none",
+   "aliases": [
+    "mye",
+    "myers industries",
+    "myers industries, inc."
+   ],
+   "collision_risks": [
+    "Myers Tire Supply now belongs to TAPS Holdings"
+   ],
+   "notes": "",
+   "site_access": "readable by safe_fetch",
+   "domain_probes": [
+    {
+     "candidate_domain": "myersindustries.com",
+     "final_host": "www.myersindustries.com",
+     "safe_fetch_status": 200,
+     "safe_fetch_failure": "",
+     "title": "Home Page - Myers Industries"
+    }
+   ],
+   "identity_status": "VERIFIED_WITH_CHANGE",
+   "identity_confidence": "HIGH",
+   "last_verified": "2026-12-04"
+  },
+  {
+   "position": 50,
+   "batch": 2,
+   "category": "J",
+   "category_name": "Chemicals and materials",
+   "name_as_listed": "UFP Technologies",
+   "split": "COMMERCIAL",
+   "analysis_target": "UFP Technologies",
+   "legal_name": "UFP Technologies, Inc.",
+   "primary_domain": "ufpt.com",
+   "hq_country": "United States",
+   "public_listing": {
+    "ticker": "UFPT",
+    "cik": "914156",
+    "exchange": "Nasdaq",
+    "sec_name": "UFP TECHNOLOGIES INC",
+    "sic": "Surgical & Medical Instruments & Apparatus",
+    "fiscal_year_end": "1231",
+    "last_annual_report": "2026-02-27"
+   },
+   "former_sec_filer": null,
+   "ownership": {
+    "state": "INDEPENDENT",
+    "effective": "",
+    "counterparty": "",
+    "summary": "no ownership change found in the 2026-12-04 sweep (absence of a finding, not proof that none exists)",
+    "evidence": []
+   },
+   "corporate_events_2025_09_on": [],
+   "prior_exposure": "none",
+   "aliases": [
+    "ufp technologies",
+    "ufp technologies, inc.",
+    "ufpt"
+   ],
+   "collision_risks": [],
+   "notes": "",
+   "site_access": "readable by safe_fetch",
+   "domain_probes": [
+    {
+     "candidate_domain": "ufpt.com",
+     "final_host": "ufpt.com",
+     "safe_fetch_status": 200,
+     "safe_fetch_failure": "",
+     "title": "UFP Technologies"
+    }
+   ],
+   "identity_status": "VERIFIED",
+   "identity_confidence": "HIGH",
+   "last_verified": "2026-12-04"
+  },
+  {
+   "position": 51,
+   "batch": 2,
+   "category": "J",
+   "category_name": "Chemicals and materials",
+   "name_as_listed": "American Vanguard",
+   "split": "COMMERCIAL",
+   "analysis_target": "American Vanguard",
+   "legal_name": "American Vanguard Corporation",
+   "primary_domain": "american-vanguard.com",
+   "hq_country": "United States",
+   "public_listing": {
+    "ticker": "AVD",
+    "cik": "5981",
+    "exchange": "NYSE",
+    "sec_name": "AMERICAN VANGUARD CORP",
+    "sic": "Agricultural Chemicals",
+    "fiscal_year_end": "1231",
+    "last_annual_report": "2026-03-16"
+   },
+   "former_sec_filer": null,
+   "ownership": {
+    "state": "INDEPENDENT",
+    "effective": "",
+    "counterparty": "",
+    "summary": "no ownership change found in the 2026-12-04 sweep (absence of a finding, not proof that none exists)",
+    "evidence": []
+   },
+   "corporate_events_2025_09_on": [
+    "first-lien term loan led by Centerbridge Partners 2026-03-13 (8-K Items 1.01/1.02/2.03)"
+   ],
+   "prior_exposure": "none",
+   "aliases": [
+    "american vanguard",
+    "american vanguard corporation",
+    "avd"
+   ],
+   "collision_risks": [],
+   "notes": "operating subsidiary AMVAC Chemical Corporation (amvac.com)",
+   "site_access": "readable by safe_fetch",
+   "domain_probes": [
+    {
+     "candidate_domain": "american-vanguard.com",
+     "final_host": "www.american-vanguard.com",
+     "safe_fetch_status": 200,
+     "safe_fetch_failure": "",
+     "title": "American Vanguard Corporation"
+    },
+    {
+     "candidate_domain": "amvac.com",
+     "final_host": "www.amvac.com",
+     "safe_fetch_status": 200,
+     "safe_fetch_failure": "",
+     "title": "AMVAC Corporation: Our products. Your progress."
+    }
+   ],
+   "identity_status": "VERIFIED_WITH_CHANGE",
+   "identity_confidence": "HIGH",
+   "last_verified": "2026-12-04"
+  }
+ ]
+}

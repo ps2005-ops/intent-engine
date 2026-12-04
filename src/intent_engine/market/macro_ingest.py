@@ -535,6 +535,104 @@ def federal_reserve_alfred(*, retrieved_at: str, months: int = 24,
     return out
 
 
+#: PHYSICAL-ECONOMY SERIES (commercial-51, 2026-12-04). Every id and title was
+#: read from its FRED series page on 2026-12-04
+#: (reports/commercial51/econ_probe/fred_titles_20261204.json); two candidate
+#: ids were REJECTED there because their titles measured something else
+#: (WPU102502 is copper and brass, not aluminium; WPU0721 is plastic
+#: construction products, not resin). A label is the publisher's title, never
+#: a paraphrase of what the series is hoped to measure.
+#:
+#: id -> (state kind, publisher title, unit, frequency, lag days)
+#: `lag days` is the CONSERVATIVE delay after the period's END (monthly: after
+#: the following month begins; weekly: after the observation date) before a
+#: figure is treated as knowable. When the retrieval already contains a figure
+#: whose assumed date is still in the future, the figure was demonstrably
+#: published earlier than assumed, so it is stamped with the retrieval date --
+#: still never earlier than it could have been known.
+PHYSICAL_SERIES = {
+    "HOUST": (MS.HOUSING, "New Privately-Owned Housing Units Started: Total Units",
+              "thousands of units, SAAR", "monthly", 20),
+    "TLNRESCONS": (MS.CONSTRUCTION, "Total Construction Spending: Nonresidential in the United States",
+                   "millions of dollars, SAAR", "monthly", 33),
+    "NEWORDER": (MS.BUSINESS_INVESTMENT, "Manufacturers' New Orders: Nondefense Capital Goods Excluding Aircraft",
+                 "millions of dollars, SA", "monthly", 35),
+    "TCU": (MS.CAPACITY_UTILIZATION, "Capacity Utilization: Total Index",
+            "percent of capacity", "monthly", 20),
+    "WPU1017": (MS.STEEL_PRICE, "Producer Price Index by Commodity: Metals and Metal Products: Steel Mill Products",
+                "index", "monthly", 18),
+    "WPU102501": (MS.ALUMINUM_PRICE, "Producer Price Index by Commodity: Metals and Metal Products: Aluminum Mill Shapes",
+                  "index", "monthly", 18),
+    "PCU325211325211": (MS.RESIN_PRICE, "Producer Price Index by Industry: Plastics Material and Resin Manufacturing",
+                        "index", "monthly", 18),
+    "WPU061": (MS.CHEMICAL_PRICE, "Producer Price Index by Commodity: Chemicals and Allied Products: Industrial Chemicals",
+               "index", "monthly", 18),
+    "GASDESW": (MS.DIESEL_PRICE, "US Diesel Sales Price (weekly; month-end reading)",
+                "dollars per gallon", "weekly", 3),
+    "PCU484121484121": (MS.FREIGHT_RATE, "Producer Price Index by Industry: General Freight Trucking, Long-Distance Truckload",
+                        "index", "monthly", 18),
+    "FRGSHPUSM649NCIS": (MS.FREIGHT_VOLUME, "Cass Freight Index: Shipments",
+                         "index", "monthly", 20),
+    "CUSR0000SAF11": (MS.FOOD_PRICE, "Consumer Price Index for All Urban Consumers: Food at Home in U.S. City Average",
+                      "index", "monthly", 18),
+    "RSXFS": (MS.CONSUMER_DEMAND, "Advance Retail Sales: Retail Trade",
+              "millions of dollars, SA", "monthly", 18),
+    "WPU01": (MS.FARM_PRICE, "Producer Price Index by Commodity: Farm Products",
+              "index", "monthly", 18),
+    "HTRUCKSSAAR": (MS.HEAVY_TRUCK_DEMAND, "Motor Vehicle Retail Sales: Heavy Weight Trucks",
+                    "millions of units, SAAR", "monthly", 10),
+    "MORTGAGE30US": (MS.MORTGAGE_RATE, "30-Year Fixed Rate Mortgage Average in the United States (weekly; month-end reading)",
+                     "percent", "weekly", 1),
+}
+
+
+def federal_reserve_physical(*, retrieved_at: str, months: int = 24,
+                             fetcher: Optional[Callable] = None
+                             ) -> List[MS.MacroObservation]:
+    """Physical-economy conditions, keyless via FRED, one series per kind."""
+    from . import alfred as AL
+    today = retrieved_at[:10]
+    cutoff = (datetime.date.fromisoformat(today)
+              - datetime.timedelta(days=31 * months)).isoformat()
+    out: List[MS.MacroObservation] = []
+    for sid, (kind, label, unit, freq, lag) in PHYSICAL_SERIES.items():
+        _col, rows = AL.fetch_series(sid, fetcher=fetcher)
+        rows = [(d, v) for d, v in rows if d >= cutoff and v is not None]
+        if freq == "weekly":
+            # Knowability first, then the month's last knowable reading.
+            rows = [(d, v) for d, v in rows if (
+                datetime.date.fromisoformat(d) + datetime.timedelta(days=lag)
+            ).isoformat() <= today]
+            last = {}
+            for d, v in rows:
+                last[d[:7]] = (d, v)
+            rows = [last[m] for m in sorted(last)]
+        for period, value in rows:
+            if freq == "weekly":
+                assumed = (datetime.date.fromisoformat(period)
+                           + datetime.timedelta(days=lag))
+                note = f"weekly publication; assumed knowable {lag} days after the observation date"
+            else:
+                assumed = _next_month_start(period) + datetime.timedelta(days=lag)
+                note = (f"monthly release; assumed knowable {lag} days after the "
+                        "following month begins")
+            published = assumed.isoformat()
+            if published > today:
+                # Present in today's retrieval, so published no later than today.
+                published = today
+                note += ("; present in the retrieval before that assumed date, "
+                         "so stamped with the retrieval date")
+            out.append(MS.MacroObservation(
+                state_kind=kind, area=MS.US, series_id=f"FRED_{sid}",
+                label=label, value=float(value), unit=unit, measure=MS.LEVEL,
+                standing=MS.OBSERVED, reference_period=period[:10],
+                published_at=published,
+                publication_basis=MS.ASSUMED_LAG, retrieved_at=retrieved_at,
+                source="Federal Reserve Economic Data (FRED, keyless)",
+                note=note))
+    return out
+
+
 #: series key -> builder. A new keyless publisher is one entry here.
 SERIES = {
     "treasury_note_rate": treasury_note_rate,
@@ -544,6 +642,7 @@ SERIES = {
     "statistics_canada": statistics_canada,
     "bureau_of_labor_statistics": bureau_of_labor_statistics,
     "federal_reserve_alfred": federal_reserve_alfred,
+    "federal_reserve_physical": federal_reserve_physical,
 }
 
 
@@ -555,7 +654,7 @@ POST_SERIES = frozenset({"statistics_canada", "bureau_of_labor_statistics"})
 #: Adapters whose fetcher returns CSV text (ALFRED), not JSON. They take their
 #: own injected double; a caller that injected only the JSON fetcher (a test)
 #: skips them rather than letting them reach the live network.
-CSV_SERIES = frozenset({"federal_reserve_alfred"})
+CSV_SERIES = frozenset({"federal_reserve_alfred", "federal_reserve_physical"})
 
 
 def collect(*, retrieved_at: str, only: Sequence[str] = (),

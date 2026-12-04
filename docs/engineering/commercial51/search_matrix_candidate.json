@@ -1,0 +1,3225 @@
+{
+ "summary": {
+  "companies": 51,
+  "cold_ms": 703.3,
+  "p50_ms": 14.1,
+  "p95_ms": 20.3,
+  "status": {
+   "PASS": 10,
+   "PARTIAL": 40,
+   "FAIL": 1
+  },
+  "full_name": {
+   "PASS": 50,
+   "EMPTY": 1,
+   "WRONG_FIRST": 0
+  },
+  "companies_with_wrong_first_any_variant": 12
+ },
+ "rows": [
+  {
+   "prospect_id": 1,
+   "company": "Illumio",
+   "split": "COMMERCIAL",
+   "search_status": "PASS",
+   "full_name_verdict": "PASS",
+   "wrong_company_hazards": [],
+   "queries": [
+    {
+     "kind": "full",
+     "typed": "Illumio",
+     "verdict": "PASS",
+     "ms": 11.3,
+     "top": "Illumio, Inc.",
+     "top_domain": "illumio.com",
+     "top_cik": ""
+    },
+    {
+     "kind": "legal",
+     "typed": "Illumio, Inc.",
+     "verdict": "PASS",
+     "ms": 12.2,
+     "top": "Illumio, Inc.",
+     "top_domain": "illumio.com",
+     "top_cik": ""
+    },
+    {
+     "kind": "domain",
+     "typed": "illumio.com",
+     "verdict": "PASS",
+     "ms": 12.5,
+     "top": "Illumio, Inc.",
+     "top_domain": "illumio.com",
+     "top_cik": ""
+    },
+    {
+     "kind": "prefix",
+     "typed": "Ill",
+     "verdict": "PASS",
+     "ms": 7.5,
+     "top": "Illumio, Inc.",
+     "top_domain": "illumio.com",
+     "top_cik": ""
+    }
+   ]
+  },
+  {
+   "prospect_id": 2,
+   "company": "ReliaQuest",
+   "split": "COMMERCIAL",
+   "search_status": "PASS",
+   "full_name_verdict": "PASS",
+   "wrong_company_hazards": [],
+   "queries": [
+    {
+     "kind": "full",
+     "typed": "ReliaQuest",
+     "verdict": "PASS",
+     "ms": 18.9,
+     "top": "ReliaQuest, LLC",
+     "top_domain": "reliaquest.com",
+     "top_cik": ""
+    },
+    {
+     "kind": "legal",
+     "typed": "ReliaQuest, LLC",
+     "verdict": "PASS",
+     "ms": 21.5,
+     "top": "ReliaQuest, LLC",
+     "top_domain": "reliaquest.com",
+     "top_cik": ""
+    },
+    {
+     "kind": "domain",
+     "typed": "reliaquest.com",
+     "verdict": "PASS",
+     "ms": 20.1,
+     "top": "ReliaQuest, LLC",
+     "top_domain": "reliaquest.com",
+     "top_cik": ""
+    },
+    {
+     "kind": "prefix",
+     "typed": "Relia",
+     "verdict": "PASS",
+     "ms": 16.9,
+     "top": "ReliaQuest, LLC",
+     "top_domain": "reliaquest.com",
+     "top_cik": ""
+    },
+    {
+     "kind": "typo",
+     "typed": "RleiaQuest",
+     "verdict": "PASS",
+     "ms": 14.9,
+     "top": "ReliaQuest, LLC",
+     "top_domain": "reliaquest.com",
+     "top_cik": ""
+    }
+   ]
+  },
+  {
+   "prospect_id": 3,
+   "company": "Barracuda Networks",
+   "split": "COMMERCIAL",
+   "search_status": "PASS",
+   "full_name_verdict": "PASS",
+   "wrong_company_hazards": [],
+   "queries": [
+    {
+     "kind": "full",
+     "typed": "Barracuda Networks",
+     "verdict": "PASS",
+     "ms": 17.2,
+     "top": "Barracuda Networks, Inc.",
+     "top_domain": "barracuda.com",
+     "top_cik": ""
+    },
+    {
+     "kind": "listed",
+     "typed": "Barracuda",
+     "verdict": "PASS",
+     "ms": 18.0,
+     "top": "Barracuda Networks, Inc.",
+     "top_domain": "barracuda.com",
+     "top_cik": ""
+    },
+    {
+     "kind": "legal",
+     "typed": "Barracuda Networks, Inc.",
+     "verdict": "PASS",
+     "ms": 18.5,
+     "top": "Barracuda Networks, Inc.",
+     "top_domain": "barracuda.com",
+     "top_cik": ""
+    },
+    {
+     "kind": "domain",
+     "typed": "barracuda.com",
+     "verdict": "PASS",
+     "ms": 19.4,
+     "top": "Barracuda Networks, Inc.",
+     "top_domain": "barracuda.com",
+     "top_cik": ""
+    },
+    {
+     "kind": "typo",
+     "typed": "Braracuda Networks",
+     "verdict": "PASS",
+     "ms": 14.8,
+     "top": "Barracuda Networks, Inc.",
+     "top_domain": "barracuda.com",
+     "top_cik": ""
+    }
+   ]
+  },
+  {
+   "prospect_id": 4,
+   "company": "Rubrik",
+   "split": "COMMERCIAL",
+   "search_status": "PASS",
+   "full_name_verdict": "PASS",
+   "wrong_company_hazards": [],
+   "queries": [
+    {
+     "kind": "full",
+     "typed": "Rubrik",
+     "verdict": "PASS",
+     "ms": 11.9,
+     "top": "Rubrik, Inc.",
+     "top_domain": "rubrik.com",
+     "top_cik": "0001943896"
+    },
+    {
+     "kind": "legal",
+     "typed": "Rubrik, Inc.",
+     "verdict": "PASS",
+     "ms": 12.9,
+     "top": "Rubrik, Inc.",
+     "top_domain": "rubrik.com",
+     "top_cik": "0001943896"
+    },
+    {
+     "kind": "alias",
+     "typed": "rbrk",
+     "verdict": "PASS",
+     "ms": 8.1,
+     "top": "Rubrik, Inc.",
+     "top_domain": "",
+     "top_cik": "1943896"
+    },
+    {
+     "kind": "domain",
+     "typed": "rubrik.com",
+     "verdict": "PASS",
+     "ms": 14.3,
+     "top": "Rubrik, Inc.",
+     "top_domain": "rubrik.com",
+     "top_cik": "0001943896"
+    },
+    {
+     "kind": "prefix",
+     "typed": "Rub",
+     "verdict": "PASS",
+     "ms": 8.1,
+     "top": "Rubrik, Inc.",
+     "top_domain": "rubrik.com",
+     "top_cik": "0001943896"
+    },
+    {
+     "kind": "typo",
+     "typed": "Rburik",
+     "verdict": "PASS",
+     "ms": 11.8,
+     "top": "Rubrik, Inc.",
+     "top_domain": "rubrik.com",
+     "top_cik": "0001943896"
+    }
+   ]
+  },
+  {
+   "prospect_id": 5,
+   "company": "Dragos",
+   "split": "COMMERCIAL",
+   "search_status": "PASS",
+   "full_name_verdict": "PASS",
+   "wrong_company_hazards": [],
+   "queries": [
+    {
+     "kind": "full",
+     "typed": "Dragos",
+     "verdict": "PASS",
+     "ms": 12.7,
+     "top": "Dragos, Inc.",
+     "top_domain": "dragos.com",
+     "top_cik": ""
+    },
+    {
+     "kind": "legal",
+     "typed": "Dragos, Inc.",
+     "verdict": "PASS",
+     "ms": 15.2,
+     "top": "Dragos, Inc.",
+     "top_domain": "dragos.com",
+     "top_cik": ""
+    },
+    {
+     "kind": "domain",
+     "typed": "dragos.com",
+     "verdict": "PASS",
+     "ms": 17.0,
+     "top": "Dragos, Inc.",
+     "top_domain": "dragos.com",
+     "top_cik": ""
+    },
+    {
+     "kind": "prefix",
+     "typed": "Dra",
+     "verdict": "PASS",
+     "ms": 9.6,
+     "top": "Dragos, Inc.",
+     "top_domain": "dragos.com",
+     "top_cik": ""
+    },
+    {
+     "kind": "typo",
+     "typed": "Dargos",
+     "verdict": "PASS",
+     "ms": 14.0,
+     "top": "Dragos, Inc.",
+     "top_domain": "dragos.com",
+     "top_cik": ""
+    }
+   ]
+  },
+  {
+   "prospect_id": 6,
+   "company": "Okta",
+   "split": "COMMERCIAL",
+   "search_status": "PARTIAL",
+   "full_name_verdict": "PASS",
+   "wrong_company_hazards": [],
+   "queries": [
+    {
+     "kind": "full",
+     "typed": "Okta",
+     "verdict": "PASS",
+     "ms": 9.0,
+     "top": "Okta, Inc.",
+     "top_domain": "okta.com",
+     "top_cik": "1660134"
+    },
+    {
+     "kind": "legal",
+     "typed": "Okta, Inc.",
+     "verdict": "PASS",
+     "ms": 10.2,
+     "top": "Okta, Inc.",
+     "top_domain": "okta.com",
+     "top_cik": "1660134"
+    },
+    {
+     "kind": "domain",
+     "typed": "okta.com",
+     "verdict": "PASS",
+     "ms": 13.6,
+     "top": "Okta, Inc.",
+     "top_domain": "okta.com",
+     "top_cik": "1660134"
+    },
+    {
+     "kind": "prefix",
+     "typed": "Okt",
+     "verdict": "PASS",
+     "ms": 8.8,
+     "top": "Okta, Inc.",
+     "top_domain": "okta.com",
+     "top_cik": "1660134"
+    },
+    {
+     "kind": "typo",
+     "typed": "Otka",
+     "verdict": "EMPTY",
+     "ms": 9.2,
+     "top": null,
+     "top_domain": null,
+     "top_cik": null
+    }
+   ]
+  },
+  {
+   "prospect_id": 7,
+   "company": "OneTrust",
+   "split": "COMMERCIAL",
+   "search_status": "PASS",
+   "full_name_verdict": "PASS",
+   "wrong_company_hazards": [],
+   "queries": [
+    {
+     "kind": "full",
+     "typed": "OneTrust",
+     "verdict": "PASS",
+     "ms": 14.7,
+     "top": "OneTrust, LLC",
+     "top_domain": "onetrust.com",
+     "top_cik": ""
+    },
+    {
+     "kind": "legal",
+     "typed": "OneTrust LLC",
+     "verdict": "PASS",
+     "ms": 15.5,
+     "top": "OneTrust, LLC",
+     "top_domain": "onetrust.com",
+     "top_cik": ""
+    },
+    {
+     "kind": "domain",
+     "typed": "onetrust.com",
+     "verdict": "PASS",
+     "ms": 16.1,
+     "top": "OneTrust, LLC",
+     "top_domain": "onetrust.com",
+     "top_cik": ""
+    },
+    {
+     "kind": "prefix",
+     "typed": "OneT",
+     "verdict": "PASS",
+     "ms": 9.9,
+     "top": "OneTrust, LLC",
+     "top_domain": "onetrust.com",
+     "top_cik": ""
+    },
+    {
+     "kind": "typo",
+     "typed": "OenTrust",
+     "verdict": "PASS",
+     "ms": 12.9,
+     "top": "OneTrust, LLC",
+     "top_domain": "onetrust.com",
+     "top_cik": ""
+    }
+   ]
+  },
+  {
+   "prospect_id": 8,
+   "company": "Ramp",
+   "split": "COMMERCIAL",
+   "search_status": "PARTIAL",
+   "full_name_verdict": "PASS",
+   "wrong_company_hazards": [],
+   "queries": [
+    {
+     "kind": "full",
+     "typed": "Ramp",
+     "verdict": "PASS",
+     "ms": 9.8,
+     "top": "Ramp Business Corporation",
+     "top_domain": "ramp.com",
+     "top_cik": ""
+    },
+    {
+     "kind": "legal",
+     "typed": "Ramp Business Corporation",
+     "verdict": "PASS",
+     "ms": 16.6,
+     "top": "Ramp Business Corporation",
+     "top_domain": "ramp.com",
+     "top_cik": ""
+    },
+    {
+     "kind": "domain",
+     "typed": "ramp.com",
+     "verdict": "PASS",
+     "ms": 15.4,
+     "top": "Ramp Business Corporation",
+     "top_domain": "ramp.com",
+     "top_cik": ""
+    },
+    {
+     "kind": "prefix",
+     "typed": "Ram",
+     "verdict": "PASS",
+     "ms": 9.5,
+     "top": "Ramp Business Corporation",
+     "top_domain": "ramp.com",
+     "top_cik": ""
+    },
+    {
+     "kind": "typo",
+     "typed": "Rmap",
+     "verdict": "EMPTY",
+     "ms": 8.6,
+     "top": null,
+     "top_domain": null,
+     "top_cik": null
+    }
+   ]
+  },
+  {
+   "prospect_id": 9,
+   "company": "FactSet",
+   "split": "COMMERCIAL",
+   "search_status": "PARTIAL",
+   "full_name_verdict": "PASS",
+   "wrong_company_hazards": [
+    {
+     "kind": "prefix",
+     "typed": "Fac",
+     "verdict": "WRONG_FIRST",
+     "ms": 9.3,
+     "top": "Factorial Energy Inc.",
+     "top_domain": "",
+     "top_cik": "2049662"
+    }
+   ],
+   "queries": [
+    {
+     "kind": "full",
+     "typed": "FactSet",
+     "verdict": "PASS",
+     "ms": 14.6,
+     "top": "FactSet Research Systems Inc.",
+     "top_domain": "factset.com",
+     "top_cik": "1013237"
+    },
+    {
+     "kind": "legal",
+     "typed": "FactSet Research Systems Inc.",
+     "verdict": "PASS",
+     "ms": 14.4,
+     "top": "FactSet Research Systems Inc.",
+     "top_domain": "factset.com",
+     "top_cik": "1013237"
+    },
+    {
+     "kind": "alias",
+     "typed": "fds",
+     "verdict": "PASS",
+     "ms": 8.9,
+     "top": "Factset Research Systems Inc",
+     "top_domain": "",
+     "top_cik": "1013237"
+    },
+    {
+     "kind": "domain",
+     "typed": "factset.com",
+     "verdict": "PASS",
+     "ms": 16.5,
+     "top": "FactSet Research Systems Inc.",
+     "top_domain": "factset.com",
+     "top_cik": "1013237"
+    },
+    {
+     "kind": "prefix",
+     "typed": "Fac",
+     "verdict": "WRONG_FIRST",
+     "ms": 9.3,
+     "top": "Factorial Energy Inc.",
+     "top_domain": "",
+     "top_cik": "2049662"
+    },
+    {
+     "kind": "typo",
+     "typed": "FcatSet",
+     "verdict": "PASS",
+     "ms": 13.9,
+     "top": "FactSet Research Systems Inc.",
+     "top_domain": "factset.com",
+     "top_cik": "1013237"
+    }
+   ]
+  },
+  {
+   "prospect_id": 10,
+   "company": "Workday",
+   "split": "COMMERCIAL",
+   "search_status": "PARTIAL",
+   "full_name_verdict": "PASS",
+   "wrong_company_hazards": [
+    {
+     "kind": "prefix",
+     "typed": "Wor",
+     "verdict": "WRONG_FIRST",
+     "ms": 9.7,
+     "top": "Worthington Enterprises, Inc.",
+     "top_domain": "",
+     "top_cik": "108516"
+    }
+   ],
+   "queries": [
+    {
+     "kind": "full",
+     "typed": "Workday",
+     "verdict": "PASS",
+     "ms": 14.2,
+     "top": "Workday, Inc.",
+     "top_domain": "workday.com",
+     "top_cik": "1327811"
+    },
+    {
+     "kind": "legal",
+     "typed": "Workday, Inc.",
+     "verdict": "PASS",
+     "ms": 15.1,
+     "top": "Workday, Inc.",
+     "top_domain": "workday.com",
+     "top_cik": "1327811"
+    },
+    {
+     "kind": "alias",
+     "typed": "wday",
+     "verdict": "PASS",
+     "ms": 8.1,
+     "top": "Workday, Inc.",
+     "top_domain": "workday.com",
+     "top_cik": "1327811"
+    },
+    {
+     "kind": "domain",
+     "typed": "workday.com",
+     "verdict": "EMPTY",
+     "ms": 16.2,
+     "top": null,
+     "top_domain": null,
+     "top_cik": null
+    },
+    {
+     "kind": "prefix",
+     "typed": "Wor",
+     "verdict": "WRONG_FIRST",
+     "ms": 9.7,
+     "top": "Worthington Enterprises, Inc.",
+     "top_domain": "",
+     "top_cik": "108516"
+    },
+    {
+     "kind": "typo",
+     "typed": "Wrokday",
+     "verdict": "EMPTY",
+     "ms": 13.9,
+     "top": null,
+     "top_domain": null,
+     "top_cik": null
+    }
+   ]
+  },
+  {
+   "prospect_id": 11,
+   "company": "Brex",
+   "split": "COMMERCIAL",
+   "search_status": "PARTIAL",
+   "full_name_verdict": "PASS",
+   "wrong_company_hazards": [],
+   "queries": [
+    {
+     "kind": "full",
+     "typed": "Brex",
+     "verdict": "PASS",
+     "ms": 10.7,
+     "top": "Brex Inc.",
+     "top_domain": "brex.com",
+     "top_cik": ""
+    },
+    {
+     "kind": "legal",
+     "typed": "Brex Inc.",
+     "verdict": "PASS",
+     "ms": 13.0,
+     "top": "Brex Inc.",
+     "top_domain": "brex.com",
+     "top_cik": ""
+    },
+    {
+     "kind": "domain",
+     "typed": "brex.com",
+     "verdict": "PASS",
+     "ms": 17.0,
+     "top": "Brex Inc.",
+     "top_domain": "brex.com",
+     "top_cik": ""
+    },
+    {
+     "kind": "prefix",
+     "typed": "Bre",
+     "verdict": "PASS",
+     "ms": 11.8,
+     "top": "Brex Inc.",
+     "top_domain": "brex.com",
+     "top_cik": ""
+    },
+    {
+     "kind": "typo",
+     "typed": "Berx",
+     "verdict": "EMPTY",
+     "ms": 10.4,
+     "top": null,
+     "top_domain": null,
+     "top_cik": null
+    }
+   ]
+  },
+  {
+   "prospect_id": 12,
+   "company": "Deel",
+   "split": "COMMERCIAL",
+   "search_status": "PASS",
+   "full_name_verdict": "PASS",
+   "wrong_company_hazards": [],
+   "queries": [
+    {
+     "kind": "full",
+     "typed": "Deel",
+     "verdict": "PASS",
+     "ms": 10.9,
+     "top": "Deel, Inc.",
+     "top_domain": "deel.com",
+     "top_cik": ""
+    },
+    {
+     "kind": "legal",
+     "typed": "Deel, Inc.",
+     "verdict": "PASS",
+     "ms": 12.3,
+     "top": "Deel, Inc.",
+     "top_domain": "deel.com",
+     "top_cik": ""
+    },
+    {
+     "kind": "domain",
+     "typed": "deel.com",
+     "verdict": "PASS",
+     "ms": 16.0,
+     "top": "Deel, Inc.",
+     "top_domain": "deel.com",
+     "top_cik": ""
+    },
+    {
+     "kind": "prefix",
+     "typed": "Dee",
+     "verdict": "PASS",
+     "ms": 10.7,
+     "top": "Deel, Inc.",
+     "top_domain": "deel.com",
+     "top_cik": ""
+    }
+   ]
+  },
+  {
+   "prospect_id": 13,
+   "company": "ServiceTitan",
+   "split": "COMMERCIAL",
+   "search_status": "PASS",
+   "full_name_verdict": "PASS",
+   "wrong_company_hazards": [],
+   "queries": [
+    {
+     "kind": "full",
+     "typed": "ServiceTitan",
+     "verdict": "PASS",
+     "ms": 18.1,
+     "top": "ServiceTitan, Inc.",
+     "top_domain": "servicetitan.com",
+     "top_cik": "1638826"
+    },
+    {
+     "kind": "legal",
+     "typed": "ServiceTitan, Inc.",
+     "verdict": "PASS",
+     "ms": 19.7,
+     "top": "ServiceTitan, Inc.",
+     "top_domain": "servicetitan.com",
+     "top_cik": "1638826"
+    },
+    {
+     "kind": "alias",
+     "typed": "ttan",
+     "verdict": "PASS",
+     "ms": 9.3,
+     "top": "ServiceTitan, Inc.",
+     "top_domain": "",
+     "top_cik": "1638826"
+    },
+    {
+     "kind": "domain",
+     "typed": "servicetitan.com",
+     "verdict": "PASS",
+     "ms": 18.2,
+     "top": "ServiceTitan, Inc.",
+     "top_domain": "servicetitan.com",
+     "top_cik": "1638826"
+    },
+    {
+     "kind": "prefix",
+     "typed": "Servic",
+     "verdict": "PASS",
+     "ms": 16.5,
+     "top": "ServiceTitan, Inc.",
+     "top_domain": "servicetitan.com",
+     "top_cik": "1638826"
+    },
+    {
+     "kind": "typo",
+     "typed": "SreviceTitan",
+     "verdict": "PASS",
+     "ms": 15.3,
+     "top": "ServiceTitan, Inc.",
+     "top_domain": "servicetitan.com",
+     "top_cik": "1638826"
+    }
+   ]
+  },
+  {
+   "prospect_id": 14,
+   "company": "Gong",
+   "split": "COMMERCIAL",
+   "search_status": "PARTIAL",
+   "full_name_verdict": "PASS",
+   "wrong_company_hazards": [],
+   "queries": [
+    {
+     "kind": "full",
+     "typed": "Gong",
+     "verdict": "PASS",
+     "ms": 11.2,
+     "top": "Gong.io, Inc.",
+     "top_domain": "gong.io",
+     "top_cik": ""
+    },
+    {
+     "kind": "legal",
+     "typed": "Gong.io Inc.",
+     "verdict": "PASS",
+     "ms": 17.6,
+     "top": "Gong.io, Inc.",
+     "top_domain": "gong.io",
+     "top_cik": ""
+    },
+    {
+     "kind": "domain",
+     "typed": "gong.io",
+     "verdict": "PASS",
+     "ms": 15.9,
+     "top": "Gong.io, Inc.",
+     "top_domain": "gong.io",
+     "top_cik": ""
+    },
+    {
+     "kind": "prefix",
+     "typed": "Gon",
+     "verdict": "PASS",
+     "ms": 11.1,
+     "top": "Gong.io, Inc.",
+     "top_domain": "gong.io",
+     "top_cik": ""
+    },
+    {
+     "kind": "typo",
+     "typed": "Gnog",
+     "verdict": "EMPTY",
+     "ms": 9.0,
+     "top": null,
+     "top_domain": null,
+     "top_cik": null
+    }
+   ]
+  },
+  {
+   "prospect_id": 15,
+   "company": "Fivetran",
+   "split": "COMMERCIAL",
+   "search_status": "PARTIAL",
+   "full_name_verdict": "PASS",
+   "wrong_company_hazards": [
+    {
+     "kind": "prefix",
+     "typed": "Five",
+     "verdict": "WRONG_FIRST",
+     "ms": 14.1,
+     "top": "Five Below, Inc",
+     "top_domain": "",
+     "top_cik": "1177609"
+    }
+   ],
+   "queries": [
+    {
+     "kind": "full",
+     "typed": "Fivetran",
+     "verdict": "PASS",
+     "ms": 19.0,
+     "top": "Fivetran, Inc.",
+     "top_domain": "fivetran.com",
+     "top_cik": ""
+    },
+    {
+     "kind": "legal",
+     "typed": "Fivetran, Inc.",
+     "verdict": "PASS",
+     "ms": 20.7,
+     "top": "Fivetran, Inc.",
+     "top_domain": "fivetran.com",
+     "top_cik": ""
+    },
+    {
+     "kind": "domain",
+     "typed": "fivetran.com",
+     "verdict": "PASS",
+     "ms": 20.8,
+     "top": "Fivetran, Inc.",
+     "top_domain": "fivetran.com",
+     "top_cik": ""
+    },
+    {
+     "kind": "prefix",
+     "typed": "Five",
+     "verdict": "WRONG_FIRST",
+     "ms": 14.1,
+     "top": "Five Below, Inc",
+     "top_domain": "",
+     "top_cik": "1177609"
+    },
+    {
+     "kind": "typo",
+     "typed": "Fvietran",
+     "verdict": "PASS",
+     "ms": 14.0,
+     "top": "Fivetran, Inc.",
+     "top_domain": "fivetran.com",
+     "top_cik": ""
+    }
+   ]
+  },
+  {
+   "prospect_id": 16,
+   "company": "Ataccama",
+   "split": "COMMERCIAL",
+   "search_status": "PARTIAL",
+   "full_name_verdict": "PASS",
+   "wrong_company_hazards": [
+    {
+     "kind": "prefix",
+     "typed": "Atac",
+     "verdict": "WRONG_FIRST",
+     "ms": 10.8,
+     "top": "Albatross Acquisition Corp",
+     "top_domain": "",
+     "top_cik": "2135163"
+    }
+   ],
+   "queries": [
+    {
+     "kind": "full",
+     "typed": "Ataccama",
+     "verdict": "PASS",
+     "ms": 15.2,
+     "top": "Ataccama",
+     "top_domain": "ataccama.com",
+     "top_cik": ""
+    },
+    {
+     "kind": "legal",
+     "typed": "Ataccama Corporation",
+     "verdict": "PASS",
+     "ms": 17.7,
+     "top": "Ataccama",
+     "top_domain": "ataccama.com",
+     "top_cik": ""
+    },
+    {
+     "kind": "domain",
+     "typed": "ataccama.com",
+     "verdict": "PASS",
+     "ms": 16.1,
+     "top": "Ataccama",
+     "top_domain": "ataccama.com",
+     "top_cik": ""
+    },
+    {
+     "kind": "prefix",
+     "typed": "Atac",
+     "verdict": "WRONG_FIRST",
+     "ms": 10.8,
+     "top": "Albatross Acquisition Corp",
+     "top_domain": "",
+     "top_cik": "2135163"
+    },
+    {
+     "kind": "typo",
+     "typed": "Aatccama",
+     "verdict": "PASS",
+     "ms": 14.3,
+     "top": "Ataccama",
+     "top_domain": "ataccama.com",
+     "top_cik": ""
+    }
+   ]
+  },
+  {
+   "prospect_id": 17,
+   "company": "Alation",
+   "split": "COMMERCIAL",
+   "search_status": "PASS",
+   "full_name_verdict": "PASS",
+   "wrong_company_hazards": [],
+   "queries": [
+    {
+     "kind": "full",
+     "typed": "Alation",
+     "verdict": "PASS",
+     "ms": 16.0,
+     "top": "Alation, Inc.",
+     "top_domain": "alation.com",
+     "top_cik": ""
+    },
+    {
+     "kind": "legal",
+     "typed": "Alation, Inc.",
+     "verdict": "PASS",
+     "ms": 17.5,
+     "top": "Alation, Inc.",
+     "top_domain": "alation.com",
+     "top_cik": ""
+    },
+    {
+     "kind": "domain",
+     "typed": "alation.com",
+     "verdict": "PASS",
+     "ms": 17.9,
+     "top": "Alation, Inc.",
+     "top_domain": "alation.com",
+     "top_cik": ""
+    },
+    {
+     "kind": "prefix",
+     "typed": "Ala",
+     "verdict": "PASS",
+     "ms": 10.9,
+     "top": "Alation, Inc.",
+     "top_domain": "alation.com",
+     "top_cik": ""
+    },
+    {
+     "kind": "typo",
+     "typed": "Aaltion",
+     "verdict": "PASS",
+     "ms": 14.6,
+     "top": "Alation, Inc.",
+     "top_domain": "alation.com",
+     "top_cik": ""
+    }
+   ]
+  },
+  {
+   "prospect_id": 18,
+   "company": "SnapLogic",
+   "split": "COMMERCIAL",
+   "search_status": "PARTIAL",
+   "full_name_verdict": "PASS",
+   "wrong_company_hazards": [
+    {
+     "kind": "prefix",
+     "typed": "Snap",
+     "verdict": "WRONG_FIRST",
+     "ms": 9.5,
+     "top": "Snap Inc",
+     "top_domain": "",
+     "top_cik": "1564408"
+    }
+   ],
+   "queries": [
+    {
+     "kind": "full",
+     "typed": "SnapLogic",
+     "verdict": "PASS",
+     "ms": 14.4,
+     "top": "SnapLogic, Inc.",
+     "top_domain": "snaplogic.com",
+     "top_cik": ""
+    },
+    {
+     "kind": "legal",
+     "typed": "SnapLogic, Inc.",
+     "verdict": "PASS",
+     "ms": 15.8,
+     "top": "SnapLogic, Inc.",
+     "top_domain": "snaplogic.com",
+     "top_cik": ""
+    },
+    {
+     "kind": "domain",
+     "typed": "snaplogic.com",
+     "verdict": "PASS",
+     "ms": 15.2,
+     "top": "SnapLogic, Inc.",
+     "top_domain": "snaplogic.com",
+     "top_cik": ""
+    },
+    {
+     "kind": "prefix",
+     "typed": "Snap",
+     "verdict": "WRONG_FIRST",
+     "ms": 9.5,
+     "top": "Snap Inc",
+     "top_domain": "",
+     "top_cik": "1564408"
+    },
+    {
+     "kind": "typo",
+     "typed": "SanpLogic",
+     "verdict": "PASS",
+     "ms": 16.6,
+     "top": "SnapLogic, Inc.",
+     "top_domain": "snaplogic.com",
+     "top_cik": ""
+    }
+   ]
+  },
+  {
+   "prospect_id": 19,
+   "company": "Dun & Bradstreet",
+   "split": "COMMERCIAL",
+   "search_status": "PASS",
+   "full_name_verdict": "PASS",
+   "wrong_company_hazards": [],
+   "queries": [
+    {
+     "kind": "full",
+     "typed": "Dun & Bradstreet",
+     "verdict": "PASS",
+     "ms": 13.5,
+     "top": "Dun & Bradstreet Holdings, Inc.",
+     "top_domain": "dnb.com",
+     "top_cik": ""
+    },
+    {
+     "kind": "legal",
+     "typed": "Dun & Bradstreet Holdings, Inc.",
+     "verdict": "PASS",
+     "ms": 16.9,
+     "top": "Dun & Bradstreet Holdings, Inc.",
+     "top_domain": "dnb.com",
+     "top_cik": ""
+    },
+    {
+     "kind": "domain",
+     "typed": "dnb.com",
+     "verdict": "PASS",
+     "ms": 13.8,
+     "top": "Dun & Bradstreet Holdings, Inc.",
+     "top_domain": "dnb.com",
+     "top_cik": ""
+    },
+    {
+     "kind": "prefix",
+     "typed": "Dun & Br",
+     "verdict": "PASS",
+     "ms": 10.9,
+     "top": "Dun & Bradstreet Holdings, Inc.",
+     "top_domain": "dnb.com",
+     "top_cik": ""
+    },
+    {
+     "kind": "typo",
+     "typed": "Dnu & Bradstreet",
+     "verdict": "PASS",
+     "ms": 12.9,
+     "top": "Dun & Bradstreet Holdings, Inc.",
+     "top_domain": "dnb.com",
+     "top_cik": ""
+    }
+   ]
+  },
+  {
+   "prospect_id": 20,
+   "company": "Benchmark Gensuite",
+   "split": "COMMERCIAL",
+   "search_status": "PARTIAL",
+   "full_name_verdict": "PASS",
+   "wrong_company_hazards": [],
+   "queries": [
+    {
+     "kind": "full",
+     "typed": "Benchmark Gensuite",
+     "verdict": "PASS",
+     "ms": 14.8,
+     "top": "Benchmark Gensuite",
+     "top_domain": "benchmarkgensuite.com",
+     "top_cik": ""
+    },
+    {
+     "kind": "legal",
+     "typed": "Benchmark Digital Partners LLC",
+     "verdict": "EMPTY",
+     "ms": 16.1,
+     "top": null,
+     "top_domain": null,
+     "top_cik": null
+    },
+    {
+     "kind": "domain",
+     "typed": "benchmarkgensuite.com",
+     "verdict": "PASS",
+     "ms": 16.1,
+     "top": "Benchmark Gensuite",
+     "top_domain": "benchmarkgensuite.com",
+     "top_cik": ""
+    },
+    {
+     "kind": "prefix",
+     "typed": "Benchmark",
+     "verdict": "PASS",
+     "ms": 15.4,
+     "top": "Benchmark Gensuite",
+     "top_domain": "benchmarkgensuite.com",
+     "top_cik": ""
+    },
+    {
+     "kind": "typo",
+     "typed": "Bnechmark Gensuite",
+     "verdict": "PASS",
+     "ms": 13.7,
+     "top": "Benchmark Gensuite",
+     "top_domain": "benchmarkgensuite.com",
+     "top_cik": ""
+    }
+   ]
+  },
+  {
+   "prospect_id": 21,
+   "company": "Columbus McKinnon",
+   "split": "COMMERCIAL",
+   "search_status": "PARTIAL",
+   "full_name_verdict": "PASS",
+   "wrong_company_hazards": [],
+   "queries": [
+    {
+     "kind": "full",
+     "typed": "Columbus McKinnon",
+     "verdict": "PASS",
+     "ms": 18.1,
+     "top": "Columbus McKinnon Corp",
+     "top_domain": "",
+     "top_cik": "1005229"
+    },
+    {
+     "kind": "legal",
+     "typed": "Columbus McKinnon Corporation",
+     "verdict": "PASS",
+     "ms": 20.9,
+     "top": "Columbus McKinnon Corp",
+     "top_domain": "",
+     "top_cik": "1005229"
+    },
+    {
+     "kind": "alias",
+     "typed": "cmco",
+     "verdict": "PASS",
+     "ms": 9.4,
+     "top": "Columbus McKinnon Corp",
+     "top_domain": "",
+     "top_cik": "1005229"
+    },
+    {
+     "kind": "domain",
+     "typed": "cmco.com",
+     "verdict": "EMPTY",
+     "ms": 13.7,
+     "top": null,
+     "top_domain": null,
+     "top_cik": null
+    },
+    {
+     "kind": "prefix",
+     "typed": "Columbus",
+     "verdict": "PASS",
+     "ms": 19.8,
+     "top": "Columbus McKinnon Corp",
+     "top_domain": "",
+     "top_cik": "1005229"
+    },
+    {
+     "kind": "typo",
+     "typed": "Cloumbus McKinnon",
+     "verdict": "EMPTY",
+     "ms": 14.0,
+     "top": null,
+     "top_domain": null,
+     "top_cik": null
+    }
+   ]
+  },
+  {
+   "prospect_id": 22,
+   "company": "Astec Industries",
+   "split": "COMMERCIAL",
+   "search_status": "PARTIAL",
+   "full_name_verdict": "PASS",
+   "wrong_company_hazards": [],
+   "queries": [
+    {
+     "kind": "full",
+     "typed": "Astec Industries",
+     "verdict": "PASS",
+     "ms": 15.1,
+     "top": "Astec Industries Inc",
+     "top_domain": "",
+     "top_cik": "792987"
+    },
+    {
+     "kind": "legal",
+     "typed": "Astec Industries, Inc.",
+     "verdict": "PASS",
+     "ms": 16.4,
+     "top": "Astec Industries Inc",
+     "top_domain": "",
+     "top_cik": "792987"
+    },
+    {
+     "kind": "alias",
+     "typed": "aste",
+     "verdict": "PASS",
+     "ms": 11.4,
+     "top": "Astec Industries Inc",
+     "top_domain": "",
+     "top_cik": "792987"
+    },
+    {
+     "kind": "domain",
+     "typed": "astecindustries.com",
+     "verdict": "EMPTY",
+     "ms": 16.9,
+     "top": null,
+     "top_domain": null,
+     "top_cik": null
+    },
+    {
+     "kind": "prefix",
+     "typed": "Astec In",
+     "verdict": "PASS",
+     "ms": 14.0,
+     "top": "Astec Industries Inc",
+     "top_domain": "",
+     "top_cik": "792987"
+    },
+    {
+     "kind": "typo",
+     "typed": "Atsec Industries",
+     "verdict": "EMPTY",
+     "ms": 14.8,
+     "top": null,
+     "top_domain": null,
+     "top_cik": null
+    }
+   ]
+  },
+  {
+   "prospect_id": 23,
+   "company": "Lindsay",
+   "split": "COMMERCIAL",
+   "search_status": "PARTIAL",
+   "full_name_verdict": "PASS",
+   "wrong_company_hazards": [
+    {
+     "kind": "prefix",
+     "typed": "Lin",
+     "verdict": "WRONG_FIRST",
+     "ms": 11.8,
+     "top": "Linde PLC",
+     "top_domain": "",
+     "top_cik": "1707925"
+    }
+   ],
+   "queries": [
+    {
+     "kind": "full",
+     "typed": "Lindsay",
+     "verdict": "PASS",
+     "ms": 15.1,
+     "top": "Lindsay Corp",
+     "top_domain": "",
+     "top_cik": "836157"
+    },
+    {
+     "kind": "listed",
+     "typed": "Lindsay Corporation",
+     "verdict": "PASS",
+     "ms": 19.1,
+     "top": "Lindsay Corp",
+     "top_domain": "",
+     "top_cik": "836157"
+    },
+    {
+     "kind": "alias",
+     "typed": "lnn",
+     "verdict": "PASS",
+     "ms": 8.8,
+     "top": "Lindsay Corp",
+     "top_domain": "",
+     "top_cik": "836157"
+    },
+    {
+     "kind": "domain",
+     "typed": "lindsay.com",
+     "verdict": "EMPTY",
+     "ms": 18.6,
+     "top": null,
+     "top_domain": null,
+     "top_cik": null
+    },
+    {
+     "kind": "prefix",
+     "typed": "Lin",
+     "verdict": "WRONG_FIRST",
+     "ms": 11.8,
+     "top": "Linde PLC",
+     "top_domain": "",
+     "top_cik": "1707925"
+    },
+    {
+     "kind": "typo",
+     "typed": "Lnidsay",
+     "verdict": "EMPTY",
+     "ms": 13.7,
+     "top": null,
+     "top_domain": null,
+     "top_cik": null
+    }
+   ]
+  },
+  {
+   "prospect_id": 24,
+   "company": "Hurco",
+   "split": "COMMERCIAL",
+   "search_status": "PARTIAL",
+   "full_name_verdict": "PASS",
+   "wrong_company_hazards": [],
+   "queries": [
+    {
+     "kind": "full",
+     "typed": "Hurco",
+     "verdict": "PASS",
+     "ms": 12.4,
+     "top": "Hurco Companies Inc",
+     "top_domain": "",
+     "top_cik": "315374"
+    },
+    {
+     "kind": "legal",
+     "typed": "Hurco Companies, Inc.",
+     "verdict": "PASS",
+     "ms": 14.8,
+     "top": "Hurco Companies Inc",
+     "top_domain": "",
+     "top_cik": "315374"
+    },
+    {
+     "kind": "alias",
+     "typed": "hurc",
+     "verdict": "PASS",
+     "ms": 9.3,
+     "top": "Hurco Companies Inc",
+     "top_domain": "",
+     "top_cik": "315374"
+    },
+    {
+     "kind": "domain",
+     "typed": "hurco.com",
+     "verdict": "EMPTY",
+     "ms": 13.8,
+     "top": null,
+     "top_domain": null,
+     "top_cik": null
+    },
+    {
+     "kind": "prefix",
+     "typed": "Hur",
+     "verdict": "PASS",
+     "ms": 9.1,
+     "top": "Hurco Companies Inc",
+     "top_domain": "",
+     "top_cik": "315374"
+    },
+    {
+     "kind": "typo",
+     "typed": "Hruco",
+     "verdict": "EMPTY",
+     "ms": 11.0,
+     "top": null,
+     "top_domain": null,
+     "top_cik": null
+    }
+   ]
+  },
+  {
+   "prospect_id": 25,
+   "company": "Mayville Engineering",
+   "split": "COMMERCIAL",
+   "search_status": "PARTIAL",
+   "full_name_verdict": "PASS",
+   "wrong_company_hazards": [],
+   "queries": [
+    {
+     "kind": "full",
+     "typed": "Mayville Engineering",
+     "verdict": "PASS",
+     "ms": 14.5,
+     "top": "Mayville Engineering Company, Inc.",
+     "top_domain": "",
+     "top_cik": "1766368"
+    },
+    {
+     "kind": "legal",
+     "typed": "Mayville Engineering Company, Inc.",
+     "verdict": "PASS",
+     "ms": 18.0,
+     "top": "Mayville Engineering Company, Inc.",
+     "top_domain": "",
+     "top_cik": "1766368"
+    },
+    {
+     "kind": "alias",
+     "typed": "mec",
+     "verdict": "PASS",
+     "ms": 11.5,
+     "top": "Mayville Engineering Company, Inc.",
+     "top_domain": "",
+     "top_cik": "1766368"
+    },
+    {
+     "kind": "domain",
+     "typed": "mecinc.com",
+     "verdict": "EMPTY",
+     "ms": 19.0,
+     "top": null,
+     "top_domain": null,
+     "top_cik": null
+    },
+    {
+     "kind": "prefix",
+     "typed": "Mayville E",
+     "verdict": "PASS",
+     "ms": 15.7,
+     "top": "Mayville Engineering Company, Inc.",
+     "top_domain": "",
+     "top_cik": "1766368"
+    },
+    {
+     "kind": "typo",
+     "typed": "Myaville Engineering",
+     "verdict": "EMPTY",
+     "ms": 11.4,
+     "top": null,
+     "top_domain": null,
+     "top_cik": null
+    }
+   ]
+  },
+  {
+   "prospect_id": 26,
+   "company": "Twin Disc",
+   "split": "COMMERCIAL",
+   "search_status": "PARTIAL",
+   "full_name_verdict": "PASS",
+   "wrong_company_hazards": [],
+   "queries": [
+    {
+     "kind": "full",
+     "typed": "Twin Disc",
+     "verdict": "PASS",
+     "ms": 11.6,
+     "top": "Twin Disc Inc",
+     "top_domain": "",
+     "top_cik": "100378"
+    },
+    {
+     "kind": "legal",
+     "typed": "Twin Disc, Incorporated",
+     "verdict": "PASS",
+     "ms": 15.2,
+     "top": "Twin Disc Inc",
+     "top_domain": "",
+     "top_cik": "100378"
+    },
+    {
+     "kind": "alias",
+     "typed": "twin",
+     "verdict": "PASS",
+     "ms": 9.3,
+     "top": "Twin Disc Inc",
+     "top_domain": "",
+     "top_cik": "100378"
+    },
+    {
+     "kind": "domain",
+     "typed": "twindisc.com",
+     "verdict": "EMPTY",
+     "ms": 14.9,
+     "top": null,
+     "top_domain": null,
+     "top_cik": null
+    },
+    {
+     "kind": "typo",
+     "typed": "Tiwn Disc",
+     "verdict": "EMPTY",
+     "ms": 12.6,
+     "top": null,
+     "top_domain": null,
+     "top_cik": null
+    }
+   ]
+  },
+  {
+   "prospect_id": 27,
+   "company": "Helios Technologies",
+   "split": "COMMERCIAL",
+   "search_status": "PARTIAL",
+   "full_name_verdict": "PASS",
+   "wrong_company_hazards": [],
+   "queries": [
+    {
+     "kind": "full",
+     "typed": "Helios Technologies",
+     "verdict": "PASS",
+     "ms": 14.8,
+     "top": "Helios Technologies, Inc.",
+     "top_domain": "",
+     "top_cik": "1024795"
+    },
+    {
+     "kind": "legal",
+     "typed": "Helios Technologies, Inc.",
+     "verdict": "PASS",
+     "ms": 16.7,
+     "top": "Helios Technologies, Inc.",
+     "top_domain": "",
+     "top_cik": "1024795"
+    },
+    {
+     "kind": "alias",
+     "typed": "hlio",
+     "verdict": "PASS",
+     "ms": 9.2,
+     "top": "Helios Technologies, Inc.",
+     "top_domain": "",
+     "top_cik": "1024795"
+    },
+    {
+     "kind": "domain",
+     "typed": "heliostechnologies.com",
+     "verdict": "EMPTY",
+     "ms": 16.1,
+     "top": null,
+     "top_domain": null,
+     "top_cik": null
+    },
+    {
+     "kind": "prefix",
+     "typed": "Helios Te",
+     "verdict": "PASS",
+     "ms": 14.0,
+     "top": "Helios Technologies, Inc.",
+     "top_domain": "",
+     "top_cik": "1024795"
+    },
+    {
+     "kind": "typo",
+     "typed": "Hleios Technologies",
+     "verdict": "EMPTY",
+     "ms": 13.5,
+     "top": null,
+     "top_domain": null,
+     "top_cik": null
+    }
+   ]
+  },
+  {
+   "prospect_id": 28,
+   "company": "Standex",
+   "split": "COMMERCIAL",
+   "search_status": "PARTIAL",
+   "full_name_verdict": "PASS",
+   "wrong_company_hazards": [
+    {
+     "kind": "prefix",
+     "typed": "Sta",
+     "verdict": "WRONG_FIRST",
+     "ms": 12.3,
+     "top": "StarTree, Inc.",
+     "top_domain": "startree.ai",
+     "top_cik": ""
+    }
+   ],
+   "queries": [
+    {
+     "kind": "full",
+     "typed": "Standex",
+     "verdict": "PASS",
+     "ms": 18.5,
+     "top": "Standex International Corp",
+     "top_domain": "",
+     "top_cik": "310354"
+    },
+    {
+     "kind": "listed",
+     "typed": "Standex International",
+     "verdict": "PASS",
+     "ms": 16.8,
+     "top": "Standex International Corp",
+     "top_domain": "",
+     "top_cik": "310354"
+    },
+    {
+     "kind": "legal",
+     "typed": "Standex International Corporation",
+     "verdict": "PASS",
+     "ms": 19.9,
+     "top": "Standex International Corp",
+     "top_domain": "",
+     "top_cik": "310354"
+    },
+    {
+     "kind": "alias",
+     "typed": "sxi",
+     "verdict": "PASS",
+     "ms": 9.0,
+     "top": "Standex International Corp",
+     "top_domain": "",
+     "top_cik": "310354"
+    },
+    {
+     "kind": "domain",
+     "typed": "standex.com",
+     "verdict": "EMPTY",
+     "ms": 19.7,
+     "top": null,
+     "top_domain": null,
+     "top_cik": null
+    },
+    {
+     "kind": "prefix",
+     "typed": "Sta",
+     "verdict": "WRONG_FIRST",
+     "ms": 12.3,
+     "top": "StarTree, Inc.",
+     "top_domain": "startree.ai",
+     "top_cik": ""
+    },
+    {
+     "kind": "typo",
+     "typed": "Satndex",
+     "verdict": "EMPTY",
+     "ms": 16.3,
+     "top": null,
+     "top_domain": null,
+     "top_cik": null
+    }
+   ]
+  },
+  {
+   "prospect_id": 29,
+   "company": "Quanex",
+   "split": "COMMERCIAL",
+   "search_status": "PARTIAL",
+   "full_name_verdict": "PASS",
+   "wrong_company_hazards": [
+    {
+     "kind": "prefix",
+     "typed": "Qua",
+     "verdict": "WRONG_FIRST",
+     "ms": 10.5,
+     "top": "Qualys, Inc.",
+     "top_domain": "",
+     "top_cik": "1107843"
+    }
+   ],
+   "queries": [
+    {
+     "kind": "full",
+     "typed": "Quanex",
+     "verdict": "PASS",
+     "ms": 13.8,
+     "top": "Quanex Building Products CORP",
+     "top_domain": "",
+     "top_cik": "1423221"
+    },
+    {
+     "kind": "legal",
+     "typed": "Quanex Building Products Corporation",
+     "verdict": "PASS",
+     "ms": 17.1,
+     "top": "Quanex Building Products CORP",
+     "top_domain": "",
+     "top_cik": "1423221"
+    },
+    {
+     "kind": "alias",
+     "typed": "nx",
+     "verdict": "PASS",
+     "ms": 8.9,
+     "top": "Quanex Building Products CORP",
+     "top_domain": "",
+     "top_cik": "1423221"
+    },
+    {
+     "kind": "domain",
+     "typed": "quanex.com",
+     "verdict": "EMPTY",
+     "ms": 17.1,
+     "top": null,
+     "top_domain": null,
+     "top_cik": null
+    },
+    {
+     "kind": "prefix",
+     "typed": "Qua",
+     "verdict": "WRONG_FIRST",
+     "ms": 10.5,
+     "top": "Qualys, Inc.",
+     "top_domain": "",
+     "top_cik": "1107843"
+    },
+    {
+     "kind": "typo",
+     "typed": "Qaunex",
+     "verdict": "EMPTY",
+     "ms": 13.3,
+     "top": null,
+     "top_domain": null,
+     "top_cik": null
+    }
+   ]
+  },
+  {
+   "prospect_id": 30,
+   "company": "Gibraltar Industries",
+   "split": "COMMERCIAL",
+   "search_status": "PARTIAL",
+   "full_name_verdict": "PASS",
+   "wrong_company_hazards": [],
+   "queries": [
+    {
+     "kind": "full",
+     "typed": "Gibraltar Industries",
+     "verdict": "PASS",
+     "ms": 13.1,
+     "top": "Gibraltar Industries, Inc.",
+     "top_domain": "",
+     "top_cik": "912562"
+    },
+    {
+     "kind": "legal",
+     "typed": "Gibraltar Industries, Inc.",
+     "verdict": "PASS",
+     "ms": 14.5,
+     "top": "Gibraltar Industries, Inc.",
+     "top_domain": "",
+     "top_cik": "912562"
+    },
+    {
+     "kind": "alias",
+     "typed": "rock",
+     "verdict": "PASS",
+     "ms": 10.7,
+     "top": "Gibraltar Industries, Inc.",
+     "top_domain": "",
+     "top_cik": "912562"
+    },
+    {
+     "kind": "domain",
+     "typed": "gibraltar1.com",
+     "verdict": "EMPTY",
+     "ms": 15.3,
+     "top": null,
+     "top_domain": null,
+     "top_cik": null
+    },
+    {
+     "kind": "prefix",
+     "typed": "Gibraltar ",
+     "verdict": "PASS",
+     "ms": 14.0,
+     "top": "Gibraltar Industries, Inc.",
+     "top_domain": "",
+     "top_cik": "912562"
+    },
+    {
+     "kind": "typo",
+     "typed": "Gbiraltar Industries",
+     "verdict": "EMPTY",
+     "ms": 12.9,
+     "top": null,
+     "top_domain": null,
+     "top_cik": null
+    }
+   ]
+  },
+  {
+   "prospect_id": 31,
+   "company": "Insteel Industries",
+   "split": "COMMERCIAL",
+   "search_status": "PARTIAL",
+   "full_name_verdict": "PASS",
+   "wrong_company_hazards": [],
+   "queries": [
+    {
+     "kind": "full",
+     "typed": "Insteel Industries",
+     "verdict": "PASS",
+     "ms": 25.4,
+     "top": "Insteel Industries Inc",
+     "top_domain": "",
+     "top_cik": "764401"
+    },
+    {
+     "kind": "legal",
+     "typed": "Insteel Industries Inc.",
+     "verdict": "PASS",
+     "ms": 27.0,
+     "top": "Insteel Industries Inc",
+     "top_domain": "",
+     "top_cik": "764401"
+    },
+    {
+     "kind": "alias",
+     "typed": "iiin",
+     "verdict": "PASS",
+     "ms": 11.9,
+     "top": "Insteel Industries Inc",
+     "top_domain": "",
+     "top_cik": "764401"
+    },
+    {
+     "kind": "domain",
+     "typed": "insteel.com",
+     "verdict": "EMPTY",
+     "ms": 30.2,
+     "top": null,
+     "top_domain": null,
+     "top_cik": null
+    },
+    {
+     "kind": "prefix",
+     "typed": "Insteel I",
+     "verdict": "PASS",
+     "ms": 22.7,
+     "top": "Insteel Industries Inc",
+     "top_domain": "",
+     "top_cik": "764401"
+    },
+    {
+     "kind": "typo",
+     "typed": "Isnteel Industries",
+     "verdict": "EMPTY",
+     "ms": 13.7,
+     "top": null,
+     "top_domain": null,
+     "top_cik": null
+    }
+   ]
+  },
+  {
+   "prospect_id": 32,
+   "company": "LSI Industries",
+   "split": "COMMERCIAL",
+   "search_status": "PARTIAL",
+   "full_name_verdict": "PASS",
+   "wrong_company_hazards": [],
+   "queries": [
+    {
+     "kind": "full",
+     "typed": "LSI Industries",
+     "verdict": "PASS",
+     "ms": 13.0,
+     "top": "LSI Industries Inc",
+     "top_domain": "",
+     "top_cik": "763532"
+    },
+    {
+     "kind": "legal",
+     "typed": "LSI Industries Inc.",
+     "verdict": "PASS",
+     "ms": 14.0,
+     "top": "LSI Industries Inc",
+     "top_domain": "",
+     "top_cik": "763532"
+    },
+    {
+     "kind": "alias",
+     "typed": "lyts",
+     "verdict": "PASS",
+     "ms": 9.0,
+     "top": "LSI Industries Inc",
+     "top_domain": "",
+     "top_cik": "763532"
+    },
+    {
+     "kind": "domain",
+     "typed": "lsicorp.com",
+     "verdict": "EMPTY",
+     "ms": 15.6,
+     "top": null,
+     "top_domain": null,
+     "top_cik": null
+    },
+    {
+     "kind": "prefix",
+     "typed": "LSI Ind",
+     "verdict": "PASS",
+     "ms": 11.4,
+     "top": "LSI Industries Inc",
+     "top_domain": "",
+     "top_cik": "763532"
+    },
+    {
+     "kind": "typo",
+     "typed": "LIS Industries",
+     "verdict": "EMPTY",
+     "ms": 15.1,
+     "top": null,
+     "top_domain": null,
+     "top_cik": null
+    }
+   ]
+  },
+  {
+   "prospect_id": 33,
+   "company": "JELD-WEN",
+   "split": "COMMERCIAL",
+   "search_status": "PARTIAL",
+   "full_name_verdict": "PASS",
+   "wrong_company_hazards": [],
+   "queries": [
+    {
+     "kind": "full",
+     "typed": "JELD-WEN",
+     "verdict": "PASS",
+     "ms": 12.1,
+     "top": "JELD-WEN Holding, Inc.",
+     "top_domain": "",
+     "top_cik": "1674335"
+    },
+    {
+     "kind": "legal",
+     "typed": "JELD-WEN Holding, Inc.",
+     "verdict": "PASS",
+     "ms": 15.4,
+     "top": "JELD-WEN Holding, Inc.",
+     "top_domain": "",
+     "top_cik": "1674335"
+    },
+    {
+     "kind": "alias",
+     "typed": "jeld",
+     "verdict": "PASS",
+     "ms": 9.2,
+     "top": "JELD-WEN Holding, Inc.",
+     "top_domain": "",
+     "top_cik": "1674335"
+    },
+    {
+     "kind": "domain",
+     "typed": "jeld-wen.com",
+     "verdict": "EMPTY",
+     "ms": 14.0,
+     "top": null,
+     "top_domain": null,
+     "top_cik": null
+    },
+    {
+     "kind": "typo",
+     "typed": "JLED-WEN",
+     "verdict": "EMPTY",
+     "ms": 10.9,
+     "top": null,
+     "top_domain": null,
+     "top_cik": null
+    }
+   ]
+  },
+  {
+   "prospect_id": 34,
+   "company": "J&J Snack Foods",
+   "split": "COMMERCIAL",
+   "search_status": "PARTIAL",
+   "full_name_verdict": "PASS",
+   "wrong_company_hazards": [],
+   "queries": [
+    {
+     "kind": "full",
+     "typed": "J&J Snack Foods",
+     "verdict": "PASS",
+     "ms": 12.3,
+     "top": "J&J Snack Foods Corp",
+     "top_domain": "",
+     "top_cik": "785956"
+    },
+    {
+     "kind": "legal",
+     "typed": "J&J Snack Foods Corp.",
+     "verdict": "PASS",
+     "ms": 14.1,
+     "top": "J&J Snack Foods Corp",
+     "top_domain": "",
+     "top_cik": "785956"
+    },
+    {
+     "kind": "alias",
+     "typed": "jjsf",
+     "verdict": "PASS",
+     "ms": 8.7,
+     "top": "J&J Snack Foods Corp",
+     "top_domain": "",
+     "top_cik": "785956"
+    },
+    {
+     "kind": "domain",
+     "typed": "jjsnack.com",
+     "verdict": "EMPTY",
+     "ms": 15.2,
+     "top": null,
+     "top_domain": null,
+     "top_cik": null
+    },
+    {
+     "kind": "prefix",
+     "typed": "J&J Sna",
+     "verdict": "PASS",
+     "ms": 10.8,
+     "top": "J&J Snack Foods Corp",
+     "top_domain": "",
+     "top_cik": "785956"
+    },
+    {
+     "kind": "typo",
+     "typed": "JJ& Snack Foods",
+     "verdict": "EMPTY",
+     "ms": 13.5,
+     "top": null,
+     "top_domain": null,
+     "top_cik": null
+    }
+   ]
+  },
+  {
+   "prospect_id": 35,
+   "company": "John B. Sanfilippo & Son",
+   "split": "COMMERCIAL",
+   "search_status": "PARTIAL",
+   "full_name_verdict": "PASS",
+   "wrong_company_hazards": [],
+   "queries": [
+    {
+     "kind": "full",
+     "typed": "John B. Sanfilippo & Son",
+     "verdict": "PASS",
+     "ms": 15.0,
+     "top": "Sanfilippo John B & Son Inc",
+     "top_domain": "",
+     "top_cik": "880117"
+    },
+    {
+     "kind": "legal",
+     "typed": "John B. Sanfilippo & Son, Inc.",
+     "verdict": "PASS",
+     "ms": 16.2,
+     "top": "Sanfilippo John B & Son Inc",
+     "top_domain": "",
+     "top_cik": "880117"
+    },
+    {
+     "kind": "alias",
+     "typed": "jbss",
+     "verdict": "PASS",
+     "ms": 8.8,
+     "top": "Sanfilippo John B & Son Inc",
+     "top_domain": "",
+     "top_cik": "880117"
+    },
+    {
+     "kind": "domain",
+     "typed": "jbssinc.com",
+     "verdict": "EMPTY",
+     "ms": 15.3,
+     "top": null,
+     "top_domain": null,
+     "top_cik": null
+    },
+    {
+     "kind": "prefix",
+     "typed": "John B. Sanf",
+     "verdict": "EMPTY",
+     "ms": 12.9,
+     "top": null,
+     "top_domain": null,
+     "top_cik": null
+    },
+    {
+     "kind": "typo",
+     "typed": "Jhon B. Sanfilippo & Son",
+     "verdict": "EMPTY",
+     "ms": 13.9,
+     "top": null,
+     "top_domain": null,
+     "top_cik": null
+    }
+   ]
+  },
+  {
+   "prospect_id": 36,
+   "company": "Utz Brands",
+   "split": "COMMERCIAL",
+   "search_status": "FAIL",
+   "full_name_verdict": "EMPTY",
+   "wrong_company_hazards": [],
+   "queries": [
+    {
+     "kind": "full",
+     "typed": "Utz Brands",
+     "verdict": "EMPTY",
+     "ms": 11.5,
+     "top": null,
+     "top_domain": null,
+     "top_cik": null
+    },
+    {
+     "kind": "legal",
+     "typed": "Utz Brands, Inc.",
+     "verdict": "EMPTY",
+     "ms": 13.6,
+     "top": null,
+     "top_domain": null,
+     "top_cik": null
+    },
+    {
+     "kind": "domain",
+     "typed": "utzbrands.com",
+     "verdict": "EMPTY",
+     "ms": 14.3,
+     "top": null,
+     "top_domain": null,
+     "top_cik": null
+    },
+    {
+     "kind": "prefix",
+     "typed": "Utz B",
+     "verdict": "EMPTY",
+     "ms": 6.7,
+     "top": null,
+     "top_domain": null,
+     "top_cik": null
+    },
+    {
+     "kind": "typo",
+     "typed": "Uzt Brands",
+     "verdict": "EMPTY",
+     "ms": 11.8,
+     "top": null,
+     "top_domain": null,
+     "top_cik": null
+    }
+   ]
+  },
+  {
+   "prospect_id": 37,
+   "company": "Vita Coco",
+   "split": "COMMERCIAL",
+   "search_status": "PARTIAL",
+   "full_name_verdict": "PASS",
+   "wrong_company_hazards": [],
+   "queries": [
+    {
+     "kind": "full",
+     "typed": "Vita Coco",
+     "verdict": "PASS",
+     "ms": 13.1,
+     "top": "Vita Coco Company, Inc.",
+     "top_domain": "",
+     "top_cik": "1482981"
+    },
+    {
+     "kind": "legal",
+     "typed": "The Vita Coco Company, Inc.",
+     "verdict": "PASS",
+     "ms": 17.6,
+     "top": "Vita Coco Company, Inc.",
+     "top_domain": "",
+     "top_cik": "1482981"
+    },
+    {
+     "kind": "alias",
+     "typed": "coco",
+     "verdict": "PASS",
+     "ms": 14.2,
+     "top": "Vita Coco Company, Inc.",
+     "top_domain": "",
+     "top_cik": "1482981"
+    },
+    {
+     "kind": "domain",
+     "typed": "vitacoco.com",
+     "verdict": "EMPTY",
+     "ms": 16.3,
+     "top": null,
+     "top_domain": null,
+     "top_cik": null
+    },
+    {
+     "kind": "prefix",
+     "typed": "Vita",
+     "verdict": "PASS",
+     "ms": 10.9,
+     "top": "Vita Coco Company, Inc.",
+     "top_domain": "",
+     "top_cik": "1482981"
+    },
+    {
+     "kind": "typo",
+     "typed": "Vtia Coco",
+     "verdict": "EMPTY",
+     "ms": 12.2,
+     "top": null,
+     "top_domain": null,
+     "top_cik": null
+    }
+   ]
+  },
+  {
+   "prospect_id": 38,
+   "company": "Lifeway Foods",
+   "split": "COMMERCIAL",
+   "search_status": "PARTIAL",
+   "full_name_verdict": "PASS",
+   "wrong_company_hazards": [
+    {
+     "kind": "prefix",
+     "typed": "Lifewa",
+     "verdict": "WRONG_FIRST",
+     "ms": 14.2,
+     "top": "Lifeward Ltd.",
+     "top_domain": "",
+     "top_cik": "1607962"
+    }
+   ],
+   "queries": [
+    {
+     "kind": "full",
+     "typed": "Lifeway Foods",
+     "verdict": "PASS",
+     "ms": 15.6,
+     "top": "Lifeway Foods, Inc.",
+     "top_domain": "",
+     "top_cik": "814586"
+    },
+    {
+     "kind": "legal",
+     "typed": "Lifeway Foods, Inc.",
+     "verdict": "PASS",
+     "ms": 16.9,
+     "top": "Lifeway Foods, Inc.",
+     "top_domain": "",
+     "top_cik": "814586"
+    },
+    {
+     "kind": "alias",
+     "typed": "lway",
+     "verdict": "PASS",
+     "ms": 9.1,
+     "top": "Lifeway Foods, Inc.",
+     "top_domain": "",
+     "top_cik": "814586"
+    },
+    {
+     "kind": "domain",
+     "typed": "lifewaykefir.com",
+     "verdict": "EMPTY",
+     "ms": 17.8,
+     "top": null,
+     "top_domain": null,
+     "top_cik": null
+    },
+    {
+     "kind": "prefix",
+     "typed": "Lifewa",
+     "verdict": "WRONG_FIRST",
+     "ms": 14.2,
+     "top": "Lifeward Ltd.",
+     "top_domain": "",
+     "top_cik": "1607962"
+    },
+    {
+     "kind": "typo",
+     "typed": "Lfieway Foods",
+     "verdict": "EMPTY",
+     "ms": 13.6,
+     "top": null,
+     "top_domain": null,
+     "top_cik": null
+    }
+   ]
+  },
+  {
+   "prospect_id": 39,
+   "company": "DXP Enterprises",
+   "split": "COMMERCIAL",
+   "search_status": "PARTIAL",
+   "full_name_verdict": "PASS",
+   "wrong_company_hazards": [],
+   "queries": [
+    {
+     "kind": "full",
+     "typed": "DXP Enterprises",
+     "verdict": "PASS",
+     "ms": 12.6,
+     "top": "DXP Enterprises Inc",
+     "top_domain": "",
+     "top_cik": "1020710"
+    },
+    {
+     "kind": "legal",
+     "typed": "DXP Enterprises, Inc.",
+     "verdict": "PASS",
+     "ms": 13.6,
+     "top": "DXP Enterprises Inc",
+     "top_domain": "",
+     "top_cik": "1020710"
+    },
+    {
+     "kind": "alias",
+     "typed": "dxpe",
+     "verdict": "PASS",
+     "ms": 8.1,
+     "top": "DXP Enterprises Inc",
+     "top_domain": "",
+     "top_cik": "1020710"
+    },
+    {
+     "kind": "domain",
+     "typed": "dxpe.com",
+     "verdict": "EMPTY",
+     "ms": 13.3,
+     "top": null,
+     "top_domain": null,
+     "top_cik": null
+    },
+    {
+     "kind": "prefix",
+     "typed": "DXP Ent",
+     "verdict": "PASS",
+     "ms": 11.2,
+     "top": "DXP Enterprises Inc",
+     "top_domain": "",
+     "top_cik": "1020710"
+    },
+    {
+     "kind": "typo",
+     "typed": "DPX Enterprises",
+     "verdict": "EMPTY",
+     "ms": 11.7,
+     "top": null,
+     "top_domain": null,
+     "top_cik": null
+    }
+   ]
+  },
+  {
+   "prospect_id": 40,
+   "company": "Global Industrial",
+   "split": "COMMERCIAL",
+   "search_status": "PARTIAL",
+   "full_name_verdict": "PASS",
+   "wrong_company_hazards": [
+    {
+     "kind": "prefix",
+     "typed": "Global I",
+     "verdict": "WRONG_FIRST",
+     "ms": 14.1,
+     "top": "Global Indemnity Group, LLC",
+     "top_domain": "",
+     "top_cik": "1494904"
+    }
+   ],
+   "queries": [
+    {
+     "kind": "full",
+     "typed": "Global Industrial",
+     "verdict": "PASS",
+     "ms": 15.2,
+     "top": "Global Industrial Co",
+     "top_domain": "",
+     "top_cik": "945114"
+    },
+    {
+     "kind": "legal",
+     "typed": "Global Industrial Company",
+     "verdict": "PASS",
+     "ms": 18.1,
+     "top": "Global Industrial Co",
+     "top_domain": "",
+     "top_cik": "945114"
+    },
+    {
+     "kind": "alias",
+     "typed": "gic",
+     "verdict": "PASS",
+     "ms": 9.4,
+     "top": "Global Industrial Co",
+     "top_domain": "",
+     "top_cik": "945114"
+    },
+    {
+     "kind": "domain",
+     "typed": "globalindustrial.com",
+     "verdict": "EMPTY",
+     "ms": 18.1,
+     "top": null,
+     "top_domain": null,
+     "top_cik": null
+    },
+    {
+     "kind": "prefix",
+     "typed": "Global I",
+     "verdict": "WRONG_FIRST",
+     "ms": 14.1,
+     "top": "Global Indemnity Group, LLC",
+     "top_domain": "",
+     "top_cik": "1494904"
+    },
+    {
+     "kind": "typo",
+     "typed": "Golbal Industrial",
+     "verdict": "EMPTY",
+     "ms": 14.0,
+     "top": null,
+     "top_domain": null,
+     "top_cik": null
+    }
+   ]
+  },
+  {
+   "prospect_id": 41,
+   "company": "Transcat",
+   "split": "COMMERCIAL",
+   "search_status": "PARTIAL",
+   "full_name_verdict": "PASS",
+   "wrong_company_hazards": [],
+   "queries": [
+    {
+     "kind": "full",
+     "typed": "Transcat",
+     "verdict": "PASS",
+     "ms": 20.3,
+     "top": "Transcat Inc",
+     "top_domain": "",
+     "top_cik": "99302"
+    },
+    {
+     "kind": "legal",
+     "typed": "Transcat, Inc.",
+     "verdict": "PASS",
+     "ms": 22.4,
+     "top": "Transcat Inc",
+     "top_domain": "",
+     "top_cik": "99302"
+    },
+    {
+     "kind": "alias",
+     "typed": "trns",
+     "verdict": "PASS",
+     "ms": 15.7,
+     "top": "Transcat Inc",
+     "top_domain": "",
+     "top_cik": "99302"
+    },
+    {
+     "kind": "domain",
+     "typed": "transcat.com",
+     "verdict": "EMPTY",
+     "ms": 20.6,
+     "top": null,
+     "top_domain": null,
+     "top_cik": null
+    },
+    {
+     "kind": "prefix",
+     "typed": "Tran",
+     "verdict": "PASS",
+     "ms": 16.2,
+     "top": "Transcat Inc",
+     "top_domain": "",
+     "top_cik": "99302"
+    },
+    {
+     "kind": "typo",
+     "typed": "Tarnscat",
+     "verdict": "EMPTY",
+     "ms": 14.2,
+     "top": null,
+     "top_domain": null,
+     "top_cik": null
+    }
+   ]
+  },
+  {
+   "prospect_id": 42,
+   "company": "Titan Machinery",
+   "split": "COMMERCIAL",
+   "search_status": "PARTIAL",
+   "full_name_verdict": "PASS",
+   "wrong_company_hazards": [
+    {
+     "kind": "prefix",
+     "typed": "Titan M",
+     "verdict": "WRONG_FIRST",
+     "ms": 11.7,
+     "top": "Titan Mining Corp",
+     "top_domain": "",
+     "top_cik": "1791703"
+    }
+   ],
+   "queries": [
+    {
+     "kind": "full",
+     "typed": "Titan Machinery",
+     "verdict": "PASS",
+     "ms": 13.2,
+     "top": "Titan Machinery Inc.",
+     "top_domain": "",
+     "top_cik": "1409171"
+    },
+    {
+     "kind": "legal",
+     "typed": "Titan Machinery Inc.",
+     "verdict": "PASS",
+     "ms": 14.8,
+     "top": "Titan Machinery Inc.",
+     "top_domain": "",
+     "top_cik": "1409171"
+    },
+    {
+     "kind": "alias",
+     "typed": "titn",
+     "verdict": "PASS",
+     "ms": 9.6,
+     "top": "Titan Machinery Inc.",
+     "top_domain": "",
+     "top_cik": "1409171"
+    },
+    {
+     "kind": "domain",
+     "typed": "titanmachinery.com",
+     "verdict": "EMPTY",
+     "ms": 15.3,
+     "top": null,
+     "top_domain": null,
+     "top_cik": null
+    },
+    {
+     "kind": "prefix",
+     "typed": "Titan M",
+     "verdict": "WRONG_FIRST",
+     "ms": 11.7,
+     "top": "Titan Mining Corp",
+     "top_domain": "",
+     "top_cik": "1791703"
+    },
+    {
+     "kind": "typo",
+     "typed": "Ttian Machinery",
+     "verdict": "EMPTY",
+     "ms": 12.5,
+     "top": null,
+     "top_domain": null,
+     "top_cik": null
+    }
+   ]
+  },
+  {
+   "prospect_id": 43,
+   "company": "Rush Enterprises",
+   "split": "COMMERCIAL",
+   "search_status": "PARTIAL",
+   "full_name_verdict": "PASS",
+   "wrong_company_hazards": [],
+   "queries": [
+    {
+     "kind": "full",
+     "typed": "Rush Enterprises",
+     "verdict": "PASS",
+     "ms": 12.1,
+     "top": "Rush Enterprises Inc",
+     "top_domain": "",
+     "top_cik": "1012019"
+    },
+    {
+     "kind": "legal",
+     "typed": "Rush Enterprises, Inc.",
+     "verdict": "PASS",
+     "ms": 14.0,
+     "top": "Rush Enterprises Inc",
+     "top_domain": "",
+     "top_cik": "1012019"
+    },
+    {
+     "kind": "alias",
+     "typed": "rusha",
+     "verdict": "PASS",
+     "ms": 11.8,
+     "top": "Rush Enterprises Inc",
+     "top_domain": "",
+     "top_cik": "1012019"
+    },
+    {
+     "kind": "domain",
+     "typed": "rushenterprises.com",
+     "verdict": "EMPTY",
+     "ms": 13.5,
+     "top": null,
+     "top_domain": null,
+     "top_cik": null
+    },
+    {
+     "kind": "prefix",
+     "typed": "Rush Ent",
+     "verdict": "PASS",
+     "ms": 12.0,
+     "top": "Rush Enterprises Inc",
+     "top_domain": "",
+     "top_cik": "1012019"
+    },
+    {
+     "kind": "typo",
+     "typed": "Rsuh Enterprises",
+     "verdict": "EMPTY",
+     "ms": 12.8,
+     "top": null,
+     "top_domain": null,
+     "top_cik": null
+    }
+   ]
+  },
+  {
+   "prospect_id": 44,
+   "company": "Heartland Express",
+   "split": "COMMERCIAL",
+   "search_status": "PARTIAL",
+   "full_name_verdict": "PASS",
+   "wrong_company_hazards": [],
+   "queries": [
+    {
+     "kind": "full",
+     "typed": "Heartland Express",
+     "verdict": "PASS",
+     "ms": 15.1,
+     "top": "Heartland Express Inc",
+     "top_domain": "",
+     "top_cik": "799233"
+    },
+    {
+     "kind": "legal",
+     "typed": "Heartland Express, Inc.",
+     "verdict": "PASS",
+     "ms": 16.4,
+     "top": "Heartland Express Inc",
+     "top_domain": "",
+     "top_cik": "799233"
+    },
+    {
+     "kind": "alias",
+     "typed": "htld",
+     "verdict": "PASS",
+     "ms": 9.4,
+     "top": "Heartland Express Inc",
+     "top_domain": "",
+     "top_cik": "799233"
+    },
+    {
+     "kind": "domain",
+     "typed": "heartlandexpress.com",
+     "verdict": "EMPTY",
+     "ms": 17.3,
+     "top": null,
+     "top_domain": null,
+     "top_cik": null
+    },
+    {
+     "kind": "prefix",
+     "typed": "Heartlan",
+     "verdict": "PASS",
+     "ms": 16.3,
+     "top": "Heartland Express Inc",
+     "top_domain": "",
+     "top_cik": "799233"
+    },
+    {
+     "kind": "typo",
+     "typed": "Haertland Express",
+     "verdict": "EMPTY",
+     "ms": 14.1,
+     "top": null,
+     "top_domain": null,
+     "top_cik": null
+    }
+   ]
+  },
+  {
+   "prospect_id": 45,
+   "company": "Marten Transport",
+   "split": "COMMERCIAL",
+   "search_status": "PARTIAL",
+   "full_name_verdict": "PASS",
+   "wrong_company_hazards": [],
+   "queries": [
+    {
+     "kind": "full",
+     "typed": "Marten Transport",
+     "verdict": "PASS",
+     "ms": 15.5,
+     "top": "Marten Transport LTD",
+     "top_domain": "",
+     "top_cik": "799167"
+    },
+    {
+     "kind": "legal",
+     "typed": "Marten Transport, Ltd.",
+     "verdict": "PASS",
+     "ms": 18.5,
+     "top": "Marten Transport LTD",
+     "top_domain": "",
+     "top_cik": "799167"
+    },
+    {
+     "kind": "alias",
+     "typed": "mrtn",
+     "verdict": "PASS",
+     "ms": 9.7,
+     "top": "Marten Transport LTD",
+     "top_domain": "",
+     "top_cik": "799167"
+    },
+    {
+     "kind": "domain",
+     "typed": "marten.com",
+     "verdict": "EMPTY",
+     "ms": 21.1,
+     "top": null,
+     "top_domain": null,
+     "top_cik": null
+    },
+    {
+     "kind": "prefix",
+     "typed": "Marten T",
+     "verdict": "PASS",
+     "ms": 15.3,
+     "top": "Marten Transport LTD",
+     "top_domain": "",
+     "top_cik": "799167"
+    },
+    {
+     "kind": "typo",
+     "typed": "Mraten Transport",
+     "verdict": "EMPTY",
+     "ms": 12.4,
+     "top": null,
+     "top_domain": null,
+     "top_cik": null
+    }
+   ]
+  },
+  {
+   "prospect_id": 46,
+   "company": "Covenant Logistics",
+   "split": "COMMERCIAL",
+   "search_status": "PARTIAL",
+   "full_name_verdict": "PASS",
+   "wrong_company_hazards": [],
+   "queries": [
+    {
+     "kind": "full",
+     "typed": "Covenant Logistics",
+     "verdict": "PASS",
+     "ms": 17.8,
+     "top": "Covenant Logistics Group, Inc.",
+     "top_domain": "",
+     "top_cik": "928658"
+    },
+    {
+     "kind": "legal",
+     "typed": "Covenant Logistics Group, Inc.",
+     "verdict": "PASS",
+     "ms": 21.7,
+     "top": "Covenant Logistics Group, Inc.",
+     "top_domain": "",
+     "top_cik": "928658"
+    },
+    {
+     "kind": "alias",
+     "typed": "cvlg",
+     "verdict": "PASS",
+     "ms": 9.5,
+     "top": "Covenant Logistics Group, Inc.",
+     "top_domain": "",
+     "top_cik": "928658"
+    },
+    {
+     "kind": "domain",
+     "typed": "covenantlogistics.com",
+     "verdict": "EMPTY",
+     "ms": 19.6,
+     "top": null,
+     "top_domain": null,
+     "top_cik": null
+    },
+    {
+     "kind": "prefix",
+     "typed": "Covenant ",
+     "verdict": "PASS",
+     "ms": 20.2,
+     "top": "Covenant Logistics Group, Inc.",
+     "top_domain": "",
+     "top_cik": "928658"
+    },
+    {
+     "kind": "typo",
+     "typed": "Cvoenant Logistics",
+     "verdict": "EMPTY",
+     "ms": 12.3,
+     "top": null,
+     "top_domain": null,
+     "top_cik": null
+    }
+   ]
+  },
+  {
+   "prospect_id": 47,
+   "company": "Hawkins",
+   "split": "COMMERCIAL",
+   "search_status": "PARTIAL",
+   "full_name_verdict": "PASS",
+   "wrong_company_hazards": [],
+   "queries": [
+    {
+     "kind": "full",
+     "typed": "Hawkins",
+     "verdict": "PASS",
+     "ms": 15.2,
+     "top": "Hawkins Inc",
+     "top_domain": "",
+     "top_cik": "46250"
+    },
+    {
+     "kind": "legal",
+     "typed": "Hawkins, Inc.",
+     "verdict": "PASS",
+     "ms": 16.8,
+     "top": "Hawkins Inc",
+     "top_domain": "",
+     "top_cik": "46250"
+    },
+    {
+     "kind": "alias",
+     "typed": "hwkn",
+     "verdict": "PASS",
+     "ms": 9.0,
+     "top": "Hawkins Inc",
+     "top_domain": "",
+     "top_cik": "46250"
+    },
+    {
+     "kind": "domain",
+     "typed": "hawkinsinc.com",
+     "verdict": "EMPTY",
+     "ms": 14.8,
+     "top": null,
+     "top_domain": null,
+     "top_cik": null
+    },
+    {
+     "kind": "prefix",
+     "typed": "Haw",
+     "verdict": "PASS",
+     "ms": 10.5,
+     "top": "Hawkins Inc",
+     "top_domain": "",
+     "top_cik": "46250"
+    },
+    {
+     "kind": "typo",
+     "typed": "Hwakins",
+     "verdict": "EMPTY",
+     "ms": 13.4,
+     "top": null,
+     "top_domain": null,
+     "top_cik": null
+    }
+   ]
+  },
+  {
+   "prospect_id": 48,
+   "company": "Core Molding Technologies",
+   "split": "COMMERCIAL",
+   "search_status": "PARTIAL",
+   "full_name_verdict": "PASS",
+   "wrong_company_hazards": [],
+   "queries": [
+    {
+     "kind": "full",
+     "typed": "Core Molding Technologies",
+     "verdict": "PASS",
+     "ms": 18.0,
+     "top": "Core Molding Technologies Inc",
+     "top_domain": "",
+     "top_cik": "1026655"
+    },
+    {
+     "kind": "legal",
+     "typed": "Core Molding Technologies, Inc.",
+     "verdict": "PASS",
+     "ms": 21.1,
+     "top": "Core Molding Technologies Inc",
+     "top_domain": "",
+     "top_cik": "1026655"
+    },
+    {
+     "kind": "alias",
+     "typed": "cmt",
+     "verdict": "PASS",
+     "ms": 9.5,
+     "top": "Core Molding Technologies Inc",
+     "top_domain": "",
+     "top_cik": "1026655"
+    },
+    {
+     "kind": "domain",
+     "typed": "coremt.com",
+     "verdict": "EMPTY",
+     "ms": 22.1,
+     "top": null,
+     "top_domain": null,
+     "top_cik": null
+    },
+    {
+     "kind": "prefix",
+     "typed": "Core Molding",
+     "verdict": "PASS",
+     "ms": 19.7,
+     "top": "Core Molding Technologies Inc",
+     "top_domain": "",
+     "top_cik": "1026655"
+    },
+    {
+     "kind": "typo",
+     "typed": "Croe Molding Technologies",
+     "verdict": "EMPTY",
+     "ms": 16.1,
+     "top": null,
+     "top_domain": null,
+     "top_cik": null
+    }
+   ]
+  },
+  {
+   "prospect_id": 49,
+   "company": "Myers Industries",
+   "split": "COMMERCIAL",
+   "search_status": "PARTIAL",
+   "full_name_verdict": "PASS",
+   "wrong_company_hazards": [],
+   "queries": [
+    {
+     "kind": "full",
+     "typed": "Myers Industries",
+     "verdict": "PASS",
+     "ms": 12.9,
+     "top": "Myers Industries Inc",
+     "top_domain": "",
+     "top_cik": "69488"
+    },
+    {
+     "kind": "legal",
+     "typed": "Myers Industries, Inc.",
+     "verdict": "PASS",
+     "ms": 14.1,
+     "top": "Myers Industries Inc",
+     "top_domain": "",
+     "top_cik": "69488"
+    },
+    {
+     "kind": "alias",
+     "typed": "mye",
+     "verdict": "PASS",
+     "ms": 9.0,
+     "top": "Myers Industries Inc",
+     "top_domain": "",
+     "top_cik": "69488"
+    },
+    {
+     "kind": "domain",
+     "typed": "myersindustries.com",
+     "verdict": "EMPTY",
+     "ms": 14.5,
+     "top": null,
+     "top_domain": null,
+     "top_cik": null
+    },
+    {
+     "kind": "prefix",
+     "typed": "Myers In",
+     "verdict": "PASS",
+     "ms": 11.8,
+     "top": "Myers Industries Inc",
+     "top_domain": "",
+     "top_cik": "69488"
+    },
+    {
+     "kind": "typo",
+     "typed": "Meyrs Industries",
+     "verdict": "EMPTY",
+     "ms": 15.1,
+     "top": null,
+     "top_domain": null,
+     "top_cik": null
+    }
+   ]
+  },
+  {
+   "prospect_id": 50,
+   "company": "UFP Technologies",
+   "split": "COMMERCIAL",
+   "search_status": "PARTIAL",
+   "full_name_verdict": "PASS",
+   "wrong_company_hazards": [],
+   "queries": [
+    {
+     "kind": "full",
+     "typed": "UFP Technologies",
+     "verdict": "PASS",
+     "ms": 12.8,
+     "top": "UFP Technologies Inc",
+     "top_domain": "",
+     "top_cik": "914156"
+    },
+    {
+     "kind": "legal",
+     "typed": "UFP Technologies, Inc.",
+     "verdict": "PASS",
+     "ms": 13.8,
+     "top": "UFP Technologies Inc",
+     "top_domain": "",
+     "top_cik": "914156"
+    },
+    {
+     "kind": "alias",
+     "typed": "ufpt",
+     "verdict": "PASS",
+     "ms": 8.2,
+     "top": "UFP Technologies Inc",
+     "top_domain": "",
+     "top_cik": "914156"
+    },
+    {
+     "kind": "domain",
+     "typed": "ufpt.com",
+     "verdict": "EMPTY",
+     "ms": 13.7,
+     "top": null,
+     "top_domain": null,
+     "top_cik": null
+    },
+    {
+     "kind": "prefix",
+     "typed": "UFP Tech",
+     "verdict": "PASS",
+     "ms": 11.8,
+     "top": "UFP Technologies Inc",
+     "top_domain": "",
+     "top_cik": "914156"
+    },
+    {
+     "kind": "typo",
+     "typed": "UPF Technologies",
+     "verdict": "EMPTY",
+     "ms": 13.0,
+     "top": null,
+     "top_domain": null,
+     "top_cik": null
+    }
+   ]
+  },
+  {
+   "prospect_id": 51,
+   "company": "American Vanguard",
+   "split": "COMMERCIAL",
+   "search_status": "PARTIAL",
+   "full_name_verdict": "PASS",
+   "wrong_company_hazards": [
+    {
+     "kind": "prefix",
+     "typed": "American",
+     "verdict": "WRONG_FIRST",
+     "ms": 17.8,
+     "top": "American Tower Corporation",
+     "top_domain": "americantower.com",
+     "top_cik": "1053507"
+    }
+   ],
+   "queries": [
+    {
+     "kind": "full",
+     "typed": "American Vanguard",
+     "verdict": "PASS",
+     "ms": 16.0,
+     "top": "American Vanguard Corp",
+     "top_domain": "",
+     "top_cik": "5981"
+    },
+    {
+     "kind": "legal",
+     "typed": "American Vanguard Corporation",
+     "verdict": "PASS",
+     "ms": 17.1,
+     "top": "American Vanguard Corp",
+     "top_domain": "",
+     "top_cik": "5981"
+    },
+    {
+     "kind": "alias",
+     "typed": "avd",
+     "verdict": "PASS",
+     "ms": 9.8,
+     "top": "American Vanguard Corp",
+     "top_domain": "",
+     "top_cik": "5981"
+    },
+    {
+     "kind": "domain",
+     "typed": "american-vanguard.com",
+     "verdict": "EMPTY",
+     "ms": 16.1,
+     "top": null,
+     "top_domain": null,
+     "top_cik": null
+    },
+    {
+     "kind": "prefix",
+     "typed": "American",
+     "verdict": "WRONG_FIRST",
+     "ms": 17.8,
+     "top": "American Tower Corporation",
+     "top_domain": "americantower.com",
+     "top_cik": "1053507"
+    },
+    {
+     "kind": "typo",
+     "typed": "Aemrican Vanguard",
+     "verdict": "EMPTY",
+     "ms": 14.3,
+     "top": null,
+     "top_domain": null,
+     "top_cik": null
+    }
+   ]
+  }
+ ]
+}

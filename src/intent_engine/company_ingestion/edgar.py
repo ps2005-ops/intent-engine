@@ -545,6 +545,23 @@ def submissions(cik, *, transport=None, resolver=None) -> dict:
     return payload if isinstance(payload, dict) else {}
 
 
+#: 8-K ITEMS THAT RECORD A RESOURCE COMMITMENT OR A CHANGE OF CONTROL.
+#: MEASURED 2026-12-04 (commercial-51 baseline): 30 8-Ks were proposed across
+#: 51 runs and 2 were read, so Astec's run never learned it had agreed to sell
+#: Roadtec to Komatsu (8-K 2026-11-12, after its last 10-Q), nor JELD-WEN's
+#: its debt exchange, nor Lindsay's its activist agreement. A routine 8-K
+#: (2.02 earnings, 5.07 vote, 7.01 slides) is not one of these.
+MATERIAL_8K_ITEMS = frozenset({"1.01", "1.02", "1.03", "2.01", "2.05", "2.06",
+                               "3.01", "5.01", "5.02"})
+#: How long a material event stays the newest thing worth reading.
+MATERIAL_EVENT_DAYS = 180
+
+
+def _material_items(items: str) -> tuple:
+    return tuple(sorted({i.strip() for i in str(items or "").split(",")}
+                        & MATERIAL_8K_ITEMS))
+
+
 def filing_candidates(resolved, *, transport=None, resolver=None,
                       limit=MAX_EDGAR_CANDIDATES) -> list:
     """Propose recent filing primary-document candidates for a resolved CIK.
@@ -559,14 +576,24 @@ def filing_candidates(resolved, *, transport=None, resolver=None,
         accessions = recent["accessionNumber"]
         docs = recent["primaryDocument"]
         dates = recent.get("filingDate", [""] * len(forms))
+        items = recent.get("items", [""] * len(forms))
     except Exception:                                       # noqa: BLE001
         return []
+    from datetime import date as _date, timedelta as _td
+    horizon = (_date.today() - _td(days=MATERIAL_EVENT_DAYS)).isoformat()
+
+    def _is_material(i) -> bool:
+        return (forms[i] in ("8-K", "8-K/A")
+                and (dates[i] if i < len(dates) else "") >= horizon
+                and bool(_material_items(items[i] if i < len(items) else "")))
     cik = resolved["cik"]
     out, seen = [], set()
     # Rank by preferred form, then recency (submissions are newest-first)...
+    # A MATERIAL 8-K leads its family; recency decides within each group.
     order = sorted(range(len(forms)),
                    key=lambda i: (_PREFERRED_FORMS.index(forms[i])
-                                  if forms[i] in _PREFERRED_FORMS else 99, i))
+                                  if forms[i] in _PREFERRED_FORMS else 99,
+                                  0 if _is_material(i) else 1, i))
     # ...then interleave so each FAMILY is served once before any family is
     # served twice. See `_FORM_FAMILY`: the unspread order gave all three slots
     # to current reports and the periodic report was never proposed.
@@ -608,6 +635,9 @@ def filing_candidates(resolved, *, transport=None, resolver=None,
             # truncation removes the end. The retrieval marks it truncated
             # and nothing downstream may call it complete.
             "form": form,
+            "filed": date,
+            "material_event": _is_material(i),
+            "event_items": list(_material_items(items[i] if i < len(items) else "")),
             "accept_truncated": form in TRUNCATABLE_FORMS and not is_exhibit,
             # A statutory filing is fetched against the EDGAR budget. An
             # exhibit is an ordinary attachment and stays on the general cap.

@@ -1006,6 +1006,18 @@ _TRANSMISSION = {
         "one",
     ("INDUSTRIAL_DEMAND", "BALANCE_SHEET_OR_NETWORK"):
         "activity drives credit demand and transaction volume",
+    # --- FREIGHT (commercial-51). For an asset-based carrier the truckload
+    # rate is the price it is paid per loaded mile: it reaches revenue per
+    # tractor directly, through the spot market at once and through contract
+    # renewals over the following quarters.
+    ("FREIGHT", "PEOPLE_OR_ROUTE_BASED_SERVICES"):
+        "the truckload rate is the price the carrier receives per loaded "
+        "mile, so it moves revenue per tractor -- spot freight at once, "
+        "contract freight as agreements renew",
+    # NOT ("INDUSTRIAL_DEMAND", PEOPLE_OR_ROUTE_BASED_SERVICES): the class
+    # also holds consultancies, for which a shipment-volume mechanism is
+    # false. Freight volume reaches a carrier only through its own record
+    # (exposure_map "freight_volume_carrier").
     # --- SCALE_RETAIL. A model class the manifest carries and this table did
     # not, so a scale retailer received no economic reading at all -- measured
     # at 1 of the 100 manifest companies, and one of the ten in the live
@@ -1108,6 +1120,9 @@ _ADVERSE_DIRECTION = {
     ("COMMODITY", "BRANDED_CONSUMER"): "UP",
     ("COMMODITY", "DESIGN_AND_MANUFACTURE"): "UP",
     ("COMMODITY", "COMMODITY_PRODUCER"): "DOWN",
+    # --- freight: the rate and the volume are the carrier's price and
+    # quantity; both hurt when they fall.
+    ("FREIGHT", "PEOPLE_OR_ROUTE_BASED_SERVICES"): "DOWN",
     # --- currency: a stronger home currency translates overseas revenue back
     # at less. The subscription pair is absent because its own mechanism says
     # "the underlying subscription is unaffected".

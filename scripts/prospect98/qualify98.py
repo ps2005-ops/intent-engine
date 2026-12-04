@@ -31,7 +31,7 @@ def main():
                     "default: the journey's own captures merged into captures_final")
     a = ap.parse_args()
     P = (ROOT / a.p) if not pathlib.Path(a.p).is_absolute() else pathlib.Path(a.p)
-    reg = json.loads((ROOT / "docs/engineering/prospect98/IDENTITY_REGISTRY.json").read_text())["companies"]
+    reg = json.loads(pathlib.Path(__import__("os").environ.get("QUAL_REGISTRY") or ROOT / "docs/engineering/prospect98/IDENTITY_REGISTRY.json").read_text())["companies"]
     reg = [c for c in reg if c["split"] in a.split.split(",")]
     if a.universe:
         reg = [{"position": c["position"], "category": c["category"], "analysis_target": c["typed"],

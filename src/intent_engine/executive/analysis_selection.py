@@ -139,6 +139,7 @@ _CHANNEL_FAVOURS = {
     "UNEMPLOYMENT": ("CUSTOMER_SEGMENT", "CAPITAL_ALLOCATION"),
     "INDUSTRIAL_DEMAND": ("CAPACITY", "INVENTORY"),
     "POLICY_RATE": ("CAPITAL_ALLOCATION", "PRICING"),
+    "FREIGHT": ("PRICING", "CAPACITY"),
 }
 
 #: The measurable business variable each channel moves. Model-specific where
@@ -154,6 +155,7 @@ _CHANNEL_VARIABLE = {
     "LABOR": "cost and availability of the people who deliver",
     "UNEMPLOYMENT": "household income, and therefore end demand",
     "INDUSTRIAL_DEMAND": "order rate and capacity utilisation",
+    "FREIGHT": "rate per loaded mile and revenue per tractor",
 }
 _CHANNEL_VARIABLE_BY_MODEL = {
     ("COMMODITY", "COMMODITY_PRODUCER"):

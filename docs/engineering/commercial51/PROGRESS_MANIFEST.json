@@ -1,0 +1,45 @@
+{
+ "program": "commercial51 -- 51-company executive demo qualification",
+ "worktree": "~/ie-commercial51",
+ "branch": "qual/commercial51",
+ "base": "0b9c8efe (qual/prospect98) + merge 2c7e25a8 (econ/channels-fx-indpro) + recovered staged open-world discovery (backup ~/ie-backups/wip/prospect98_staged_open_world_discovery_20261128.patch, sha256 41f9e407...)",
+ "started": "2026-12-04T03:43-05:00",
+ "starting_state": {
+  "market_runtime": "2216bd07 (~/ie-market-runtime-v3); untouched",
+  "learning_runtime": "bf0481bc (~/ie-learning-runtime-v2); untouched",
+  "production_econ_state_conditions": ["fiscal", "inflation", "labour", "treasury_10y", "wages"],
+  "power": "AC",
+  "python": "~/ie-venv312 (3.12.16, OpenSSL 3.6.0; same 93 packages as ~/intent-engine/.venv)"
+ },
+ "frozen": {
+  "identity_registry": "docs/engineering/commercial51/IDENTITY_REGISTRY.json (+ .sha256)",
+  "baseline_tree": "~/ie-c51-trees/base-3d3522ff",
+  "rubric": "scripts/prospect100/qualify100.py::grade imported unchanged via scripts/prospect98/qualify98.py (QUAL_REGISTRY override only)"
+ },
+ "waves": {
+  "0": "DONE: repository truth, 51/51 identities (20 with verified change), domains (48 readable, 3 refuse), prior exposure (10 regression75, 10 prospect100, 31 new)",
+  "1": "BASELINE JOURNEYS DONE 51/51 (33 decision-grade, 16 defensible abstention, 2 insufficient-evidence-correct); scoring IN PROGRESS (ui matrix)",
+  "2": "IN PROGRESS on worktree (not yet on a frozen tree): search casing/punctuation/word-order; self-description boilerplate; material 8-K selection",
+  "3": "IN PROGRESS: 16 physical-economy series ingested keyless; isolated state reports/commercial51/econ_runtime_v1 (23 conditions vs 5); 15 physical exposure specs; FREIGHT channel",
+  "4-6": "NOT STARTED"
+ },
+ "baseline_findings": [
+  "template collapse: ~20 companies receive 'what to charge ... without losing more X than the price gains', ~10 industrials 'fixed cost is committed in large increments'",
+  "own-words quote picked boilerplate (equal opportunity employer, product liability defendant, holding company)",
+  "30 material/current 8-Ks proposed, 27 rejected at source selection (investor bucket quota 2), 1 failed 404 then negatively cached: Astec/Roadtec, JELD-WEN exchange, Lindsay activist unseen",
+  "search: SEC-table names mis-cased; 'Jeld Wen' and 'John B. Sanfilippo & Son' found nothing; Utz left the SEC table 2026-11-30 (open-world discovery finds 'Utz Brands', bare 'Utz' finds nothing)",
+  "economic state published to production measures 5 conditions; physical-economy exposures impossible"
+ ],
+ "production_findings": [
+  "Cloudflare consolidation_posture belief re-formed 2026-11-30 from a site navigation menu classified MA_ACTIVITY (ev_4acb7c5c80bbfb80); not changed before the Dec 11 resolution",
+  "Dec 1-3 cycles: wall 5-20x awake time (host slept ~1000 times/day); awake research ~1h/cycle"
+ ],
+ "resume": [
+  "cd ~/ie-commercial51 && git log -1 --oneline",
+  "scoring: scripts/commercial51/score_round.sh baseline ~/ie-c51-trees/base-3d3522ff 1",
+  "next candidate: T=$(git write-tree); D=~/ie-c51-trees/c1-${T:0:8}; mkdir -p $D && git archive $T | tar -x -C $D",
+  "econ state for the candidate: PYTHONPATH=src ~/ie-venv312/bin/python scripts/commercial51/build_econ_state.py --out reports/commercial51/econ_runtime_<round>",
+  "round: ECON_SRC=<econ_runtime>/econ scripts/commercial51/run_round.sh <round> 8752 $D 2"
+ ],
+ "production_protection": {"never_written": ["~/intent-engine-market", "~/ie-paper-validation/reports"], "schedules": "market.day 06:30, night 20:30, learning 19:15 untouched"}
+}

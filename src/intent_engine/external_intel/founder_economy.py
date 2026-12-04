@@ -42,6 +42,16 @@ KIND_CHANNEL: Dict[str, str] = {
     "commodity_oil": "COMMODITY", "commodity_gas": "COMMODITY",
     "commodity_copper": "COMMODITY",
     "industrial_production": "INDUSTRIAL_DEMAND",
+    # physical economy (commercial-51): ONE label per kind, so an exposure
+    # reads MEASURED only when its own quantity is in the state.
+    "housing": "HOUSING_STARTS", "construction": "NONRES_CONSTRUCTION",
+    "business_investment": "CAPEX_ORDERS", "capacity_utilisation": "CAPACITY_UTILISATION",
+    "commodity_steel": "STEEL_PRICE", "commodity_aluminium": "ALUMINIUM_PRICE",
+    "commodity_resin": "RESIN_PRICE", "commodity_chemicals": "CHEMICAL_PRICE",
+    "commodity_ags": "FARM_PRICE", "diesel": "DIESEL_PRICE",
+    "freight_rates": "TRUCKLOAD_RATE", "freight_volume": "FREIGHT_VOLUME",
+    "food_prices": "FOOD_AT_HOME_PRICE", "consumer_demand": "RETAIL_SALES",
+    "heavy_truck_demand": "HEAVY_TRUCK_SALES", "mortgage_rate": "MORTGAGE_RATE",
 }
 
 #: An exposure is to a QUANTITY FAMILY, not to one series: a company exposed

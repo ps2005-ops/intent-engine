@@ -74,6 +74,11 @@ NODE_KINDS = {
         "commodity_copper", "commodity_gold", "commodity_ags",
         "commodity_curve", "growth", "industrial_production", "housing",
         "fiscal", "trade", "consumer_demand", "business_investment",
+        # physical economy (commercial-51): each fed by one named US series
+        "construction", "capacity_utilisation", "commodity_steel",
+        "commodity_aluminium", "commodity_resin", "commodity_chemicals",
+        "diesel", "freight_rates", "freight_volume", "food_prices",
+        "heavy_truck_demand", "mortgage_rate",
     ),
     MARKET_STRUCTURE: (
         "vix", "vol_term_structure", "skew", "realised_vol",

@@ -1,0 +1,958 @@
+[
+ {
+  "prospect_id": 1,
+  "candidate_domain": "illumio.com",
+  "followed": {
+   "final_url": "https://www.illumio.com/",
+   "status": 200
+  },
+  "final_host": "www.illumio.com",
+  "redirected_off_domain": false,
+  "safe_fetch_ok": true,
+  "safe_fetch_status": 200,
+  "safe_fetch_failure": "",
+  "title": "Breach Containment & Cloud Detection and Response | Illumio",
+  "text_chars": 15417,
+  "body_sha1": "641161d6aff4062516b2774879158bc4b5c026f6",
+  "text_head": "Breach Containment & Cloud Detection and Response | Illumio Skip to main content Illumio is a Leader and a Customer Favorite in The Forrester Wave\u2122: Microsegmentation Solutions, Q3 2026. Read the report Explore Insights Explore Insights Explore Insights | Services | Support | Contact Us | +1 855 426"
+ },
+ {
+  "prospect_id": 2,
+  "candidate_domain": "reliaquest.com",
+  "followed": {
+   "final_url": "https://reliaquest.com/",
+   "status": 200
+  },
+  "final_host": "reliaquest.com",
+  "redirected_off_domain": false,
+  "safe_fetch_ok": true,
+  "safe_fetch_status": 200,
+  "safe_fetch_failure": "",
+  "title": "Home | ReliaQuest GreyMatter: The Agentic AI Security Operations Platform for Agentic Defense",
+  "text_chars": 7460,
+  "body_sha1": "211aaa2447f7da78cc0754c5e39186e1b38db7d6",
+  "text_head": "Home | ReliaQuest GreyMatter: The Agentic AI Security Operations Platform for Agentic Defense Skip to Content Ransomware Is Up 30%. Or Is It? Join us on Tuesday, November 17th Ransomware Is Up 30%. Or Is It? Join us on Tuesday, November 17th Register Now ReliaQuest Named a Leader in the IDC MarketSc"
+ },
+ {
+  "prospect_id": 3,
+  "candidate_domain": "barracuda.com",
+  "followed": {
+   "final_url": "https://www.barracuda.com/",
+   "status": 200
+  },
+  "final_host": "www.barracuda.com",
+  "redirected_off_domain": false,
+  "safe_fetch_ok": true,
+  "safe_fetch_status": 200,
+  "safe_fetch_failure": "",
+  "title": "Cybersecurity Solutions: Email, Apps, Network, Data | Barracuda Networks",
+  "text_chars": 12987,
+  "body_sha1": "4ed5d21acedbf86e754abd23e46bcf4930cd5031",
+  "text_head": "Cybersecurity Solutions: Email, Apps, Network, Data | Barracuda Networks = 576px)\" href=\"/content/dam/videos/corp/school_of_fish_anim_002_compressed.mp4\" fetchpriority=\"high\"/> New! Barracuda\u00ae AI Data Security: Accelerate AI Adoption Safely \u2013 Find Out More Products Solutions Resources Support Partne"
+ },
+ {
+  "prospect_id": 4,
+  "candidate_domain": "rubrik.com",
+  "followed": {
+   "final_url": "",
+   "status": 0,
+   "error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  "final_host": "rubrik.com",
+  "redirected_off_domain": false,
+  "safe_fetch_ok": false,
+  "safe_fetch_status": 403,
+  "safe_fetch_failure": "http_status",
+  "title": "",
+  "text_chars": 0,
+  "body_sha1": "",
+  "text_head": ""
+ },
+ {
+  "prospect_id": 5,
+  "candidate_domain": "dragos.com",
+  "followed": {
+   "final_url": "https://www.dragos.com:443/",
+   "status": 200
+  },
+  "final_host": "www.dragos.com",
+  "redirected_off_domain": false,
+  "safe_fetch_ok": true,
+  "safe_fetch_status": 200,
+  "safe_fetch_failure": "",
+  "title": "Your Partner in OT Cybersecurity - Dragos",
+  "text_chars": 13125,
+  "body_sha1": "c187689a675fb66abefdb616c33f7a36e8cf3113",
+  "text_head": "Your Partner in OT Cybersecurity - Dragos PLATFORM The Dragos Platform Explore the xOT Environment Interactive Tour VISIBILITY Asset Visibility Network Monitoring Software Supply Chain Security RISK & EXPOSURE Vulnerability Management Exposure Management Device Remediation Segmentation Validation NE"
+ },
+ {
+  "prospect_id": 6,
+  "candidate_domain": "okta.com",
+  "followed": {
+   "final_url": "https://www.okta.com/",
+   "status": 200
+  },
+  "final_host": "www.okta.com",
+  "redirected_off_domain": false,
+  "safe_fetch_ok": true,
+  "safe_fetch_status": 200,
+  "safe_fetch_failure": "",
+  "title": "Secure Identity for Employees, Customers, and AI | Okta",
+  "text_chars": 13560,
+  "body_sha1": "92499f4cc977f1261400d136f5055140f3a97f6f",
+  "text_head": "Secure Identity for Employees, Customers, and AI | Okta Skip to content Masterclass: Govern all identities at scale Watch now \u2192 +1 (800) 588-1656 Search United States (EN) Australia Brazil Canada (EN) France Germany India Japan Korea Mexico Netherlands Singapore Spain Sweden United Kingdom Login Pro"
+ },
+ {
+  "prospect_id": 7,
+  "candidate_domain": "onetrust.com",
+  "followed": {
+   "final_url": "https://www.onetrust.com/",
+   "status": 200
+  },
+  "final_host": "www.onetrust.com",
+  "redirected_off_domain": false,
+  "safe_fetch_ok": true,
+  "safe_fetch_status": 200,
+  "safe_fetch_failure": "",
+  "title": "Responsible AI Governance & Compliance Solutions | OneTrust",
+  "text_chars": 14576,
+  "body_sha1": "0ea91836c5c2e134b00a966becaaf930000bfce8",
+  "text_head": "Responsible AI Governance & Compliance Solutions | OneTrust Skip to main content The speed of AI adoption is exposing the next governance gap Download the report Solutions Back By Solution AI Governance Consent & Preferences Data Use Governance Privacy Automation Tech Risk & Compliance Third-Party M"
+ },
+ {
+  "prospect_id": 8,
+  "candidate_domain": "ramp.com",
+  "followed": {
+   "final_url": "https://ramp.com/",
+   "status": 200
+  },
+  "final_host": "ramp.com",
+  "redirected_off_domain": false,
+  "safe_fetch_ok": true,
+  "safe_fetch_status": 200,
+  "safe_fetch_failure": "",
+  "title": "Spend Management, Corporate Cards & Accounts Payable Solutions | Ramp",
+  "text_chars": 6761,
+  "body_sha1": "0dd7847c78cb07a72933b93ff05447aa9d2f46db",
+  "text_head": "Spend Management, Corporate Cards & Accounts Payable Solutions | Ramp Products Customers Partners Resources Pricing Sign in See a demo Get started Back US corporate payments processed by Ramp: \u00a9 2026 Ramp Business Corporation. \"Ramp\" and the Ramp logo are registered trademarks of the company. Ramp S"
+ },
+ {
+  "prospect_id": 9,
+  "candidate_domain": "factset.com",
+  "followed": {
+   "final_url": "https://www.factset.com/",
+   "status": 200
+  },
+  "final_host": "www.factset.com",
+  "redirected_off_domain": false,
+  "safe_fetch_ok": true,
+  "safe_fetch_status": 200,
+  "safe_fetch_failure": "",
+  "title": "FactSet | Financial Data, Market Analytics & AI Solutions",
+  "text_chars": 57,
+  "body_sha1": "dcb11bb7b7768213caa99bfca34ccff4cc57654c",
+  "text_head": "FactSet | Financial Data, Market Analytics & AI Solutions"
+ },
+ {
+  "prospect_id": 10,
+  "candidate_domain": "workday.com",
+  "followed": {
+   "final_url": "https://www.workday.com/",
+   "status": 200
+  },
+  "final_host": "www.workday.com",
+  "redirected_off_domain": false,
+  "safe_fetch_ok": true,
+  "safe_fetch_status": 200,
+  "safe_fetch_failure": "",
+  "title": "The Enterprise AI Platform for HR, Finance, and IT | Workday",
+  "text_chars": 7572,
+  "body_sha1": "59099c745cffba88aa7fa7fece3d105a89dbdd9b",
+  "text_head": "The Enterprise AI Platform for HR, Finance, and IT | Workday Skip to main content C1.ai is now part of Workday. Read Press Release Agents Platform Products Customers More Workday Sites More Workday Sites Community , opens in a new tab Marketplace , opens in a new tab Developers , opens in a new tab "
+ },
+ {
+  "prospect_id": 11,
+  "candidate_domain": "brex.com",
+  "followed": {
+   "final_url": "https://www.brex.com/",
+   "status": 200
+  },
+  "final_host": "www.brex.com",
+  "redirected_off_domain": false,
+  "safe_fetch_ok": true,
+  "safe_fetch_status": 200,
+  "safe_fetch_failure": "",
+  "title": "Brex: The Modern Finance Software Platform | Spend Smarter",
+  "text_chars": 10775,
+  "body_sha1": "0eb84346bafb948277dc72a592885f4bd224ba77",
+  "text_head": "Brex: The Modern Finance Software Platform | Spend Smarter Full command. Zero friction. Check out 30+ features from this Fall Release. See what\u2019s new \u2192 Finance built for speed and control. Modern cards, banking, expenses, accounting, and more \u2014 in 120+ countries. Get started See Brex in action Finan"
+ },
+ {
+  "prospect_id": 12,
+  "candidate_domain": "deel.com",
+  "followed": {
+   "final_url": "https://www.deel.com/",
+   "status": 200
+  },
+  "final_host": "www.deel.com",
+  "redirected_off_domain": false,
+  "safe_fetch_ok": true,
+  "safe_fetch_status": 200,
+  "safe_fetch_failure": "",
+  "title": "Deel | Global Payroll, Compliance, HR Solutions | HRIS",
+  "text_chars": 6094,
+  "body_sha1": "375ce89b756d4c0172a289d99651005f27eda7d5",
+  "text_head": "Deel | Global Payroll, Compliance, HR Solutions | HRIS Special Offer: Get 3 months free of PEO* Claim offer Solutions Use cases Who we serve Resources Pricing EN Log in Book a demo Hire, manage, pay, & equip anyone, anywhere. What would you like to do with Deel? Hire anywhere Run payroll Secure visa"
+ },
+ {
+  "prospect_id": 13,
+  "candidate_domain": "servicetitan.com",
+  "followed": {
+   "final_url": "https://www.servicetitan.com/",
+   "status": 200
+  },
+  "final_host": "www.servicetitan.com",
+  "redirected_off_domain": false,
+  "safe_fetch_ok": true,
+  "safe_fetch_status": 200,
+  "safe_fetch_failure": "",
+  "title": "ServiceTitan - Home and Commercial Software for the Trades",
+  "text_chars": 9437,
+  "body_sha1": "5b3aad2c59f8a9d17ec3204634cc9adc9521f958",
+  "text_head": "ServiceTitan - Home and Commercial Software for the Trades Stay Ahead : Download our Latest Commercial Industry Report Today (855) 899-0970 Customer Resource Hub Sign In ServiceTitan Back Get Demo ServiceTitan Commercial Residential Max Products Resources Get Demo AI software for commercial and resi"
+ },
+ {
+  "prospect_id": 14,
+  "candidate_domain": "gong.io",
+  "followed": {
+   "final_url": "https://www.gong.io:443/",
+   "status": 200
+  },
+  "final_host": "www.gong.io",
+  "redirected_off_domain": false,
+  "safe_fetch_ok": true,
+  "safe_fetch_status": 200,
+  "safe_fetch_failure": "",
+  "title": "Gong - Revenue AI",
+  "text_chars": 9882,
+  "body_sha1": "4dc2fcaba3466bb0183886aea743e3635cebd785",
+  "text_head": "Gong - Revenue AI Make coaching a rhythm, not a reaction. Join ConnectWise, TriNet & Epicor live Jan 12. Register now Search Sign in Platform Solutions Innovation Raving fans Resources Company Pricing Book a demo Platform Solutions Innovation Raving fans Resources Company Pricing English Sign in Boo"
+ },
+ {
+  "prospect_id": 15,
+  "candidate_domain": "fivetran.com",
+  "followed": {
+   "final_url": "https://www.fivetran.com/",
+   "status": 200
+  },
+  "final_host": "www.fivetran.com",
+  "redirected_off_domain": false,
+  "safe_fetch_ok": true,
+  "safe_fetch_status": 200,
+  "safe_fetch_failure": "",
+  "title": "Fivetran | Automated data movement platform",
+  "text_chars": 6295,
+  "body_sha1": "67c79a3b2ed6c581403ec999118f1314aa66133b",
+  "text_head": "Fivetran | Automated data movement platform English English Deutsch Fran\u00e7ais Espa\u00f1ol \u65e5\u672c\u8a9e Product Platform Capabilities Platform overview A single platform for all your data movement needs Transformations Accelerate insights with automated transformations Security Rigorous, built-in security to move "
+ },
+ {
+  "prospect_id": 16,
+  "candidate_domain": "ataccama.com",
+  "followed": {
+   "final_url": "https://www.ataccama.com/",
+   "status": 200
+  },
+  "final_host": "www.ataccama.com",
+  "redirected_off_domain": false,
+  "safe_fetch_ok": true,
+  "safe_fetch_status": 200,
+  "safe_fetch_failure": "",
+  "title": "Ataccama \u2013 Agentic Data Trust Software | AI built on quality data",
+  "text_chars": 15172,
+  "body_sha1": "96378512f504d80aa6935636596008c28b9bbdc8",
+  "text_head": "Ataccama \u2013 Agentic Data Trust Software | AI built on quality data Press play on what\u2019s next in data trust FWRD 2026 | NOW ON DEMAND Look back at what changed in 2026. Get ready for what\u2019s next. Watch now Platform Explore our platform An agentic platform, with data quality at its core. Ataccama ONE A"
+ },
+ {
+  "prospect_id": 17,
+  "candidate_domain": "alation.com",
+  "followed": {
+   "final_url": "https://www.alation.com/",
+   "status": 200
+  },
+  "final_host": "www.alation.com",
+  "redirected_off_domain": false,
+  "safe_fetch_ok": true,
+  "safe_fetch_status": 200,
+  "safe_fetch_failure": "",
+  "title": "Alation Intelligence Operating System",
+  "text_chars": 5221,
+  "body_sha1": "2e3722cbd985a6f9691be99c43bed001b520140f",
+  "text_head": "Alation Intelligence Operating System AIOS Solutions Customers Resources Company Start a Conversation Overview \u2192 Catalog \u2192 Lineage \u2192 Quality \u2192 Curation \u2192 Critical Data Manager \u2192 Data Products \u2192 Marketplace \u2192 Ontologies \u2192 Analytics \u2192 Agents \u2192 Connectors + SDKs \u2192 Agentic Data Governance \u2192 Automated go"
+ },
+ {
+  "prospect_id": 18,
+  "candidate_domain": "snaplogic.com",
+  "followed": {
+   "final_url": "https://www.snaplogic.com/",
+   "status": 200
+  },
+  "final_host": "www.snaplogic.com",
+  "redirected_off_domain": false,
+  "safe_fetch_ok": true,
+  "safe_fetch_status": 200,
+  "safe_fetch_failure": "",
+  "title": "SnapLogic: The Agentic Integration and Applied AI Platform",
+  "text_chars": 16063,
+  "body_sha1": "25591833da9778d56f4afe63269442979da9e058",
+  "text_head": "SnapLogic: The Agentic Integration and Applied AI Platform Skip to content HAPPENING NOW: Tune in to AgentFest to learn how to make agents production-ready for the enterprise. Join Now Close Banner Close search form Book Demo Products Solutions Partners Customers Resources Search Products Platform P"
+ },
+ {
+  "prospect_id": 19,
+  "candidate_domain": "dnb.com",
+  "followed": {
+   "final_url": "https://www.dnb.com/en-ca/",
+   "status": 200
+  },
+  "final_host": "www.dnb.com",
+  "redirected_off_domain": false,
+  "safe_fetch_ok": true,
+  "safe_fetch_status": 200,
+  "safe_fetch_failure": "",
+  "title": "Dun & Bradstreet Canada: Intelligent Data for Business Performance",
+  "text_chars": 4986,
+  "body_sha1": "03486ec4b609f39ddba756116416e317bc3a0c19",
+  "text_head": "Dun & Bradstreet Canada: Intelligent Data for Business Performance Enterprise Small Business Public Sector Fran\u00e7ais Search Options D\u2011U\u2011N\u2011S Number Business Directory Log In Solutions Why Dun & Bradstreet Our Company Drive Business Performance with Intelligent Data Leverage the world's most comprehens"
+ },
+ {
+  "prospect_id": 20,
+  "candidate_domain": "benchmarkgensuite.com",
+  "followed": {
+   "final_url": "https://benchmarkgensuite.com/",
+   "status": 200
+  },
+  "final_host": "benchmarkgensuite.com",
+  "redirected_off_domain": false,
+  "safe_fetch_ok": true,
+  "safe_fetch_status": 200,
+  "safe_fetch_failure": "",
+  "title": "EHS Management & Sustainability Software | Benchmark Gensuite",
+  "text_chars": 19410,
+  "body_sha1": "912943b2796b4d2ac285b4e671222a5b20564df3",
+  "text_head": "EHS Management & Sustainability Software | Benchmark Gensuite Skip to content Why Us? Close Why Us? Open Why Us? Why Benchmark Gensuite Awards Subscriber Success Council of Strategic Advisors Why Switch? Data Security & Privacy Multilingual EHS Software ROI International Offices European Union (EU) "
+ },
+ {
+  "prospect_id": 21,
+  "candidate_domain": "columbusmckinnon.com",
+  "followed": {
+   "final_url": "",
+   "status": 0,
+   "error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  "final_host": "columbusmckinnon.com",
+  "redirected_off_domain": false,
+  "safe_fetch_ok": false,
+  "safe_fetch_status": null,
+  "safe_fetch_failure": "unsafe_redirect",
+  "title": "",
+  "text_chars": 0,
+  "body_sha1": "",
+  "text_head": ""
+ },
+ {
+  "prospect_id": 22,
+  "candidate_domain": "astecindustries.com",
+  "followed": {
+   "final_url": "https://astecindustries.com/",
+   "status": 200
+  },
+  "final_host": "astecindustries.com",
+  "redirected_off_domain": false,
+  "safe_fetch_ok": true,
+  "safe_fetch_status": 200,
+  "safe_fetch_failure": "",
+  "title": "ASTEC | Aggregates, Asphalt, Concrete & Road Equipment",
+  "text_chars": 25657,
+  "body_sha1": "008993cabda546cabe07e0d956d7a01886346cc7",
+  "text_head": "ASTEC | Aggregates, Asphalt, Concrete & Road Equipment Skip to content Resources Case Studies Events Downloads Press Releases Stories In the News All Resources About About Us Careers News Contact Merchandise Patents Support Parts Product Support Training Warranty Telematics Contact Training Sustaina"
+ },
+ {
+  "prospect_id": 23,
+  "candidate_domain": "lindsay.com",
+  "followed": {
+   "final_url": "https://www.lindsay.com/usca/en/",
+   "status": 200
+  },
+  "final_host": "www.lindsay.com",
+  "redirected_off_domain": false,
+  "safe_fetch_ok": true,
+  "safe_fetch_status": 200,
+  "safe_fetch_failure": "",
+  "title": "Global Partner For Irrigation & Infrastructure - Lindsay",
+  "text_chars": 7153,
+  "body_sha1": "ece31a7b06217d37472eaac237bbbd7e7346d9f6",
+  "text_head": "Global Partner For Irrigation & Infrastructure - Lindsay Skip to main content Locations Investors Careers Contact Customer Portal Supplier Portal Change Region Change Region U.S./Canada English Search find something... Search Submit Button Lindsay. Link to homepage About Our Company Committed to con"
+ },
+ {
+  "prospect_id": 24,
+  "candidate_domain": "hurco.com",
+  "followed": {
+   "final_url": "https://hurco.com/",
+   "status": 200
+  },
+  "final_host": "hurco.com",
+  "redirected_off_domain": false,
+  "safe_fetch_ok": true,
+  "safe_fetch_status": 200,
+  "safe_fetch_failure": "",
+  "title": "Hurco \u2022 Mind Over Metal | Mills, Lathes & 5-Axis Machining",
+  "text_chars": 3526,
+  "body_sha1": "b2b67fa2b63e405566df0c813e0238848e3f045e",
+  "text_head": "Hurco \u2022 Mind Over Metal | Mills, Lathes & 5-Axis Machining Machines Technology Company Resources Support Contact Us Find a Distributor Build & Price Your Machine Hurco CNC Machines: Mills, Lathes and 5-Axis Machining Centers LOW PRICE GUARANTEE THE CHART TOPPERS Unbeatable pricing on Hurco\u2019s best-se"
+ },
+ {
+  "prospect_id": 25,
+  "candidate_domain": "mecinc.com",
+  "followed": {
+   "final_url": "https://www.mecinc.com/",
+   "status": 200
+  },
+  "final_host": "www.mecinc.com",
+  "redirected_off_domain": false,
+  "safe_fetch_ok": true,
+  "safe_fetch_status": 200,
+  "safe_fetch_failure": "",
+  "title": "MEC: The Leading Supply Chain Partner for OEM Manufacturers",
+  "text_chars": 4375,
+  "body_sha1": "de4d791c27ffaaa84f41a692e6f311fe0bbabd68",
+  "text_head": "MEC: The Leading Supply Chain Partner for OEM Manufacturers Skip to main content Skip to footer Opens in a new tab PRESS RELEASE: Mayville Engineering Company Announces Third Quarter 2026 Results Read More Careers Request a Quote Contact Us Why MEC The MEC Advantage Quality Social Responsibility Cap"
+ },
+ {
+  "prospect_id": 26,
+  "candidate_domain": "twindisc.com",
+  "followed": {
+   "final_url": "https://twindisc.com/",
+   "status": 200
+  },
+  "final_host": "twindisc.com",
+  "redirected_off_domain": false,
+  "safe_fetch_ok": true,
+  "safe_fetch_status": 200,
+  "safe_fetch_failure": "",
+  "title": "Twin Disc | Leader In Power Transmission Technology",
+  "text_chars": 8515,
+  "body_sha1": "82fc808c4dad3567923f8d2bcfdd05ea1306a21f",
+  "text_head": "Twin Disc | Leader In Power Transmission Technology By using our site, you acknowledge that you have read and understand our Privacy Policy . Nederlands Italiano Suomi Fran\u00e7ais Deutsch Espa\u00f1ol English On Water Products Marine Transmissions Veth Propulsion Propulsion Control Systems ROLLA\u2122 Propellers"
+ },
+ {
+  "prospect_id": 27,
+  "candidate_domain": "heliostechnologies.com",
+  "followed": {
+   "final_url": "https://www.heliostechnologies.com/",
+   "status": 200
+  },
+  "final_host": "www.heliostechnologies.com",
+  "redirected_off_domain": false,
+  "safe_fetch_ok": true,
+  "safe_fetch_status": 200,
+  "safe_fetch_failure": "",
+  "title": "Helios Technologies (HLIO)",
+  "text_chars": 3566,
+  "body_sha1": "35492fc3910dafd700ff02731f4265a58245d9bb",
+  "text_head": "Helios Technologies (HLIO) Skip to main content Skip to footer Home About Overview Executive Team Board of Directors Markets Overview Industrial Mobile Agriculture Recreational Health & Wellness Energy Commercial Equipment Operating Companies Sustainability Overview Environmental Social Governance N"
+ },
+ {
+  "prospect_id": 27,
+  "candidate_domain": "hlio.com",
+  "followed": {
+   "final_url": "",
+   "status": 0,
+   "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl."
+  },
+  "final_host": "hlio.com",
+  "redirected_off_domain": false,
+  "safe_fetch_ok": false,
+  "safe_fetch_status": null,
+  "safe_fetch_failure": "connection",
+  "title": "",
+  "text_chars": 0,
+  "body_sha1": "",
+  "text_head": ""
+ },
+ {
+  "prospect_id": 28,
+  "candidate_domain": "standex.com",
+  "followed": {
+   "final_url": "https://standex.com/",
+   "status": 200
+  },
+  "final_host": "standex.com",
+  "redirected_off_domain": false,
+  "safe_fetch_ok": true,
+  "safe_fetch_status": 200,
+  "safe_fetch_failure": "",
+  "title": "Engineered Components Company | Standex",
+  "text_chars": 3884,
+  "body_sha1": "0c1de8d3b04313c731a13b66ade682ab344bd7d8",
+  "text_head": "Engineered Components Company | Standex Skip to content Contact Us Contact Us Our Solutions Solutions Overview Electronics Aerospace & Defense Scientific Engraving & Hydraulics Careers At Standex Career Overview Life at Standex Our Businesses US EEO Resources Investors Investor Relations Investor Ne"
+ },
+ {
+  "prospect_id": 29,
+  "candidate_domain": "quanex.com",
+  "followed": {
+   "final_url": "https://www.quanex.com/",
+   "status": 200
+  },
+  "final_host": "www.quanex.com",
+  "redirected_off_domain": false,
+  "safe_fetch_ok": true,
+  "safe_fetch_status": 200,
+  "safe_fetch_failure": "",
+  "title": "Quanex - Our Components are all a Part of Something Bigger",
+  "text_chars": 13594,
+  "body_sha1": "8c22166128417e518ce68d40132b776270a1024a",
+  "text_head": "Quanex - Our Components are all a Part of Something Bigger Products Back Products Residential Back Residential Entry Door Components Back Entry Door Components Astragals Door & Window Jambs Door Seals Door Thresholds for Exterior Doors Back Door Thresholds for Exterior Doors 5C Can-Am Sill 5Y Sill w"
+ },
+ {
+  "prospect_id": 30,
+  "candidate_domain": "gibraltar1.com",
+  "followed": {
+   "final_url": "https://www.gibraltar1.com/",
+   "status": 200
+  },
+  "final_host": "www.gibraltar1.com",
+  "redirected_off_domain": false,
+  "safe_fetch_ok": true,
+  "safe_fetch_status": 200,
+  "safe_fetch_failure": "",
+  "title": "Home - Gibraltar Industries",
+  "text_chars": 2195,
+  "body_sha1": "02267896478940be261a0f688056b63a86502422",
+  "text_head": "Home - Gibraltar Industries Skip to main content About Our Team Our Leadership Our Board Corporate Social Responsibility Businesses Residential Agtech Infrastructure Investors Careers Contact EXCELLENCE IN THE MAKING Every day, we change how people live \u2013 how we build, grow, and power our progress. "
+ },
+ {
+  "prospect_id": 31,
+  "candidate_domain": "insteel.com",
+  "followed": {
+   "final_url": "https://insteel.com/home/default.aspx",
+   "status": 200
+  },
+  "final_host": "insteel.com",
+  "redirected_off_domain": false,
+  "safe_fetch_ok": true,
+  "safe_fetch_status": 200,
+  "safe_fetch_failure": "",
+  "title": "Insteel Industries Inc. - Overview",
+  "text_chars": 1678,
+  "body_sha1": "09aad482ba1aee4daa9f9c641471f8b75c8b2804",
+  "text_head": "Insteel Industries Inc. - Overview Skip to main content Home About Us Company Profile Company History Mission and Values Locations Products & Services Overview Cast-in-place Welded Wire PC Strand Drawn Wire Formed Wire Investors Overview News Financials Governance Responsibility Resources Careers Ca"
+ },
+ {
+  "prospect_id": 32,
+  "candidate_domain": "lsicorp.com",
+  "followed": {
+   "final_url": "https://lsicorp.com/",
+   "status": 200
+  },
+  "final_host": "lsicorp.com",
+  "redirected_off_domain": false,
+  "safe_fetch_ok": true,
+  "safe_fetch_status": 200,
+  "safe_fetch_failure": "",
+  "title": "LSI Industries - Powerful Solutions for Your Business",
+  "text_chars": 2529,
+  "body_sha1": "dbe557b37c8a45a74bb3b6b66260277bb94faea1",
+  "text_head": "LSI Industries - Powerful Solutions for Your Business Home About LSI About LSI Overview LSI Leadership History Sustainability Annual Report Fast Forward Where to Buy LSI Products Where to Buy Atlas Products 50th Anniversary Contact Us Services & Products Services & Products Overview Services Profess"
+ },
+ {
+  "prospect_id": 33,
+  "candidate_domain": "jeld-wen.com",
+  "followed": {
+   "final_url": "https://www.jeld-wen.com/",
+   "status": 200
+  },
+  "final_host": "www.jeld-wen.com",
+  "redirected_off_domain": false,
+  "safe_fetch_ok": true,
+  "safe_fetch_status": 200,
+  "safe_fetch_failure": "",
+  "title": "",
+  "text_chars": 0,
+  "body_sha1": "cf79e1a0b6f763060a526886494db0b1b2e053b7",
+  "text_head": ""
+ },
+ {
+  "prospect_id": 34,
+  "candidate_domain": "jjsnack.com",
+  "followed": {
+   "final_url": "https://www.jjsnack.com/",
+   "status": 200
+  },
+  "final_host": "www.jjsnack.com",
+  "redirected_off_domain": false,
+  "safe_fetch_ok": true,
+  "safe_fetch_status": 200,
+  "safe_fetch_failure": "",
+  "title": "J&J Snack Foods | Fun Served Here",
+  "text_chars": 4177,
+  "body_sha1": "d1091da9f66882421002bc311a2f14575ad48747",
+  "text_head": "J&J Snack Foods | Fun Served Here About Products Careers Investors Contact About Products Careers Investors Contact Few companies can say they delight generations of consumers every day \u2014 but we can! From sweet to savory, our exciting snack brands are recognized and adored in the most fun places aro"
+ },
+ {
+  "prospect_id": 35,
+  "candidate_domain": "jbssinc.com",
+  "followed": {
+   "final_url": "https://jbssinc.com/",
+   "status": 200
+  },
+  "final_host": "jbssinc.com",
+  "redirected_off_domain": false,
+  "safe_fetch_ok": true,
+  "safe_fetch_status": 200,
+  "safe_fetch_failure": "",
+  "title": "The Global Source for Nuts | John B. Sanfilippo & Son, Inc.",
+  "text_chars": 4050,
+  "body_sha1": "1a08f84c17deb0ce972a406db920bb8b44999309",
+  "text_head": "The Global Source for Nuts | John B. Sanfilippo & Son, Inc. Skip to content HOME | INVESTORS Investor Presentations Investor Press Releases Stock Information & SEC Filings Corporate Governance Board of Directors Investor Contact | Fisher Nuts Store | Press Room ABOUT US Our Values Our Story Vertical"
+ },
+ {
+  "prospect_id": 36,
+  "candidate_domain": "utzbrands.com",
+  "followed": {
+   "final_url": "https://www.utzbrands.com/",
+   "status": 200
+  },
+  "final_host": "www.utzbrands.com",
+  "redirected_off_domain": false,
+  "safe_fetch_ok": true,
+  "safe_fetch_status": 200,
+  "safe_fetch_failure": "",
+  "title": "Utz Brands | Corporate Home",
+  "text_chars": 9393,
+  "body_sha1": "b7ee4722c3ae9c5540b64153377d78cacf95e0e6",
+  "text_head": "Utz Brands | Corporate Home 01. Intro 02. Who We Are 03. News 04. Our Brands 05. Work With Utz 06. Resources & Advisories 07. Help Center 08. Investor Relations 01. Intro 02. About Utz 03. News 04. Our Brands 05. Work with Utz 06. Resources 07. Help Center 08. Investor Relations 01. WE ARE UTZ Sprea"
+ },
+ {
+  "prospect_id": 36,
+  "candidate_domain": "utzsnacks.com",
+  "followed": {
+   "final_url": "https://www.utzsnacks.com/",
+   "status": 200
+  },
+  "final_host": "www.utzsnacks.com",
+  "redirected_off_domain": false,
+  "safe_fetch_ok": true,
+  "safe_fetch_status": 200,
+  "safe_fetch_failure": "",
+  "title": "Utz | American Snack Brand, Est. 1921 \u2013 Utz Quality Foods",
+  "text_chars": 13728,
+  "body_sha1": "3344fa8f14437d401ee7d002a885b66bf6863dc4",
+  "text_head": "Utz | American Snack Brand, Est. 1921 \u2013 Utz Quality Foods Skip to content Cookies & privacy We use cookies to analyze site traffic and personalize content and ads. Non-essential cookies stay off unless you turn them on, and you can change your choice at any time. We use cookies to analyze site traff"
+ },
+ {
+  "prospect_id": 37,
+  "candidate_domain": "thevitacococompany.com",
+  "followed": {
+   "final_url": "",
+   "status": 0,
+   "error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  "final_host": "thevitacococompany.com",
+  "redirected_off_domain": false,
+  "safe_fetch_ok": false,
+  "safe_fetch_status": 403,
+  "safe_fetch_failure": "http_status",
+  "title": "",
+  "text_chars": 0,
+  "body_sha1": "",
+  "text_head": ""
+ },
+ {
+  "prospect_id": 37,
+  "candidate_domain": "vitacoco.com",
+  "followed": {
+   "final_url": "https://vitacoco.com/",
+   "status": 200
+  },
+  "final_host": "vitacoco.com",
+  "redirected_off_domain": false,
+  "safe_fetch_ok": true,
+  "safe_fetch_status": 200,
+  "safe_fetch_failure": "",
+  "title": "Vita Coco",
+  "text_chars": 11991,
+  "body_sha1": "12af9a6db346d097c17ea8e016547d4754ff4f74",
+  "text_head": "Vita Coco Skip to main content FREE SHIPPING ON ALL U.S. ORDERS ABOVE $30 (EXCLUDING HI AND AK) Shop Learn Rewards Store Locator 0 Shop Drinks Shop Drinks Coconut Water The Original Coconut Water Farmers Organic Coconut Water Pineapple Coconut Water Peach & Mango Coconut Water Extra Coconut Treats\u00ae "
+ },
+ {
+  "prospect_id": 38,
+  "candidate_domain": "lifewayfoods.com",
+  "followed": {
+   "final_url": "https://lifewaykefir.com/",
+   "status": 200
+  },
+  "final_host": "lifewaykefir.com",
+  "redirected_off_domain": true,
+  "safe_fetch_ok": true,
+  "safe_fetch_status": 200,
+  "safe_fetch_failure": "",
+  "title": "Lifeway Kefir",
+  "text_chars": 2691,
+  "body_sha1": "58e04011d6293ab7c065f37c5578ee62d616c860",
+  "text_head": "Lifeway Kefir logo select your country United States Ireland Mexico France facebook tiktok pinterest instagram youtube Search Lifeway submit What Is Kefir? Products Recipes About Lifeway Blog Where To Buy The World of Lifeway The Lifeway Mission Leadership Kefir family_34 Organic Kefir family_33 Pro"
+ },
+ {
+  "prospect_id": 38,
+  "candidate_domain": "lifewaykefir.com",
+  "followed": {
+   "final_url": "https://lifewaykefir.com/",
+   "status": 200
+  },
+  "final_host": "lifewaykefir.com",
+  "redirected_off_domain": false,
+  "safe_fetch_ok": true,
+  "safe_fetch_status": 200,
+  "safe_fetch_failure": "",
+  "title": "Lifeway Kefir",
+  "text_chars": 2691,
+  "body_sha1": "11e41d0ad17697510c995f3cc42b2014f46a7228",
+  "text_head": "Lifeway Kefir logo select your country United States Ireland Mexico France facebook tiktok pinterest instagram youtube Search Lifeway submit What Is Kefir? Products Recipes About Lifeway Blog Where To Buy The World of Lifeway The Lifeway Mission Leadership Kefir family_34 Organic Kefir family_33 Pro"
+ },
+ {
+  "prospect_id": 39,
+  "candidate_domain": "dxpe.com",
+  "followed": {
+   "final_url": "https://www.dxpe.com/",
+   "status": 200
+  },
+  "final_host": "www.dxpe.com",
+  "redirected_off_domain": false,
+  "safe_fetch_ok": true,
+  "safe_fetch_status": 200,
+  "safe_fetch_failure": "",
+  "title": "MRO Industrial Distribution and Supply - DXP Enterprises",
+  "text_chars": 8949,
+  "body_sha1": "e0a6528bbdaa9e48cc88b0790f6d52ce94f13919",
+  "text_head": "MRO Industrial Distribution and Supply - DXP Enterprises 1-800-830-DXPE Toggle navigation MENU MENU Products and Parts Rotating Equipment Centrifugal Pumps Positive Displacement Pumps Submersible Pumps Metering Pumps Specialty Pumps Vacuum Pumps & Blowers Air Compressors Mechanical Seals & Packing E"
+ },
+ {
+  "prospect_id": 40,
+  "candidate_domain": "globalindustrial.com",
+  "followed": {
+   "final_url": "https://www.globalindustrial.com/",
+   "status": 200
+  },
+  "final_host": "www.globalindustrial.com",
+  "redirected_off_domain": false,
+  "safe_fetch_ok": false,
+  "safe_fetch_status": 403,
+  "safe_fetch_failure": "http_status",
+  "title": "",
+  "text_chars": 0,
+  "body_sha1": "",
+  "text_head": ""
+ },
+ {
+  "prospect_id": 41,
+  "candidate_domain": "transcat.com",
+  "followed": {
+   "final_url": "https://www.transcat.com/",
+   "status": 200
+  },
+  "final_host": "www.transcat.com",
+  "redirected_off_domain": false,
+  "safe_fetch_ok": true,
+  "safe_fetch_status": 200,
+  "safe_fetch_failure": "",
+  "title": "Accredited Calibration & Test Equipment Solutions | Transcat",
+  "text_chars": 19425,
+  "body_sha1": "31bc2ccdfb6d519bfcb359dfebec5019798e7eb8",
+  "text_head": "Accredited Calibration & Test Equipment Solutions | Transcat Skip to Content 800-828-1470 What can we help you find? ').concat(' > ')\"> Sign In Why Register with Transcat? Member Only Pricing Special Offers Fast Checkout Store Multiple Shipping Addresses Register Sign In 1 ? hyva.str('%1 items', quo"
+ },
+ {
+  "prospect_id": 42,
+  "candidate_domain": "titanmachinery.com",
+  "followed": {
+   "final_url": "https://www.titanmachinery.com/",
+   "status": 200
+  },
+  "final_host": "www.titanmachinery.com",
+  "redirected_off_domain": false,
+  "safe_fetch_ok": true,
+  "safe_fetch_status": 200,
+  "safe_fetch_failure": "",
+  "title": "Farm and Construction Equipment Dealer | Titan Machinery",
+  "text_chars": 2813,
+  "body_sha1": "4ee42edb68831945d11e7f61aee1440bfd048ed7",
+  "text_head": "Farm and Construction Equipment Dealer | Titan Machinery \u2630 \u2715 Equipment \u203a \u2039 All Equipment New Equipment Case IH Agriculture CASE Construction New Holland Agriculture New Holland Construction New Inventory Equipment Search Agriculture Construction Application Equipment Rentals Consignment and Auction "
+ },
+ {
+  "prospect_id": 43,
+  "candidate_domain": "rushenterprises.com",
+  "followed": {
+   "final_url": "https://www.rushenterprises.com/",
+   "status": 200
+  },
+  "final_host": "www.rushenterprises.com",
+  "redirected_off_domain": false,
+  "safe_fetch_ok": true,
+  "safe_fetch_status": 200,
+  "safe_fetch_failure": "",
+  "title": "Commercial Truck Sales, Leasing & Rental | Rush Enterprises",
+  "text_chars": 3116,
+  "body_sha1": "9da191ec6b695b9083bbf8003088d099c2b2bb6e",
+  "text_head": "Commercial Truck Sales, Leasing & Rental | Rush Enterprises Skip to Content (press ENTER) Contact Locations Our Story Our Story (Overview) History Culture And Values Our Strategic Vision Our Businesses Investor Relations Corporate Responsibility Careers News Newsroom Press Resources Contact Location"
+ },
+ {
+  "prospect_id": 44,
+  "candidate_domain": "heartlandexpress.com",
+  "followed": {
+   "final_url": "https://www.heartlandexpress.com/",
+   "status": 200
+  },
+  "final_host": "www.heartlandexpress.com",
+  "redirected_off_domain": false,
+  "safe_fetch_ok": true,
+  "safe_fetch_status": 200,
+  "safe_fetch_failure": "",
+  "title": "Heartland Express - We\u2019re giving truck drivers the best pay, the best trucks, and the best experience.",
+  "text_chars": 2044,
+  "body_sha1": "da25ecc00d8e90e0aca3461dafa41bbab00ff0e1",
+  "text_head": "Heartland Express - We\u2019re giving truck drivers the best pay, the best trucks, and the best experience. Welcome Services Contact Us Careers Truck Driving Jobs Corporate Careers Veterans About Us News Awards Welcome Services Contact Us Careers Truck Driving Jobs Corporate Careers Veterans About Us New"
+ },
+ {
+  "prospect_id": 45,
+  "candidate_domain": "marten.com",
+  "followed": {
+   "final_url": "https://www.marten.com/",
+   "status": 200
+  },
+  "final_host": "www.marten.com",
+  "redirected_off_domain": false,
+  "safe_fetch_ok": true,
+  "safe_fetch_status": 200,
+  "safe_fetch_failure": "",
+  "title": "Marten Transport - Expect the Best",
+  "text_chars": 4195,
+  "body_sha1": "4b2bdf89ba10e2ecd9dfea4f3ea15e5d6890b7b4",
+  "text_head": "Marten Transport - Expect the Best Menu About Us Our Story Investors Corporate Governance Sustainability News Customers Services Load Tracking Equipment Sales Rules Tariff The Bluebird Beat Drivers / Employees Driver Portal Careers Training Employee Resources FAQs Transporter Recognition Driver Appl"
+ },
+ {
+  "prospect_id": 46,
+  "candidate_domain": "covenantlogistics.com",
+  "followed": {
+   "final_url": "https://www.covenantlogistics.com/",
+   "status": 200
+  },
+  "final_host": "www.covenantlogistics.com",
+  "redirected_off_domain": false,
+  "safe_fetch_ok": true,
+  "safe_fetch_status": 200,
+  "safe_fetch_failure": "",
+  "title": "Supply Chain & Logistics Solutions | Covenant Logistics",
+  "text_chars": 7538,
+  "body_sha1": "403b256394bb876b49b6bab3df1b551cc13909f9",
+  "text_head": "Supply Chain & Logistics Solutions | Covenant Logistics Drive For Us Instant LTL Quote Contact Us Solutions Logistics Dedicated Contract Carriage Distribution Center Management Managed Transportation Port & Drayage Transport Expedited Truckload Regional Truckload Capacity Solutions Industries Indust"
+ },
+ {
+  "prospect_id": 47,
+  "candidate_domain": "hawkinsinc.com",
+  "followed": {
+   "final_url": "https://www.hawkinsinc.com/",
+   "status": 200
+  },
+  "final_host": "www.hawkinsinc.com",
+  "redirected_off_domain": false,
+  "safe_fetch_ok": true,
+  "safe_fetch_status": 200,
+  "safe_fetch_failure": "",
+  "title": "Quality Chemicals, Ingredients, Equipment & Service - Hawkins",
+  "text_chars": 5104,
+  "body_sha1": "5f27cbaafa0279915639a9830532ee845584bef6",
+  "text_head": "Quality Chemicals, Ingredients, Equipment & Service - Hawkins customer.service@hawkinsinc.com 800-328-5460 Toggle menu Our Groups Water Treatment Municipal Water Municipal Wastewater Industrial Process Water Industrial Wastewater Pools & Aquatics Equipment Food & Health Sciences Nutrition Pharmaceut"
+ },
+ {
+  "prospect_id": 48,
+  "candidate_domain": "coremt.com",
+  "followed": {
+   "final_url": "https://coremt.com/",
+   "status": 200
+  },
+  "final_host": "coremt.com",
+  "redirected_off_domain": false,
+  "safe_fetch_ok": true,
+  "safe_fetch_status": 200,
+  "safe_fetch_failure": "",
+  "title": "Thermoset & Thermoplastic Compression & Injection Molding",
+  "text_chars": 11262,
+  "body_sha1": "d164cb616f755e3a48eeea3a69bdc6cdd7f01df2",
+  "text_head": "Thermoset & Thermoplastic Compression & Injection Molding Sustainability Careers Investors Processes Compression Molding \u2013 DLFT Structural Foam Molding Structural Web Molding DCPD Reaction Injection Molding Compression Molding \u2013 SMC Resin Transfer Molding Hand Lay-Up Spray-Up Industries Automotive B"
+ },
+ {
+  "prospect_id": 49,
+  "candidate_domain": "myersindustries.com",
+  "followed": {
+   "final_url": "https://www.myersindustries.com/",
+   "status": 200
+  },
+  "final_host": "www.myersindustries.com",
+  "redirected_off_domain": false,
+  "safe_fetch_ok": true,
+  "safe_fetch_status": 200,
+  "safe_fetch_failure": "",
+  "title": "Home Page - Myers Industries",
+  "text_chars": 1696,
+  "body_sha1": "3d55a42e8afff1b7679515305aedcb7d6cb7e3a7",
+  "text_head": "Home Page - Myers Industries Search... \u00d7 Search for: Search Skip to content Search... \u00d7 Search for: Search Financial Information Menu Brands Markets Served About Us Leadership Board of Directors Sustainability Investors Stock Financial Events Governance News Careers Products that Protect \u2122 Essential"
+ },
+ {
+  "prospect_id": 50,
+  "candidate_domain": "ufpt.com",
+  "followed": {
+   "final_url": "https://ufpt.com/",
+   "status": 200
+  },
+  "final_host": "ufpt.com",
+  "redirected_off_domain": false,
+  "safe_fetch_ok": true,
+  "safe_fetch_status": 200,
+  "safe_fetch_failure": "",
+  "title": "UFP Technologies",
+  "text_chars": 4599,
+  "body_sha1": "2f5eede11d4205571dedb4622018fe5afbb00bdd",
+  "text_head": "UFP Technologies Skip to content UFP Technologies Acquires CI Medical To Expand Medical Device Printing Capabilities. Learn More . MedTech Advanced Components Design & Development Applications Equipment Protection & Packaging Acoustic & Thermal Insulation Fluid & Air Management Comfort, Support & Pr"
+ },
+ {
+  "prospect_id": 51,
+  "candidate_domain": "american-vanguard.com",
+  "followed": {
+   "final_url": "https://www.american-vanguard.com/",
+   "status": 200
+  },
+  "final_host": "www.american-vanguard.com",
+  "redirected_off_domain": false,
+  "safe_fetch_ok": true,
+  "safe_fetch_status": 200,
+  "safe_fetch_failure": "",
+  "title": "American Vanguard Corporation",
+  "text_chars": 3775,
+  "body_sha1": "7b3a23497ce09136ce020fb2c92c8cf520b446da",
+  "text_head": "American Vanguard Corporation Skip to main content Our Businesses AMVAC AgNova Technologies AGRI Center AMGUARD Environmental Technologies AMVAC do Brasil AMVAC Mexico Greenplants Contact Us AMERICAN VANGUARD About AVD Strategic Areas Proven Chemistries Precision Ag Technologies GreenSolutions\u2122 Solu"
+ },
+ {
+  "prospect_id": 51,
+  "candidate_domain": "amvac.com",
+  "followed": {
+   "final_url": "https://www.amvac.com/",
+   "status": 200
+  },
+  "final_host": "www.amvac.com",
+  "redirected_off_domain": false,
+  "safe_fetch_ok": true,
+  "safe_fetch_status": 200,
+  "safe_fetch_failure": "",
+  "title": "AMVAC Corporation: Our products. Your progress.",
+  "text_chars": 4025,
+  "body_sha1": "b7cba54eada485d87b59f7563846b32431ab12fe",
+  "text_head": "AMVAC Corporation: Our products. Your progress. Skip to main content American Vanguard Businesses AgNova Technologies AGRI Center American Vanguard AMGUARD AMVAC do Brasil AMVAC Mexico Greenplants My Field Rep Our Team Contact AMVAC Amvac Products Programs Financing Programs Equipment Incentive Prog"
+ }
+]

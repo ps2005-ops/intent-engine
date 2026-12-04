@@ -57,6 +57,10 @@ min-height:1.1em}
 .cbox-picked{display:flex;flex-wrap:wrap;gap:.3rem .7rem;align-items:baseline;
 font-size:.85rem;margin:.4rem 0 0}
 .cbox-picked b{font-size:.95rem}
+.cbox-list li.disc .nm{color:var(--accent,#1d4ed8)}
+.cbox-list li.sep{cursor:default;font-size:.72rem;text-transform:uppercase;
+letter-spacing:.06em;color:var(--muted,#64748b);padding:.5rem .6rem .2rem}
+.cbox-list .via{display:block;font-size:.7rem;color:var(--muted,#64748b)}
 .cbox-picked .clear{background:none;border:0;padding:0;color:var(--accent,
 #1d4ed8);text-decoration:underline;cursor:pointer;font:inherit}
 </style>
@@ -77,6 +81,10 @@ MARKUP = (
     '<input type="hidden" name="suggest_country" id="pick_country" value="">'
     '<input type="hidden" name="suggest_confirmed" id="pick_confirmed" '
     'value="">'
+    '<input type="hidden" name="suggest_discovery_key" id="pick_dkey" '
+    'value="">'
+    '<input type="hidden" name="suggest_discovery_query" id="pick_dq" '
+    'value="">'
 )
 
 #: Kept in one string so the markup, the ARIA wiring and the keyboard model
@@ -90,7 +98,8 @@ SCRIPT = """
   var picked= document.getElementById('company_picked');
   if(!input || !list) return;
   var F = {id:'pick_entity_id',cik:'pick_cik',tk:'pick_ticker',
-           dm:'pick_domain',ct:'pick_country',ok:'pick_confirmed'};
+           dm:'pick_domain',ct:'pick_country',ok:'pick_confirmed',
+           dk:'pick_dkey',dq:'pick_dq'};
   function set(k,v){var el=document.getElementById(F[k]); if(el) el.value=v||'';}
   input.setAttribute('role','combobox');
   input.setAttribute('aria-expanded','false');
@@ -104,7 +113,7 @@ SCRIPT = """
     input.removeAttribute('aria-activedescendant');
   }
   function clearPick(){
-    ['id','cik','tk','dm','ct','ok'].forEach(function(k){set(k,'');});
+    ['id','cik','tk','dm','ct','ok','dk','dq'].forEach(function(k){set(k,'');});
     if(picked){picked.hidden=true; picked.innerHTML='';}
   }
   // A legal name that shares nothing with the name people use ("People
@@ -118,8 +127,11 @@ SCRIPT = """
     return legal;
   }
   function confirm(row){
+    if(row._discover){ discover(row._discover); return; }
+    if(row._sep){ return; }
     set('id',row.entity_id); set('cik',row.cik); set('tk',row.ticker);
     set('dm',row.domain); set('ct',row.country); set('ok',row.legal_name);
+    set('dk',row.key||''); set('dq',row._query||'');
     input.value = row.legal_name;
     if(picked){
       var bits=[row.status,row.ticker,row.country,row.domain].filter(Boolean).join(' \\u00b7 ');
@@ -150,22 +162,90 @@ SCRIPT = """
     } else { input.removeAttribute('aria-activedescendant'); }
     active=i;
   }
-  function draw(items){
+  // THE NAME TYPED IS NOT IN THE LIST. A private company, a delisted filer
+  // or a firm abroad is not in the registry or the current ticker table;
+  // the type-ahead offering only namesakes ("Hex" -> Hexcel) was the
+  // measured failure. The last option asks the open-world sources.
+  var NOISE={inc:1,incorporated:1,corp:1,corporation:1,co:1,company:1,ltd:1,
+    limited:1,plc:1,llc:1,group:1,holdings:1,holding:1,the:1,and:1,
+    technologies:1,technology:1,systems:1,software:1,labs:1,solutions:1};
+  function coreOf(t){return (t||'').toLowerCase().replace(/['\u2019]/g,'')
+    .split(/[^a-z0-9]+/).filter(function(w){return w && !NOISE[w];}).join(' ');}
+  function hasExact(items,q){var c=coreOf(q); return items.some(function(r){
+    return coreOf(r.common_name)===c || coreOf(r.legal_name)===c;});}
+  function withDiscover(items,q){
+    if(q.length<2 || hasExact(items,q)) return items;
+    return items.concat([{_discover:q, legal_name:'Search public records for \u201c'+q+'\u201d',
+      describe:'SEC EDGAR (current and former filers), Wikidata, GLEIF and the company\u2019s own website'}]);
+  }
+  function srcLine(d){
+    var silent=[],asked=[];
+    Object.keys(d.sources||{}).forEach(function(k){
+      var st=d.sources[k].status; asked.push(k);
+      if(st==='UNAVAILABLE'||st==='TIMEOUT') silent.push(k);});
+    return {silent:silent, asked:asked};
+  }
+  function discover(q){
+    clearTimeout(timer); lastQuery='';
+    list.innerHTML=''; list.hidden=true;
+    stat.textContent='Searching SEC EDGAR, Wikidata, GLEIF and company websites for \u201c'+q+'\u201d\u2026';
+    fetch('/api/companies/discover?q='+encodeURIComponent(q),
+          {headers:{'Accept':'application/json'}})
+      .then(function(r){return r.ok? r.json():{outcome:'INCOMPLETE',candidates:[]};})
+      .then(function(d){
+        if(input.value.trim()!==q) return;
+        var items=(d.candidates||[]).map(function(c){
+          return {legal_name:c.legal_name||c.name, common_name:c.name,
+            domain:c.domain, cik:c.cik, country:c.country, ticker:c.ticker,
+            status:c.status_detail, key:c.key, _query:q,
+            describe:c.describe, via:'Found in: '+(c.sources||[]).join(', ')+
+              (c.verified?'':' \u00b7 identity not verified')};});
+        if((d.others||[]).length){
+          items.push({_sep:1, legal_name:'Different names that start the same way'});
+          d.others.forEach(function(c){items.push({legal_name:c.legal_name||c.name,
+            common_name:c.name, domain:c.domain, cik:c.cik, country:c.country,
+            ticker:c.ticker, status:c.status_detail, key:c.key, _query:q,
+            describe:c.describe, via:'Found in: '+(c.sources||[]).join(', ')});});
+        }
+        draw(items, true);
+        var s=srcLine(d);
+        if(d.outcome==='NOT_FOUND'){
+          stat.textContent='No company named \u201c'+q+'\u201d was found in '+s.asked.join(', ')+
+            '. Enter its website below to analyse it.';
+        } else if(!(d.candidates||[]).length){
+          stat.textContent='Nothing found yet, but '+s.silent.join(', ')+
+            ' did not answer. Try again in a moment, or enter the website below.';
+        } else {
+          stat.textContent=(d.candidates.length>1?d.candidates.length+' companies match. Choose the one you mean.':
+            '1 company matches. Choose it to continue.')+
+            (s.silent.length?' ('+s.silent.join(', ')+' did not answer.)':'');
+        }
+      })
+      .catch(function(){ stat.textContent='Search did not complete. Enter the website below to analyse the company.'; });
+  }
+  function draw(items, keepStatus){
     rows=items; list.innerHTML='';
     items.forEach(function(row,i){
       var li=document.createElement('li');
       li.id='cbo'+i; li.setAttribute('role','option');
+      if(row._sep) li.setAttribute('role','presentation');
       li.setAttribute('aria-selected','false');
+      if(row._discover) li.className='disc';
+      if(row._sep){ li.className='sep'; li.textContent=row.legal_name;
+        list.appendChild(li); return; }
       var nm=document.createElement('span'); nm.className='nm';
       nm.textContent=shown(row); li.appendChild(nm);
       if(row.describe){var d=document.createElement('span');
         d.className='dsc'; d.textContent=row.describe; li.appendChild(d);}
+      if(row.via){var v=document.createElement('span');
+        v.className='via'; v.textContent=row.via; li.appendChild(v);}
       li.addEventListener('mousedown',function(ev){
         ev.preventDefault(); confirm(row);});
       list.appendChild(li);
     });
     list.hidden = items.length===0;
     input.setAttribute('aria-expanded', items.length? 'true':'false');
+    if(keepStatus){ mark(-1); return; }
     stat.textContent = items.length
       ? items.length+' match'+(items.length>1?'es':'')+
         '. Use the arrow keys to choose, or keep typing.'
@@ -178,7 +258,7 @@ SCRIPT = """
     fetch('/api/companies?q='+encodeURIComponent(q),
           {headers:{'Accept':'application/json'}})
       .then(function(r){return r.ok? r.json():{companies:[]};})
-      .then(function(d){ if(input.value.trim()===q) draw(d.companies||[]); })
+      .then(function(d){ if(input.value.trim()===q) draw(withDiscover(d.companies||[],q)); })
       .catch(function(){ /* the form still works without this */ });
   }
   input.addEventListener('input',function(){
@@ -190,11 +270,15 @@ SCRIPT = """
   input.addEventListener('keydown',function(ev){
     if(ev.key==='ArrowDown'){ ev.preventDefault();
       if(list.hidden){fetchRows(input.value.trim());return;}
-      mark(active+1>=rows.length?0:active+1); }
+      var n=active+1>=rows.length?0:active+1; if(rows[n]&&rows[n]._sep) n=n+1>=rows.length?0:n+1; mark(n); }
     else if(ev.key==='ArrowUp'){ ev.preventDefault();
-      if(list.hidden) return; mark(active-1<0?rows.length-1:active-1); }
+      if(list.hidden) return; var n=active-1<0?rows.length-1:active-1; if(rows[n]&&rows[n]._sep) n=n-1<0?rows.length-1:n-1; mark(n); }
     else if(ev.key==='Enter'){
-      if(!list.hidden && active>=0){ ev.preventDefault(); confirm(rows[active]); } }
+      if(!list.hidden && active>=0){ ev.preventDefault(); confirm(rows[active]); }
+      else if(!document.getElementById('pick_confirmed').value &&
+              rows.length && rows[rows.length-1]._discover){
+        // no exact match and nothing chosen: look before submitting a guess
+        ev.preventDefault(); discover(rows[rows.length-1]._discover); } }
     else if(ev.key==='Escape'){ if(!list.hidden){ ev.preventDefault(); close(); } }
   });
   input.addEventListener('blur',function(){setTimeout(close,140);});

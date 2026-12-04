@@ -47,7 +47,11 @@ def test_derive_predictions_records_exactly_what_the_model_drafted(tmp_path):
     path = tmp_path / "ledger.db"
     client = _fake_client([
         {"claim_text": "Burn exceeds revenue growth for 2 quarters", "probability": 0.65, "resolve_by": "2027-01-15"},
-        {"claim_text": "Top customer account churns", "probability": 0.2, "resolve_by": "2026-12-01"},
+        # Relative to today: the literal "2026-12-01" aged into the past on
+        # 2026-12-02 and the bridge (correctly) drops past-due predictions.
+        {"claim_text": "Top customer account churns", "probability": 0.2,
+         "resolve_by": (__import__("datetime").date.today()
+                        + __import__("datetime").timedelta(days=60)).isoformat()},
     ])
 
     predictions = derive_predictions_from_premortem("Acme Inc", _risk_audit(), client=client, ledger_path=path)

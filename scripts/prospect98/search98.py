@@ -50,7 +50,7 @@ def main():
     ap = argparse.ArgumentParser(); ap.add_argument("--out", required=True)
     ap.add_argument("--splits", default="DEVELOPMENT,VALIDATION,FINAL_UNTOUCHED")
     a = ap.parse_args()
-    reg = [c for c in json.loads((ROOT / "docs/engineering/prospect98/IDENTITY_REGISTRY.json").read_text())["companies"]
+    reg = [c for c in json.loads(pathlib.Path(__import__("os").environ.get("QUAL_REGISTRY") or ROOT / "docs/engineering/prospect98/IDENTITY_REGISTRY.json").read_text())["companies"]
            if c["split"] in a.splits.split(",")]
     t0 = time.perf_counter(); SG.suggest("Hammer"); cold = (time.perf_counter() - t0) * 1000
     rows, times = [], []

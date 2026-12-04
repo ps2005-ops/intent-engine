@@ -877,7 +877,9 @@ class WebApp:
         # sources x an 8s timeout x three attempts is the 4m54s a real
         # customer waited on Apple while every individual component stayed
         # inside its own limit.
-        self._analysis_deadlines: dict = {}  # run_id -> Deadline
+        self._analysis_deadlines: dict = {}  # run_id -> Deadline (from start)
+        self._analysis_queued_at: dict = {}  # run_id -> accepted, not started
+        self._analysis_queue_wait: dict = {}  # run_id -> seconds it waited
         self._analysis_gaps: dict = {}       # run_id -> spent budget + gaps
         # §40. When the CORE became readable, which is the number the
         # interactive SLO is written against -- distinct from when the whole
@@ -1167,6 +1169,11 @@ class WebApp:
         # wall back in front of the first useful thing the product does.
         if path == "/api/companies" and method == "GET":
             return self._company_suggestions(environ)
+        # OPEN-WORLD DISCOVERY. The same public-only rule: SEC EDGAR's entity
+        # index, Wikidata, GLEIF and the company's own homepage, nothing that
+        # holds tenant state. Asked when the type-ahead has no exact match.
+        if path == "/api/companies/discover" and method == "GET":
+            return self._company_discovery(environ)
         if path == "/demo-dossiers/telemetry" and method == "GET":
             return self._ok_json(self._demo_telemetry.as_dict())
         if path == "/demo-dossiers" and method == "GET":
@@ -2216,6 +2223,54 @@ class WebApp:
                               "query": query[:120],
                               "companies": [r.as_dict() for r in rows]})
 
+    def _company_discovery(self, environ):
+        """Companies nobody registered: candidates with provenance and the
+        status of every source. Never raises; never picks for the customer.
+
+        Off under test unless a transport is injected, like the registrant
+        lookup: the suite never reaches the network.
+        """
+        from urllib.parse import parse_qs
+
+        from intent_engine.company_ingestion import discover as CD
+        query = parse_qs(environ.get("QUERY_STRING", "")).get("q", [""])[0]
+        if self.config.env == "test" and self._transport is None:
+            return self._ok_json({"contract": CD.CONTRACT,
+                                  "typed": query[:120],
+                                  "outcome": CD.INCOMPLETE, "candidates": [],
+                                  "others": [], "legal_entities": [],
+                                  "sources": {}, "took_s": 0.0,
+                                  "note": "discovery is off under test"})
+        try:
+            found = CD.discover(query[:120], transport=self._transport,
+                                resolver=self._resolver)
+            body = found.as_dict()
+        except Exception:                                   # noqa: BLE001
+            _LOG.warning("company discovery failed")
+            body = {"contract": CD.CONTRACT, "typed": query[:120],
+                    "outcome": CD.INCOMPLETE, "candidates": [], "others": [],
+                    "legal_entities": [], "sources": {}, "took_s": 0.0}
+        return self._ok_json(body)
+
+    def _admit_discovered_pick(self, form, run_id=""):
+        """A confirmed pick of a DISCOVERED company teaches the registry --
+        but only what this process's own discovery established. The posted
+        fields are client-supplied; the evidence is looked up server-side."""
+        key = (form.get("suggest_discovery_key") or "").strip()
+        query = (form.get("suggest_discovery_query") or "").strip()
+        if not key or not query:
+            return None
+        from intent_engine.company_ingestion import admitted as CA
+        from intent_engine.company_ingestion import discover as CD
+        cand = CD.find_candidate(query, key)
+        if cand is None:
+            return {"state": "UNKNOWN_CANDIDATE"}
+        try:
+            return CA.admit(cand, typed=query, run_id=run_id)
+        except Exception:                                   # noqa: BLE001
+            _LOG.warning("entity admission failed")
+            return {"state": "ADMISSION_FAILED"}
+
     def _landing(self, session):
         """The first screen: what this is, log in, try the demo. Nothing else.
 
@@ -2486,6 +2541,7 @@ class WebApp:
         # server-side resolution rather than analyse whatever was posted.
         confirmed = (form.get("suggest_confirmed") or "").strip()
         if confirmed and confirmed == company_name:
+            self._admit_discovered_pick(form)
             picked_domain = (form.get("suggest_domain") or "").strip()
             picked_cik = "".join(ch for ch in
                                  (form.get("suggest_cik") or "")
@@ -3631,7 +3687,7 @@ class WebApp:
                 discovery = self.ci.discovery_report(run_id)
             except Exception:                               # noqa: BLE001
                 discovery = None
-            return hydration.assess(
+            hyd = hydration.assess(
                 identity=str(meta.get("company_name") or "") or None,
                 previous_decision=None,
                 market_snapshot=self._market_snapshot(run_id)
@@ -3644,9 +3700,37 @@ class WebApp:
                 second_iteration=decision.get("second_iteration") or None,
                 blocked=bool(avail.get("blocked")),
                 finished=bool(terminal))
+            ahead = self.queue_ahead(run_id)
+            if ahead is not None:
+                # WAITING IS SAID AS WAITING. A queued run has not started
+                # reading anything, and "Reading the public evidence" over a
+                # run that is waiting its turn is a progress message covering
+                # for a queue.
+                out = dict(out) if (out := hyd) else {}
+                out["current_step"] = (
+                    "Waiting for the analysis ahead of this one to finish"
+                    if ahead == 1 else
+                    f"Waiting for {ahead} analyses ahead of this one to finish"
+                    if ahead > 1 else "Starting")
+                out["queued"] = {"ahead": ahead}
+                return out
+            return hyd
         except Exception:                                   # noqa: BLE001
             _LOG.warning("hydration not assessed for %s", run_id)
             return {}
+
+    def queue_ahead(self, run_id):
+        """How many accepted analyses will start before this one, or None if
+        it is not waiting. Read under the lock that admits work."""
+        with self._analysis_lock:
+            mine = self._analysis_queued_at.get(run_id)
+            if mine is None:
+                return None
+            running = sum(1 for r in self._analysis_inflight
+                          if r not in self._analysis_queued_at)
+            earlier = sum(1 for r, t in self._analysis_queued_at.items()
+                          if t < mine)
+        return running + earlier
 
     @staticmethod
     def _hydration_body(hyd) -> str:
@@ -10015,6 +10099,11 @@ class WebApp:
         # identity slot starves the strategy family of its only candidate.
         ("identity", lambda c: c["source_type"] in ("homepage", "about")
          and c.get("source_class") != "executive_statement"),
+        # A RECENT MATERIAL 8-K (deal, divestiture, restructuring, leadership
+        # change; `edgar.MATERIAL_8K_ITEMS`) is claimed BEFORE the investor
+        # bucket, whose two slots always went to the 10-K and 10-Q: the event
+        # is the only record of what changed after the last periodic report.
+        ("events", lambda c: bool(c.get("material_event"))),
         ("investor", lambda c: c.get("source_class") == "investor_material"),
         ("product", lambda c: c["source_type"] == "product"),
         ("customers", lambda c: c["source_type"] == "customers"),
@@ -11166,12 +11255,23 @@ class WebApp:
             self._analysis_inflight[run_id] = time.monotonic()
             self._analysis_attempts[run_id] = \
                 self._analysis_attempts.get(run_id, 0) + 1
-        from intent_engine.company_ingestion.deadline import Deadline
-        self._analysis_deadlines[run_id] = Deadline.for_tier(
-            self._tier_for(run_id))
-        # THE CLOCK STARTS WHERE THE CUSTOMER'S WAIT STARTS -- when the work
-        # is accepted, not when a worker happens to pick it up. Queue time is
-        # part of the wait, and measuring from job start would hide it.
+        # TWO CLOCKS, AND THEY ARE NOT THE SAME ONE.
+        #
+        # The CUSTOMER'S WAIT starts here, when the work is accepted (the
+        # `accepted` lifecycle mark the progress timer reads): queue time is
+        # part of the wait and is never hidden.
+        #
+        # The RESEARCH BUDGET starts when a worker begins the work
+        # (`_run_analysis`). It used to start here too, and with one worker
+        # that made research quality a function of queue position. MEASURED
+        # 2026-11-28 (previous-company regression on c5, four journeys
+        # against one server): companies whose discovery finds two to four
+        # independent origins when run alone read DISCOVERY_NOT_RUN /
+        # INTERACTIVE_BUDGET_SPENT -- the budget had been spent waiting, so
+        # independent research was never started, and the decision fell back
+        # to an abstention. 11 of 12 recovered run one at a time. Waiting is
+        # backpressure; it must not be paid for in evidence.
+        self._analysis_queued_at[run_id] = time.monotonic()
         try:
             self.ci.mark_lifecycle(run_id, "accepted")
         except Exception:                       # noqa: BLE001 - never block
@@ -11193,9 +11293,18 @@ class WebApp:
         """
         with self._analysis_lock:
             self._worker_starts[run_id] = self._worker_starts.get(run_id, 0) + 1
+            queued = self._analysis_queued_at.pop(run_id, None)
+        from intent_engine.company_ingestion.deadline import Deadline
+        deadline = Deadline.for_tier(self._tier_for(run_id))
+        self._analysis_deadlines[run_id] = deadline
+        self._analysis_queue_wait[run_id] = (
+            round(time.monotonic() - queued, 2) if queued is not None else None)
+        try:
+            self.ci.mark_lifecycle(run_id, "started")
+        except Exception:                       # noqa: BLE001 - never block
+            _LOG.warning("lifecycle started marker failed run=%s", run_id)
         meta = self.ci.run_meta(run_id) or {}
         domain = meta.get("domain", "")
-        deadline = self._analysis_deadlines.get(run_id)
         # Read ONCE, before composition, and reused by the deep pass — the
         # persisted model is what "what changed since last time" is computed
         # against, and re-reading it after the core has been published would

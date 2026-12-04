@@ -105,6 +105,27 @@ CHANNEL_OF = {
     "commodity_gold": "COMMODITY",
     "commodity_ags": "COMMODITY",
     "commodity_curve": "COMMODITY",
+    # PHYSICAL ECONOMY (commercial-51). Input prices are COMMODITY (an input
+    # cost for a manufacturer, the revenue line for a producer: the existing
+    # per-model mechanism already says which). Activity series are
+    # INDUSTRIAL_DEMAND: each is a level of activity whose fall is the adverse
+    # move for a business that sells into it. Diesel is a cost with a
+    # surcharge pass-through, so for a carrier the pair carries no sign and is
+    # read, never decisive. Truckload rates are the carrier's own price and
+    # get their own channel: no existing channel means "the price this
+    # business receives per unit of capacity".
+    "commodity_steel": "COMMODITY",
+    "commodity_aluminium": "COMMODITY",
+    "commodity_resin": "COMMODITY",
+    "commodity_chemicals": "COMMODITY",
+    "diesel": "COMMODITY",
+    "construction": "INDUSTRIAL_DEMAND",
+    "capacity_utilisation": "INDUSTRIAL_DEMAND",
+    "heavy_truck_demand": "INDUSTRIAL_DEMAND",
+    "freight_volume": "INDUSTRIAL_DEMAND",
+    "mortgage_rate": "MARKET_RATE",
+    "food_prices": "INFLATION",
+    "freight_rates": "FREIGHT",
 }
 
 #: WHICH WAY IS ADVERSE IS A COMPANY FACT, NOT A CHANNEL FACT.

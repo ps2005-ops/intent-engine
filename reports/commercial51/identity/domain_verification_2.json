@@ -1,0 +1,74 @@
+[
+ {
+  "prospect_id": 4,
+  "candidate_domain": "www.rubrik.com",
+  "followed": {
+   "final_url": "",
+   "status": 0,
+   "error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  "final_host": "www.rubrik.com",
+  "redirected_off_domain": false,
+  "safe_fetch_ok": false,
+  "safe_fetch_status": 403,
+  "safe_fetch_failure": "http_status",
+  "title": "",
+  "text_chars": 0,
+  "body_sha1": "",
+  "text_head": ""
+ },
+ {
+  "prospect_id": 21,
+  "candidate_domain": "cmco.com",
+  "followed": {
+   "final_url": "",
+   "status": 0,
+   "error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  "final_host": "cmco.com",
+  "redirected_off_domain": false,
+  "safe_fetch_ok": false,
+  "safe_fetch_status": 403,
+  "safe_fetch_failure": "http_status",
+  "title": "",
+  "text_chars": 0,
+  "body_sha1": "",
+  "text_head": ""
+ },
+ {
+  "prospect_id": 37,
+  "candidate_domain": "investors.thevitacococompany.com",
+  "followed": {
+   "final_url": "",
+   "status": 0,
+   "error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  "final_host": "investors.thevitacococompany.com",
+  "redirected_off_domain": false,
+  "safe_fetch_ok": false,
+  "safe_fetch_status": 403,
+  "safe_fetch_failure": "http_status",
+  "title": "",
+  "text_chars": 0,
+  "body_sha1": "",
+  "text_head": ""
+ },
+ {
+  "prospect_id": 40,
+  "candidate_domain": "www.globalindustrial.com",
+  "followed": {
+   "final_url": "",
+   "status": 0,
+   "error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  "final_host": "www.globalindustrial.com",
+  "redirected_off_domain": false,
+  "safe_fetch_ok": false,
+  "safe_fetch_status": 403,
+  "safe_fetch_failure": "http_status",
+  "title": "",
+  "text_chars": 0,
+  "body_sha1": "",
+  "text_head": ""
+ }
+]

@@ -1,0 +1,97 @@
+{
+ "HOUST": {
+  "title": "New Privately-Owned Housing Units Started: Total Units (HOUST)",
+  "units": "",
+  "freq": ""
+ },
+ "TLRESCONS": {
+  "title": "Total Construction Spending: Residential in the United States (TLRESCONS)",
+  "units": "",
+  "freq": ""
+ },
+ "TLNRESCONS": {
+  "title": "Total Construction Spending: Nonresidential in the United States (TLNRESCONS)",
+  "units": "",
+  "freq": ""
+ },
+ "NEWORDER": {
+  "title": "Manufacturers' New Orders: Nondefense Capital Goods Excluding Aircraft (NEWORDER)",
+  "units": "",
+  "freq": ""
+ },
+ "TCU": {
+  "title": "Capacity Utilization: Total Index (TCU)",
+  "units": "",
+  "freq": ""
+ },
+ "WPU1017": {
+  "title": "Producer Price Index by Commodity: Metals and Metal Products: Steel Mill Products (WPU1017)",
+  "units": "",
+  "freq": ""
+ },
+ "WPU102502": {
+  "title": "Producer Price Index by Commodity: Metals and Metal Products: Copper and Brass Mill Shapes (WPU102502)",
+  "units": "",
+  "freq": ""
+ },
+ "WPU0721": {
+  "title": "Producer Price Index by Commodity: Rubber and Plastic Products: Plastic Construction Products (WPU0721)",
+  "units": "",
+  "freq": ""
+ },
+ "WPU061": {
+  "title": "Producer Price Index by Commodity: Chemicals and Allied Products: Industrial Chemicals (WPU061)",
+  "units": "",
+  "freq": ""
+ },
+ "GASDESW": {
+  "title": "US Diesel Sales Price (GASDESW)",
+  "units": "",
+  "freq": ""
+ },
+ "PCU484121484121": {
+  "title": "Producer Price Index by Industry: General Freight Trucking, Long-Distance Truckload (PCU484121484121)",
+  "units": "",
+  "freq": ""
+ },
+ "FRGSHPUSM649NCIS": {
+  "title": "Cass Freight Index: Shipments (FRGSHPUSM649NCIS)",
+  "units": "",
+  "freq": ""
+ },
+ "CUSR0000SAF11": {
+  "title": "Consumer Price Index for All Urban Consumers: Food at Home in U.S. City Average (CUSR0000SAF11)",
+  "units": "",
+  "freq": ""
+ },
+ "RSXFS": {
+  "title": "Advance Retail Sales: Retail Trade (RSXFS)",
+  "units": "",
+  "freq": ""
+ },
+ "WPU01": {
+  "title": "Producer Price Index by Commodity: Farm Products (WPU01)",
+  "units": "",
+  "freq": ""
+ },
+ "HTRUCKSSAAR": {
+  "title": "Motor Vehicle Retail Sales: Heavy Weight Trucks (HTRUCKSSAAR)",
+  "units": "",
+  "freq": ""
+ },
+ "MORTGAGE30US": {
+  "title": "30-Year Fixed Rate Mortgage Average in the United States (MORTGAGE30US)",
+  "units": "",
+  "freq": ""
+ },
+ "PCU311911311911": {
+  "title": "Producer Price Index by Industry: Roasted Nuts and Peanut Butter Manufacturing (PCU311911311911)",
+  "units": "",
+  "freq": ""
+ },
+ "TRUCKD11": {
+  "title": "Truck Tonnage Index (TRUCKD11)",
+  "units": "",
+  "freq": ""
+ }
+}

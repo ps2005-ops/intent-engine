@@ -1,0 +1,377 @@
+{
+ "HOUST": {
+  "label": "housing starts",
+  "rows": 814,
+  "last": [
+   "2026-10-01",
+   1309.0
+  ],
+  "err": null
+ },
+ "PERMIT": {
+  "label": "building permits",
+  "rows": 802,
+  "last": [
+   "2026-10-01",
+   1297.0
+  ],
+  "err": null
+ },
+ "TTLCONS": {
+  "label": "total construction spending",
+  "rows": 406,
+  "last": [
+   "2026-10-01",
+   2215704.0
+  ],
+  "err": null
+ },
+ "TLNRESCONS": {
+  "label": "nonresidential construction spending",
+  "rows": 298,
+  "last": [
+   "2026-10-01",
+   1338045.0
+  ],
+  "err": null
+ },
+ "TLRESCONS": {
+  "label": "residential construction spending",
+  "rows": 298,
+  "last": [
+   "2026-10-01",
+   877659.0
+  ],
+  "err": null
+ },
+ "ANDENO": {
+  "label": "nondefense capgoods ex aircraft new orders",
+  "rows": 417,
+  "last": [
+   "2026-10-01",
+   109471.0
+  ],
+  "err": null
+ },
+ "NEWORDER": {
+  "label": "core capex orders",
+  "rows": 417,
+  "last": [
+   "2026-10-01",
+   89477.0
+  ],
+  "err": null
+ },
+ "DGORDER": {
+  "label": "durable goods orders",
+  "rows": 417,
+  "last": [
+   "2026-10-01",
+   346848.0
+  ],
+  "err": null
+ },
+ "TCU": {
+  "label": "capacity utilization",
+  "rows": 718,
+  "last": [
+   "2026-10-01",
+   76.7608
+  ],
+  "err": null
+ },
+ "MCUMFN": {
+  "label": "mfg capacity utilization",
+  "rows": 658,
+  "last": [
+   "2026-10-01",
+   77.1109
+  ],
+  "err": null
+ },
+ "AMTMNO": {
+  "label": "mfg new orders",
+  "rows": 417,
+  "last": [
+   "2026-10-01",
+   685447.0
+  ],
+  "err": null
+ },
+ "WPU101": {
+  "label": "PPI iron and steel",
+  "rows": 1210,
+  "last": [
+   "2026-10-01",
+   392.522
+  ],
+  "err": null
+ },
+ "WPU1017": {
+  "label": "PPI steel mill products",
+  "rows": 1054,
+  "last": [
+   "2026-10-01",
+   399.645
+  ],
+  "err": null
+ },
+ "WPU102502": {
+  "label": "PPI aluminum mill shapes",
+  "rows": 875,
+  "last": [
+   "2026-10-01",
+   829.703
+  ],
+  "err": null
+ },
+ "PCU331110331110": {
+  "label": "PPI iron steel mills",
+  "rows": 742,
+  "last": [
+   "2026-10-01",
+   352.808
+  ],
+  "err": null
+ },
+ "WPU0721": {
+  "label": "PPI plastic resins",
+  "rows": 682,
+  "last": [
+   "2026-10-01",
+   356.76
+  ],
+  "err": null
+ },
+ "PCU325211325211": {
+  "label": "PPI plastics resin mfg",
+  "rows": 605,
+  "last": [
+   "2026-10-01",
+   335.923
+  ],
+  "err": null
+ },
+ "WPU061": {
+  "label": "PPI industrial chemicals",
+  "rows": 1126,
+  "last": [
+   "2026-10-01",
+   345.026
+  ],
+  "err": null
+ },
+ "GASDESW": {
+  "label": "diesel retail weekly",
+  "rows": 1707,
+  "last": [
+   "2026-11-30",
+   5.474
+  ],
+  "err": null
+ },
+ "PCU484121484121": {
+  "label": "PPI general freight trucking long-distance TL",
+  "rows": 275,
+  "last": [
+   "2026-10-01",
+   230.994
+  ],
+  "err": null
+ },
+ "FRGSHPUSM649NCIS": {
+  "label": "Cass freight shipments",
+  "rows": 130,
+  "last": [
+   "2026-10-01",
+   1.056
+  ],
+  "err": null
+ },
+ "FRGEXPUSM649NCIS": {
+  "label": "Cass freight expenditures",
+  "rows": 130,
+  "last": [
+   "2026-10-01",
+   4.01
+  ],
+  "err": null
+ },
+ "TRUCKD11": {
+  "label": "ATA truck tonnage",
+  "rows": 321,
+  "last": [
+   "2026-09-01",
+   113.7
+  ],
+  "err": null
+ },
+ "CUSR0000SAF11": {
+  "label": "CPI food at home",
+  "rows": 897,
+  "last": [
+   "2026-10-01",
+   322.535
+  ],
+  "err": null
+ },
+ "CPIUFDSL": {
+  "label": "CPI food",
+  "rows": 957,
+  "last": [
+   "2026-10-01",
+   352.134
+  ],
+  "err": null
+ },
+ "RSXFS": {
+  "label": "retail sales ex food services",
+  "rows": 418,
+  "last": [
+   "2026-10-01",
+   655299.0
+  ],
+  "err": null
+ },
+ "PCEDG": {
+  "label": "PCE durable goods",
+  "rows": 814,
+  "last": [
+   "2026-10-01",
+   2440.9
+  ],
+  "err": null
+ },
+ "WPU01": {
+  "label": "PPI farm products",
+  "rows": 1366,
+  "last": [
+   "2026-10-01",
+   239.504
+  ],
+  "err": null
+ },
+ "WPU0281": {
+  "label": "PPI fluid milk? ",
+  "rows": 958,
+  "last": [
+   "2026-10-01",
+   246.252
+  ],
+  "err": null
+ },
+ "PCU311911311911": {
+  "label": "PPI roasted nuts and peanut butter",
+  "rows": 275,
+  "last": [
+   "2026-10-01",
+   181.437
+  ],
+  "err": null
+ },
+ "APU0000708111": {
+  "label": "eggs",
+  "rows": 561,
+  "last": [
+   "2026-10-01",
+   2.32
+  ],
+  "err": null
+ },
+ "MORTGAGE30US": {
+  "label": "30y mortgage",
+  "rows": 2906,
+  "last": [
+   "2026-12-03",
+   7.21
+  ],
+  "err": null
+ },
+ "BUSINV": {
+  "label": "business inventories",
+  "rows": 417,
+  "last": [
+   "2026-09-01",
+   2873438.0
+  ],
+  "err": null
+ },
+ "ISRATIO": {
+  "label": "inventory sales ratio",
+  "rows": 417,
+  "last": [
+   "2026-09-01",
+   1.33
+  ],
+  "err": null
+ },
+ "IR": {
+  "label": "import prices",
+  "rows": 479,
+  "last": [
+   "2026-10-01",
+   153.8
+  ],
+  "err": null
+ },
+ "A33SNO": {
+  "label": "machinery new orders? ",
+  "rows": 417,
+  "last": [
+   "2026-10-01",
+   46927.0
+  ],
+  "err": null
+ },
+ "AMXDNO": {
+  "label": "machinery new orders",
+  "rows": 417,
+  "last": [
+   "2026-10-01",
+   661903.0
+  ],
+  "err": null
+ },
+ "U33SNO": {
+  "label": "machinery new orders",
+  "rows": 417,
+  "last": [
+   "2026-10-01",
+   47600.0
+  ],
+  "err": null
+ },
+ "A333NO": {
+  "label": "machinery new orders",
+  "rows": 0,
+  "last": null,
+  "err": "AlfredError: HTTP 404 for https://fred.stlouisfed.org/graph/fredgraph.csv?id=A333NO"
+ },
+ "HTRUCKSSAAR": {
+  "label": "heavy truck sales",
+  "rows": 718,
+  "last": [
+   "2026-10-01",
+   0.513
+  ],
+  "err": null
+ },
+ "TOTALSA": {
+  "label": "vehicle sales",
+  "rows": 610,
+  "last": [
+   "2026-10-01",
+   16.058
+  ],
+  "err": null
+ },
+ "W875RX1": {
+  "label": "real personal income ex transfers",
+  "rows": 814,
+  "last": [
+   "2026-10-01",
+   17056.8
+  ],
+  "err": null
+ }
+}

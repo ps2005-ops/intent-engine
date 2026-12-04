@@ -82,6 +82,21 @@ KIND_MAP = {
     MS.HOUSING: "housing",
     MS.FISCAL: "fiscal",
     MS.TRADE: "trade",
+    # Physical-economy kinds (commercial-51): one vocabulary kind each, so a
+    # steel price can never be read as copper or a diesel price as crude.
+    MS.CONSTRUCTION: "construction",
+    MS.CAPACITY_UTILIZATION: "capacity_utilisation",
+    MS.STEEL_PRICE: "commodity_steel",
+    MS.ALUMINUM_PRICE: "commodity_aluminium",
+    MS.RESIN_PRICE: "commodity_resin",
+    MS.CHEMICAL_PRICE: "commodity_chemicals",
+    MS.DIESEL_PRICE: "diesel",
+    MS.FREIGHT_RATE: "freight_rates",
+    MS.FREIGHT_VOLUME: "freight_volume",
+    MS.FOOD_PRICE: "food_prices",
+    MS.FARM_PRICE: "commodity_ags",
+    MS.HEAVY_TRUCK_DEMAND: "heavy_truck_demand",
+    MS.MORTGAGE_RATE: "mortgage_rate",
 }
 
 #: `macro_state` standings -> the shared vocabulary's. Same four words by
