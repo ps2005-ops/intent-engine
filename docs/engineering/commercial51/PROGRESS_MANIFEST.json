@@ -7,7 +7,13 @@
  "starting_state": {
   "market_runtime": "2216bd07 (~/ie-market-runtime-v3); untouched",
   "learning_runtime": "bf0481bc (~/ie-learning-runtime-v2); untouched",
-  "production_econ_state_conditions": ["fiscal", "inflation", "labour", "treasury_10y", "wages"],
+  "production_econ_state_conditions": [
+   "fiscal",
+   "inflation",
+   "labour",
+   "treasury_10y",
+   "wages"
+  ],
   "power": "AC",
   "python": "~/ie-venv312 (3.12.16, OpenSSL 3.6.0; same 93 packages as ~/intent-engine/.venv)"
  },
@@ -17,11 +23,13 @@
   "rubric": "scripts/prospect100/qualify100.py::grade imported unchanged via scripts/prospect98/qualify98.py (QUAL_REGISTRY override only)"
  },
  "waves": {
-  "0": "DONE: repository truth, 51/51 identities (20 with verified change), domains (48 readable, 3 refuse), prior exposure (10 regression75, 10 prospect100, 31 new)",
-  "1": "BASELINE JOURNEYS DONE 51/51 (33 decision-grade, 16 defensible abstention, 2 insufficient-evidence-correct); scoring IN PROGRESS (ui matrix)",
-  "2": "IN PROGRESS on worktree (not yet on a frozen tree): search casing/punctuation/word-order; self-description boilerplate; material 8-K selection",
-  "3": "IN PROGRESS: 16 physical-economy series ingested keyless; isolated state reports/commercial51/econ_runtime_v1 (23 conditions vs 5); 15 physical exposure specs; FREIGHT channel",
-  "4-6": "NOT STARTED"
+  "0": "DONE",
+  "1": "DONE (baseline 51/51 scored)",
+  "2": "DONE for measured shared defects (search, 8-K selection, quotes)",
+  "3": "DONE in isolated state; production deployment after Dec 11",
+  "4": "PARTIAL: commitment-led questions for 8 companies; 38 still class templates",
+  "5": "DONE on c4 (51 journeys, full browser matrix, guard)",
+  "6": "PARTIAL: report, handoff, backup done; public deploy needs approval; off-machine backup needs destination"
  },
  "baseline_findings": [
   "template collapse: ~20 companies receive 'what to charge ... without losing more X than the price gains', ~10 industrials 'fixed cost is committed in large increments'",
@@ -41,5 +49,27 @@
   "econ state for the candidate: PYTHONPATH=src ~/ie-venv312/bin/python scripts/commercial51/build_econ_state.py --out reports/commercial51/econ_runtime_<round>",
   "round: ECON_SRC=<econ_runtime>/econ scripts/commercial51/run_round.sh <round> 8752 $D 2"
  ],
- "production_protection": {"never_written": ["~/intent-engine-market", "~/ie-paper-validation/reports"], "schedules": "market.day 06:30, night 20:30, learning 19:15 untouched"}
+ "production_protection": {
+  "never_written": [
+   "~/intent-engine-market",
+   "~/ie-paper-validation/reports"
+  ],
+  "schedules": "market.day 06:30, night 20:30, learning 19:15 untouched"
+ },
+ "final": {
+  "candidate_tree": "~/ie-c51-trees/c4-8da2b6be",
+  "commit": "6a9d405f",
+  "mean": 8.235,
+  "ten_of_ten": 0,
+  "commercially_ready": 9,
+  "report": "docs/engineering/commercial51/FINAL_REPORT_2026-12-04.md"
+ },
+ "next": [
+  "commitment kinds for credit amendments / rank closings over amendments (Columbus McKinnon)",
+  "classification_inputs early return skips filings for curated profiles",
+  "company-specific questions for private companies (no 8-K): funding, acquisitions, product launches from press",
+  "independent evidence acquisition (binding: 17/51)",
+  "Gibraltar duplicate passage (commitment quote also cited as evidence)",
+  "market runtime upgrade with physical channels after the Dec 11 resolution"
+ ]
 }

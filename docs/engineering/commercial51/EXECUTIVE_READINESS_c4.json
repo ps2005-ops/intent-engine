@@ -1,0 +1,1735 @@
+[
+ {
+  "company": "Illumio",
+  "verified_identity": {
+   "legal_name": "Illumio, Inc.",
+   "domain": "illumio.com",
+   "listing": null,
+   "ownership": {
+    "state": "INDEPENDENT",
+    "effective": "",
+    "counterparty": "",
+    "summary": "no ownership change found in the 2026-12-04 sweep (absence of a finding, not proof that none exists)",
+    "evidence": []
+   },
+   "events": []
+  },
+  "relevant_executive_functions": [
+   "CEO",
+   "CFO",
+   "CTO / product"
+  ],
+  "strongest_strategic_question": "what to charge, and for what, without losing more customer count than the price gains?",
+  "question_basis": "business-model reading of the public record (class-level; not company-specific enough)",
+  "key_uncertainty": "0 independent relevant origin(s); the reading rests on company-published sources; no decision could be formed from the evidence; outcome INSUFFICIENT_EVIDENCE_HANDLED_CORRECTLY: an honest reading, not a decision-grade one",
+  "commercial_readiness": "REVIEW_BEFORE_OUTREACH",
+  "demo_route": "/runs/01M90ENDMWNJTXK7CG0N9D3MNC/brief",
+  "round": "c4"
+ },
+ {
+  "company": "ReliaQuest",
+  "verified_identity": {
+   "legal_name": "ReliaQuest, LLC",
+   "domain": "reliaquest.com",
+   "listing": null,
+   "ownership": {
+    "state": "INDEPENDENT",
+    "effective": "",
+    "counterparty": "",
+    "summary": "no ownership change found in the 2026-12-04 sweep (absence of a finding, not proof that none exists)",
+    "evidence": []
+   },
+   "events": []
+  },
+  "relevant_executive_functions": [
+   "CEO",
+   "CFO",
+   "CTO / product"
+  ],
+  "strongest_strategic_question": "what to charge, and for what, without losing more customer count than the price gains?",
+  "question_basis": "business-model reading of the public record (class-level; not company-specific enough)",
+  "key_uncertainty": "1 independent relevant origin(s); the reading rests on company-published sources; History Rewind level B (no multi-year filed series)",
+  "commercial_readiness": "REVIEW_BEFORE_OUTREACH",
+  "demo_route": "/runs/01M90ENDV6YCNKWCKKCJESN321/brief",
+  "round": "c4"
+ },
+ {
+  "company": "Barracuda",
+  "verified_identity": {
+   "legal_name": "Barracuda Networks, Inc.",
+   "domain": "barracuda.com",
+   "listing": null,
+   "ownership": {
+    "state": "PE_OWNED",
+    "effective": "2022",
+    "counterparty": "KKR",
+    "summary": "owned by KKR since 2022 (bought from Thoma Bravo)",
+    "evidence": []
+   },
+   "events": [
+    "https://siliconangle.com/2026/07/07/barracuda-networks-acquires-access-management-startup-evo-security/"
+   ]
+  },
+  "relevant_executive_functions": [
+   "CEO",
+   "CFO",
+   "CTO / product"
+  ],
+  "strongest_strategic_question": "what to charge, and for what, without losing more customer count than the price gains?",
+  "question_basis": "business-model reading of the public record (class-level; not company-specific enough)",
+  "key_uncertainty": "only 7 document(s) read; 1 independent relevant origin(s); the reading rests on company-published sources; no decision could be formed from the evidence",
+  "commercial_readiness": "REVIEW_BEFORE_OUTREACH",
+  "demo_route": "/runs/01M90EP7PR59EDKFW0G3P7CFSN/brief",
+  "round": "c4"
+ },
+ {
+  "company": "Rubrik",
+  "verified_identity": {
+   "legal_name": "Rubrik, Inc.",
+   "domain": "rubrik.com",
+   "listing": {
+    "ticker": "RBRK",
+    "cik": "1943896",
+    "exchange": "NYSE",
+    "sec_name": "Rubrik, Inc.",
+    "sic": "Services-Prepackaged Software",
+    "fiscal_year_end": "0131",
+    "last_annual_report": "2026-03-19"
+   },
+   "ownership": {
+    "state": "INDEPENDENT",
+    "effective": "",
+    "counterparty": "",
+    "summary": "no ownership change found in the 2026-12-04 sweep (absence of a finding, not proof that none exists)",
+    "evidence": []
+   },
+   "events": []
+  },
+  "relevant_executive_functions": [
+   "CEO",
+   "CFO",
+   "CTO / product"
+  ],
+  "strongest_strategic_question": "Across the public record for Rubrik, Inc., the company has built, certified, or disclosed something it would only have if these buyers mattered. The choice: Commit to the reading now versus hold and verify first. What most limits this: the company's",
+  "question_basis": "business-model reading of the public record (class-level; not company-specific enough)",
+  "key_uncertainty": "only 5 document(s) read; 0 independent relevant origin(s); the reading rests on company-published sources; no decision could be formed from the evidence",
+  "commercial_readiness": "REVIEW_BEFORE_OUTREACH",
+  "demo_route": "/runs/01M90EPT74NT63ZHNX17CST7GZ/brief",
+  "round": "c4"
+ },
+ {
+  "company": "Dragos",
+  "verified_identity": {
+   "legal_name": "Dragos, Inc.",
+   "domain": "dragos.com",
+   "listing": null,
+   "ownership": {
+    "state": "MAJORITY_OWNED_OPERATING",
+    "effective": "2026-09",
+    "counterparty": "Accenture plc",
+    "summary": "Accenture took a majority stake (announced Jun 2026, $3.25B valuation); Dragos operates independently under CEO Robert M. Lee; completed NetRise and runZero acquisitions (Sep 2026)",
+    "evidence": [
+     "https://www.securityweek.com/dragos-completes-netrise-and-runzero-acquisitions-following-accenture-deal/",
+     "https://www.dragos.com/press-release/dragos-acquires-runzero-netrise"
+    ]
+   },
+   "events": []
+  },
+  "relevant_executive_functions": [
+   "CEO",
+   "CFO",
+   "CTO / product"
+  ],
+  "strongest_strategic_question": "how much capacity to commit, and when, given that the commitment to manufacturing and foundry cost is made before the unit volume it is meant to serve?",
+  "question_basis": "business-model reading of the public record (class-level; not company-specific enough)",
+  "key_uncertainty": "only 6 document(s) read; the decision question is the business-model default, not derived from this company's evidence; History Rewind level B (no multi-year filed series)",
+  "commercial_readiness": "REVIEW_BEFORE_OUTREACH",
+  "demo_route": "/runs/01M90EQETPQKXN30Y28Q39QB89/brief",
+  "round": "c4"
+ },
+ {
+  "company": "Okta",
+  "verified_identity": {
+   "legal_name": "Okta, Inc.",
+   "domain": "okta.com",
+   "listing": {
+    "ticker": "OKTA",
+    "cik": "1660134",
+    "exchange": "Nasdaq",
+    "sec_name": "Okta, Inc.",
+    "sic": "Services-Prepackaged Software",
+    "fiscal_year_end": "0131",
+    "last_annual_report": "2026-03-05"
+   },
+   "ownership": {
+    "state": "INDEPENDENT",
+    "effective": "",
+    "counterparty": "",
+    "summary": "no ownership change found in the 2026-12-04 sweep (absence of a finding, not proof that none exists)",
+    "evidence": []
+   },
+   "events": []
+  },
+  "relevant_executive_functions": [
+   "CEO",
+   "CFO",
+   "CTO / product"
+  ],
+  "strongest_strategic_question": "Across the public record for Okta, Inc., the company has built, certified, or disclosed something it would only have if these buyers mattered. The choice: Commit to the reading now versus hold and verify first. What most limits this: revenue concent",
+  "question_basis": "business-model reading of the public record (class-level; not company-specific enough)",
+  "key_uncertainty": "a typed prefix puts another company first; no decision could be formed from the evidence",
+  "commercial_readiness": "REVIEW_BEFORE_OUTREACH",
+  "demo_route": "/runs/01M90ERPX5PKA54KBN6HRPV8TR/brief",
+  "round": "c4"
+ },
+ {
+  "company": "OneTrust",
+  "verified_identity": {
+   "legal_name": "OneTrust LLC",
+   "domain": "onetrust.com",
+   "listing": null,
+   "ownership": {
+    "state": "INDEPENDENT",
+    "effective": "",
+    "counterparty": "",
+    "summary": "sale talks reported (The Information, Nov 2025); a $4.3B Thoma Bravo deal claimed by one site is UNCONFIRMED by any primary source; John Heyman CEO from 2026-02-09",
+    "evidence": [
+     "https://www.onetrust.com/news/onetrust-appoints-john-heyman-as-chief-executive-officer-to-drive-ai-ready-governance-platform-innovation"
+    ]
+   },
+   "events": []
+  },
+  "relevant_executive_functions": [
+   "CEO",
+   "CFO",
+   "CTO / product"
+  ],
+  "strongest_strategic_question": "No option is safe to commit to yet: the public record carries what this company says about itself, not the mechanism behind it \u2014 so this is held open rather than settled. What most limits this: every source here is published by the company itself, s",
+  "question_basis": "business-model reading of the public record (class-level; not company-specific enough)",
+  "key_uncertainty": "0 independent relevant origin(s); the reading rests on company-published sources; the decision question is the business-model default, not derived from this company's evidence; outcome INSUFFICIENT_EVIDENCE_HANDLED_CORRECTLY: an honest reading, not a decision-grade one",
+  "commercial_readiness": "REVIEW_BEFORE_OUTREACH",
+  "demo_route": "/runs/01M90ERXBCYB6VXTW3FFETQS0X/brief",
+  "round": "c4"
+ },
+ {
+  "company": "Ramp",
+  "verified_identity": {
+   "legal_name": "Ramp Business Corporation",
+   "domain": "ramp.com",
+   "listing": null,
+   "ownership": {
+    "state": "INDEPENDENT",
+    "effective": "",
+    "counterparty": "",
+    "summary": "no ownership change found in the 2026-12-04 sweep (absence of a finding, not proof that none exists)",
+    "evidence": []
+   },
+   "events": []
+  },
+  "relevant_executive_functions": [
+   "CEO",
+   "CFO",
+   "CTO / product"
+  ],
+  "strongest_strategic_question": "what to charge, and for what, without losing more customer count than the price gains?",
+  "question_basis": "business-model reading of the public record (class-level; not company-specific enough)",
+  "key_uncertainty": "a typed prefix puts another company first; no decision could be formed from the evidence; 1 prose sentence(s) repeated on a page",
+  "commercial_readiness": "REVIEW_BEFORE_OUTREACH",
+  "demo_route": "/runs/01M90ESMR2ZKYSPMHVXVKT23C5/brief",
+  "round": "c4"
+ },
+ {
+  "company": "FactSet",
+  "verified_identity": {
+   "legal_name": "FactSet Research Systems Inc.",
+   "domain": "factset.com",
+   "listing": {
+    "ticker": "FDS",
+    "cik": "1013237",
+    "exchange": "NYSE",
+    "sec_name": "FACTSET RESEARCH SYSTEMS INC",
+    "sic": "Services-Computer Programming, Data Processing, Etc.",
+    "fiscal_year_end": "0831",
+    "last_annual_report": "2026-10-20"
+   },
+   "ownership": {
+    "state": "INDEPENDENT",
+    "effective": "",
+    "counterparty": "",
+    "summary": "no ownership change found in the 2026-12-04 sweep (absence of a finding, not proof that none exists)",
+    "evidence": []
+   },
+   "events": []
+  },
+  "relevant_executive_functions": [
+   "CEO",
+   "CFO",
+   "CTO / product"
+  ],
+  "strongest_strategic_question": "Across the public record for FactSet Research Systems Inc., businesses that subsidise each other are managed together and disclosed apart. The choice: Commit to the reading now versus hold and verify first. What most limits this: inter-segment trans",
+  "question_basis": "business-model reading of the public record (class-level; not company-specific enough)",
+  "key_uncertainty": "a typed prefix puts another company first; no decision could be formed from the evidence; 1 prose sentence(s) repeated on a page",
+  "commercial_readiness": "READY",
+  "demo_route": "/runs/01M90ETB4CNZW1ERF9PMGQ4NHS/brief",
+  "round": "c4"
+ },
+ {
+  "company": "Workday",
+  "verified_identity": {
+   "legal_name": "Workday, Inc.",
+   "domain": "workday.com",
+   "listing": {
+    "ticker": "WDAY",
+    "cik": "1327811",
+    "exchange": "Nasdaq",
+    "sec_name": "Workday, Inc.",
+    "sic": "Services-Computer Processing & Data Preparation",
+    "fiscal_year_end": "0131",
+    "last_annual_report": "2026-03-06"
+   },
+   "ownership": {
+    "state": "INDEPENDENT",
+    "effective": "",
+    "counterparty": "",
+    "summary": "no ownership change found in the 2026-12-04 sweep (absence of a finding, not proof that none exists)",
+    "evidence": []
+   },
+   "events": []
+  },
+  "relevant_executive_functions": [
+   "CEO",
+   "CFO",
+   "CTO / product"
+  ],
+  "strongest_strategic_question": "Across the public record for Workday, Inc., the company has built, certified, or disclosed something it would only have if these buyers mattered. The choice: Commit to the reading now versus hold and verify first. What most limits this: whether cust",
+  "question_basis": "business-model reading of the public record (class-level; not company-specific enough)",
+  "key_uncertainty": "a typed prefix puts another company first; no decision could be formed from the evidence",
+  "commercial_readiness": "REVIEW_BEFORE_OUTREACH",
+  "demo_route": "/runs/01M90ETP0RP5PDDKNTRC01FK31/brief",
+  "round": "c4"
+ },
+ {
+  "company": "Brex",
+  "verified_identity": {
+   "legal_name": "Brex Inc.",
+   "domain": "brex.com",
+   "listing": null,
+   "ownership": {
+    "state": "ACQUIRED_OPERATING",
+    "effective": "2026-04-07",
+    "counterparty": "Capital One Financial Corporation",
+    "summary": "part of Capital One since 2026-04-07 (~$4.5B per Capital One 10-Q); Pedro Franceschi remains CEO",
+    "evidence": [
+     "https://www.capitalone.com/about/newsroom/capital-one-completes-acquisition-of-brex/"
+    ]
+   },
+   "events": []
+  },
+  "relevant_executive_functions": [
+   "CEO",
+   "CFO",
+   "CTO / product"
+  ],
+  "strongest_strategic_question": "Across the public record for Brex Inc., when agents do the work, the interfaces, permissions and records they act through matter more than the screens a person used to work in. The choice: Commit to the reading now versus hold and verify first. What",
+  "question_basis": "business-model reading of the public record (class-level; not company-specific enough)",
+  "key_uncertainty": "a typed prefix puts another company first; no decision could be formed from the evidence; History Rewind level B (no multi-year filed series)",
+  "commercial_readiness": "READY",
+  "demo_route": "/runs/01M90EVAEBTKC7SXZ98SXAYDP3/brief",
+  "round": "c4"
+ },
+ {
+  "company": "Deel",
+  "verified_identity": {
+   "legal_name": "Deel, Inc.",
+   "domain": "deel.com",
+   "listing": null,
+   "ownership": {
+    "state": "INDEPENDENT",
+    "effective": "",
+    "counterparty": "",
+    "summary": "no ownership change found in the 2026-12-04 sweep (absence of a finding, not proof that none exists)",
+    "evidence": []
+   },
+   "events": []
+  },
+  "relevant_executive_functions": [
+   "CEO",
+   "CFO",
+   "CTO / product"
+  ],
+  "strongest_strategic_question": "No option is safe to commit to yet: the public record carries what this company says about itself, not the mechanism behind it \u2014 so this is held open rather than settled. What most limits this: outside reports were read, but none of them speaks to t",
+  "question_basis": "business-model reading of the public record (class-level; not company-specific enough)",
+  "key_uncertainty": "0 independent relevant origin(s); the reading rests on company-published sources; no decision could be formed from the evidence; outcome INSUFFICIENT_EVIDENCE_HANDLED_CORRECTLY: an honest reading, not a decision-grade one",
+  "commercial_readiness": "REVIEW_BEFORE_OUTREACH",
+  "demo_route": "/runs/01M90EVVF7KXK8QQ1GP61DADR3/brief",
+  "round": "c4"
+ },
+ {
+  "company": "ServiceTitan",
+  "verified_identity": {
+   "legal_name": "ServiceTitan, Inc.",
+   "domain": "servicetitan.com",
+   "listing": {
+    "ticker": "TTAN",
+    "cik": "1638826",
+    "exchange": "Nasdaq",
+    "sec_name": "ServiceTitan, Inc.",
+    "sic": "Services-Prepackaged Software",
+    "fiscal_year_end": "0131",
+    "last_annual_report": "2026-03-25"
+   },
+   "ownership": {
+    "state": "INDEPENDENT",
+    "effective": "",
+    "counterparty": "",
+    "summary": "no ownership change found in the 2026-12-04 sweep (absence of a finding, not proof that none exists)",
+    "evidence": []
+   },
+   "events": []
+  },
+  "relevant_executive_functions": [
+   "CEO",
+   "CFO",
+   "CTO / product"
+  ],
+  "strongest_strategic_question": "Across the public record for ServiceTitan, Inc., the engagement teaches the workflow, and the product is the attempt to sell it without the engagement. The choice: Commit to the reading now versus hold and verify first. What most limits this: whethe",
+  "question_basis": "business-model reading of the public record (class-level; not company-specific enough)",
+  "key_uncertainty": "no decision could be formed from the evidence",
+  "commercial_readiness": "READY",
+  "demo_route": "/runs/01M90EWE8DPK03CMV5XXD87X9B/brief",
+  "round": "c4"
+ },
+ {
+  "company": "Gong",
+  "verified_identity": {
+   "legal_name": "Gong.io Inc.",
+   "domain": "gong.io",
+   "listing": null,
+   "ownership": {
+    "state": "INDEPENDENT",
+    "effective": "",
+    "counterparty": "",
+    "summary": "no ownership change found in the 2026-12-04 sweep (absence of a finding, not proof that none exists)",
+    "evidence": []
+   },
+   "events": []
+  },
+  "relevant_executive_functions": [
+   "CEO",
+   "CFO",
+   "CTO / product"
+  ],
+  "strongest_strategic_question": "what to spend to keep the customers already won, measured against what the same spend would win in new user count?",
+  "question_basis": "business-model reading of the public record (class-level; not company-specific enough)",
+  "key_uncertainty": "a typed prefix puts another company first; History Rewind level B (no multi-year filed series)",
+  "commercial_readiness": "READY",
+  "demo_route": "/runs/01M90EWT5M86EQ6QK3FQ8GYP69/brief",
+  "round": "c4"
+ },
+ {
+  "company": "Fivetran",
+  "verified_identity": {
+   "legal_name": "Fivetran, Inc.",
+   "domain": "fivetran.com",
+   "listing": null,
+   "ownership": {
+    "state": "MERGED_OPERATING",
+    "effective": "2026-06-01",
+    "counterparty": "dbt Labs",
+    "summary": "all-stock merger with dbt Labs completed (announced 2025-10-13); George Fraser CEO, Tristan Handy president",
+    "evidence": [
+     "https://www.fivetran.com/press/fivetran-dbt-labs-complete-merger-to-create-the-data-infrastructure-for-trusted-ai-agents"
+    ]
+   },
+   "events": []
+  },
+  "relevant_executive_functions": [
+   "CEO",
+   "CFO",
+   "CTO / product"
+  ],
+  "strongest_strategic_question": "what to charge, and for what, without losing more customer count than the price gains?",
+  "question_basis": "business-model reading of the public record (class-level; not company-specific enough)",
+  "key_uncertainty": "a typed prefix puts another company first; 1 independent relevant origin(s); the reading rests on company-published sources; the decision question is the business-model default, not derived from this company's evidence",
+  "commercial_readiness": "REVIEW_BEFORE_OUTREACH",
+  "demo_route": "/runs/01M90EXKA46MBVNHH51Q92RSD7/brief",
+  "round": "c4"
+ },
+ {
+  "company": "Ataccama",
+  "verified_identity": {
+   "legal_name": "Ataccama Corporation",
+   "domain": "ataccama.com",
+   "listing": null,
+   "ownership": {
+    "state": "INDEPENDENT",
+    "effective": "",
+    "counterparty": "",
+    "summary": "no ownership change found in the 2026-12-04 sweep (absence of a finding, not proof that none exists)",
+    "evidence": []
+   },
+   "events": []
+  },
+  "relevant_executive_functions": [
+   "CEO",
+   "CFO",
+   "CTO / product"
+  ],
+  "strongest_strategic_question": "No option is safe to commit to yet: the public record carries what this company says about itself, not the mechanism behind it \u2014 so this is held open rather than settled. What most limits this: whether customers actually moved their source of truth",
+  "question_basis": "business-model reading of the public record (class-level; not company-specific enough)",
+  "key_uncertainty": "a typed prefix puts another company first; no decision could be formed from the evidence; History Rewind level B (no multi-year filed series)",
+  "commercial_readiness": "REVIEW_BEFORE_OUTREACH",
+  "demo_route": "/runs/01M90EXYER8DNENPEYRJ9TEST5/brief",
+  "round": "c4"
+ },
+ {
+  "company": "Alation",
+  "verified_identity": {
+   "legal_name": "Alation, Inc.",
+   "domain": "alation.com",
+   "listing": null,
+   "ownership": {
+    "state": "INDEPENDENT",
+    "effective": "",
+    "counterparty": "",
+    "summary": "no ownership change found in the 2026-12-04 sweep (absence of a finding, not proof that none exists)",
+    "evidence": []
+   },
+   "events": []
+  },
+  "relevant_executive_functions": [
+   "CEO",
+   "CFO",
+   "CTO / product"
+  ],
+  "strongest_strategic_question": "No option is safe to commit to yet: the public record carries what this company says about itself, not the mechanism behind it \u2014 so this is held open rather than settled. What most limits this: whether customers actually moved their source of truth",
+  "question_basis": "business-model reading of the public record (class-level; not company-specific enough)",
+  "key_uncertainty": "no decision could be formed from the evidence; History Rewind level B (no multi-year filed series)",
+  "commercial_readiness": "REVIEW_BEFORE_OUTREACH",
+  "demo_route": "/runs/01M90EYE48AQC4B9EN3KF55ABV/brief",
+  "round": "c4"
+ },
+ {
+  "company": "SnapLogic",
+  "verified_identity": {
+   "legal_name": "SnapLogic, Inc.",
+   "domain": "snaplogic.com",
+   "listing": null,
+   "ownership": {
+    "state": "INDEPENDENT",
+    "effective": "",
+    "counterparty": "",
+    "summary": "no ownership change found in the 2026-12-04 sweep (absence of a finding, not proof that none exists)",
+    "evidence": []
+   },
+   "events": []
+  },
+  "relevant_executive_functions": [
+   "CEO",
+   "CFO",
+   "CTO / product"
+  ],
+  "strongest_strategic_question": "what to charge, and for what, without losing more customer count than the price gains?",
+  "question_basis": "business-model reading of the public record (class-level; not company-specific enough)",
+  "key_uncertainty": "a typed prefix puts another company first; no decision could be formed from the evidence; History Rewind level B (no multi-year filed series)",
+  "commercial_readiness": "REVIEW_BEFORE_OUTREACH",
+  "demo_route": "/runs/01M90EZ2GQFDSJY39JWZ9D7VV9/brief",
+  "round": "c4"
+ },
+ {
+  "company": "Dun & Bradstreet",
+  "verified_identity": {
+   "legal_name": "Dun & Bradstreet Holdings, Inc.",
+   "domain": "dnb.com",
+   "listing": null,
+   "ownership": {
+    "state": "TAKEN_PRIVATE",
+    "effective": "2025-08-26",
+    "counterparty": "Clearlake Capital Group",
+    "summary": "taken private by Clearlake; NYSE delisting 25-NSE 2025-08-26; Form 15-12G 2025-09-08",
+    "evidence": [
+     "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1799208"
+    ]
+   },
+   "events": []
+  },
+  "relevant_executive_functions": [
+   "CEO",
+   "CFO",
+   "CTO / product"
+  ],
+  "strongest_strategic_question": "No strategic reading of Dun & Bradstreet Holdings, Inc. cleared the evidence bar, so none is asserted here. That absence is itself the finding: no curated transition pattern matched Dun & Bradstreet Holdings, Inc. in this pass, so nothing here rests",
+  "question_basis": "business-model reading of the public record (class-level; not company-specific enough)",
+  "key_uncertainty": "no decision could be formed from the evidence; History Rewind level B (no multi-year filed series)",
+  "commercial_readiness": "REVIEW_BEFORE_OUTREACH",
+  "demo_route": "/runs/01M90EZFC1BQX03JMNQ5ADV8PQ/brief",
+  "round": "c4"
+ },
+ {
+  "company": "Benchmark Gensuite",
+  "verified_identity": {
+   "legal_name": "Benchmark Digital Partners LLC",
+   "domain": "benchmarkgensuite.com",
+   "listing": null,
+   "ownership": {
+    "state": "PE_BACKED",
+    "effective": "2023",
+    "counterparty": "Vista Equity Partners (minority growth investment)",
+    "summary": "privately held; Vista minority investment",
+    "evidence": []
+   },
+   "events": []
+  },
+  "relevant_executive_functions": [
+   "CEO",
+   "CFO",
+   "CTO / product"
+  ],
+  "strongest_strategic_question": "No option is safe to commit to yet: the public record carries what this company says about itself, not the mechanism behind it \u2014 so this is held open rather than settled. What most limits this: every source here is published by the company itself, s",
+  "question_basis": "business-model reading of the public record (class-level; not company-specific enough)",
+  "key_uncertainty": "0 independent relevant origin(s); the reading rests on company-published sources; no decision could be formed from the evidence; outcome DEFENSIBLE_ABSTENTION: an honest reading, not a decision-grade one",
+  "commercial_readiness": "REVIEW_BEFORE_OUTREACH",
+  "demo_route": "/runs/01M90F00XRYPR0V7ZFQK4HTM1N/brief",
+  "round": "c4"
+ },
+ {
+  "company": "Columbus McKinnon",
+  "verified_identity": {
+   "legal_name": "Columbus McKinnon Corporation",
+   "domain": "cmco.com",
+   "listing": {
+    "ticker": "CMCO",
+    "cik": "1005229",
+    "exchange": "Nasdaq",
+    "sec_name": "COLUMBUS MCKINNON CORP",
+    "sic": "Construction Machinery & Equip",
+    "fiscal_year_end": "0331",
+    "last_annual_report": "2026-06-08"
+   },
+   "ownership": {
+    "state": "INDEPENDENT",
+    "effective": "",
+    "counterparty": "",
+    "summary": "no ownership change found in the 2026-12-04 sweep (absence of a finding, not proof that none exists)",
+    "evidence": []
+   },
+   "events": [
+    "Kito Crosby acquisition completed 2026-02-03 (8-K 2026-02-04 Item 2.01)",
+    "US power chain hoist and chain manufacturing operations sold to Star Hoist (agreement 2026-01-13; closed 8-K 2026-03-04)"
+   ]
+  },
+  "relevant_executive_functions": [
+   "CEO",
+   "CFO",
+   "COO / operations",
+   "supply chain"
+  ],
+  "strongest_strategic_question": "Across the public record for Columbus McKinnon Corporation, fixed cost is committed in large increments against demand that arrives in small ones. The choice: Commit to the reading now versus hold and verify first. What most limits this: the company",
+  "question_basis": "business-model reading of the public record (class-level; not company-specific enough)",
+  "key_uncertainty": "1 independent relevant origin(s); the reading rests on company-published sources",
+  "commercial_readiness": "REVIEW_BEFORE_OUTREACH",
+  "demo_route": "/runs/01M90F0BYCJF8THRNB4VF36T3H/brief",
+  "round": "c4"
+ },
+ {
+  "company": "Astec Industries",
+  "verified_identity": {
+   "legal_name": "Astec Industries, Inc.",
+   "domain": "astecindustries.com",
+   "listing": {
+    "ticker": "ASTE",
+    "cik": "792987",
+    "exchange": "Nasdaq",
+    "sec_name": "ASTEC INDUSTRIES INC",
+    "sic": "Construction Machinery & Equip",
+    "fiscal_year_end": "1231",
+    "last_annual_report": "2026-02-25"
+   },
+   "ownership": {
+    "state": "INDEPENDENT",
+    "effective": "",
+    "counterparty": "",
+    "summary": "no ownership change found in the 2026-12-04 sweep (absence of a finding, not proof that none exists)",
+    "evidence": []
+   },
+   "events": [
+    "agreed 2026-11-12 to sell Roadtec and Carlson Paving Products to Komatsu America (8-K Item 1.01) -- signed, not closed"
+   ]
+  },
+  "relevant_executive_functions": [
+   "CEO",
+   "CFO",
+   "COO / operations",
+   "supply chain"
+  ],
+  "strongest_strategic_question": "what the businesses Astec Industries, Inc. keeps must earn once the sale of its road construction equipment business (including the Roadtec and Carlson brands) to Komatsu America Corp is done, and where the proceeds go -- debt, buybacks, or reinvestment in what remains?",
+  "question_basis": "filed resource commitment (Form 8-K)",
+  "key_uncertainty": "0 independent relevant origin(s); the reading rests on company-published sources; no decision could be formed from the evidence; outcome DEFENSIBLE_ABSTENTION: an honest reading, not a decision-grade one",
+  "commercial_readiness": "REVIEW_BEFORE_OUTREACH",
+  "demo_route": "/runs/01M90F12B3Q8CQTAT0G5V070SR/brief",
+  "round": "c4"
+ },
+ {
+  "company": "Lindsay Corporation",
+  "verified_identity": {
+   "legal_name": "Lindsay Corporation",
+   "domain": "lindsay.com",
+   "listing": {
+    "ticker": "LNN",
+    "cik": "836157",
+    "exchange": "NYSE",
+    "sec_name": "LINDSAY CORP",
+    "sic": "Farm Machinery & Equipment",
+    "fiscal_year_end": "0831",
+    "last_annual_report": "2026-10-22"
+   },
+   "ownership": {
+    "state": "INDEPENDENT",
+    "effective": "",
+    "counterparty": "",
+    "summary": "no ownership change found in the 2026-12-04 sweep (absence of a finding, not proof that none exists)",
+    "evidence": []
+   },
+   "events": [
+    "cooperation agreement with Vision One (activist) 2026-11-04 (8-K Item 1.01)"
+   ]
+  },
+  "relevant_executive_functions": [
+   "CEO",
+   "CFO",
+   "COO / operations",
+   "supply chain"
+  ],
+  "strongest_strategic_question": "which changes behind the cooperation agreement with Vision One Fund management adopts on its own terms, and how it shows the board that its plan beats the alternative?",
+  "question_basis": "filed resource commitment (Form 8-K)",
+  "key_uncertainty": "a typed prefix puts another company first; 1 independent relevant origin(s); the reading rests on company-published sources; no decision could be formed from the evidence",
+  "commercial_readiness": "READY",
+  "demo_route": "/runs/01M90F22VWAFYH3P4ZWK8494FD/brief",
+  "round": "c4"
+ },
+ {
+  "company": "Hurco",
+  "verified_identity": {
+   "legal_name": "Hurco Companies, Inc.",
+   "domain": "hurco.com",
+   "listing": {
+    "ticker": "HURC",
+    "cik": "315374",
+    "exchange": "Nasdaq",
+    "sec_name": "HURCO COMPANIES INC",
+    "sic": "Industrial Instruments For Measurement, Display, and Control",
+    "fiscal_year_end": "1031",
+    "last_annual_report": "2026-01-09"
+   },
+   "ownership": {
+    "state": "INDEPENDENT",
+    "effective": "",
+    "counterparty": "",
+    "summary": "no ownership change found in the 2026-12-04 sweep (absence of a finding, not proof that none exists)",
+    "evidence": []
+   },
+   "events": []
+  },
+  "relevant_executive_functions": [
+   "CEO",
+   "CFO",
+   "COO / operations",
+   "supply chain"
+  ],
+  "strongest_strategic_question": "what to charge, and for what, without losing more unit volume than the price gains?",
+  "question_basis": "business-model reading of the public record (class-level; not company-specific enough)",
+  "key_uncertainty": "0 independent relevant origin(s); the reading rests on company-published sources; no decision could be formed from the evidence; outcome DEFENSIBLE_ABSTENTION: an honest reading, not a decision-grade one",
+  "commercial_readiness": "REVIEW_BEFORE_OUTREACH",
+  "demo_route": "/runs/01M90F2WQXMKYYF5GX4RQTABTK/brief",
+  "round": "c4"
+ },
+ {
+  "company": "Mayville Engineering",
+  "verified_identity": {
+   "legal_name": "Mayville Engineering Company, Inc.",
+   "domain": "mecinc.com",
+   "listing": {
+    "ticker": "MEC",
+    "cik": "1766368",
+    "exchange": "NYSE",
+    "sec_name": "Mayville Engineering Company, Inc.",
+    "sic": "Metal Forgings & Stampings",
+    "fiscal_year_end": "1231",
+    "last_annual_report": "2026-03-04"
+   },
+   "ownership": {
+    "state": "INDEPENDENT",
+    "effective": "",
+    "counterparty": "",
+    "summary": "no ownership change found in the 2026-12-04 sweep (absence of a finding, not proof that none exists)",
+    "evidence": []
+   },
+   "events": [
+    "underwritten offering of 4,348,000 shares (8-K 2026-05-21)",
+    "8-K Item 2.01 2025-07-01 (acquisition)"
+   ]
+  },
+  "relevant_executive_functions": [
+   "CEO",
+   "CFO",
+   "COO / operations",
+   "supply chain"
+  ],
+  "strongest_strategic_question": "Across the public record for Mayville Engineering Company, Inc., fixed cost is committed in large increments against demand that arrives in small ones. The choice: Commit to the reading now versus hold and verify first. What most limits this: the co",
+  "question_basis": "business-model reading of the public record (class-level; not company-specific enough)",
+  "key_uncertainty": "only 6 document(s) read; 0 independent relevant origin(s); the reading rests on company-published sources; no decision could be formed from the evidence",
+  "commercial_readiness": "REVIEW_BEFORE_OUTREACH",
+  "demo_route": "/runs/01M90F3M7CSC08W894PNRGTMP8/brief",
+  "round": "c4"
+ },
+ {
+  "company": "Twin Disc",
+  "verified_identity": {
+   "legal_name": "Twin Disc, Incorporated",
+   "domain": "twindisc.com",
+   "listing": {
+    "ticker": "TWIN",
+    "cik": "100378",
+    "exchange": "Nasdaq",
+    "sec_name": "TWIN DISC INC",
+    "sic": "General Industrial Machinery & Equipment",
+    "fiscal_year_end": "0630",
+    "last_annual_report": "2026-09-04"
+   },
+   "ownership": {
+    "state": "INDEPENDENT",
+    "effective": "",
+    "counterparty": "",
+    "summary": "no ownership change found in the 2026-12-04 sweep (absence of a finding, not proof that none exists)",
+    "evidence": []
+   },
+   "events": []
+  },
+  "relevant_executive_functions": [
+   "CEO",
+   "CFO",
+   "COO / operations",
+   "supply chain"
+  ],
+  "strongest_strategic_question": "what to charge, and for what, without losing more unit volume than the price gains?",
+  "question_basis": "business-model reading of the public record (class-level; not company-specific enough)",
+  "key_uncertainty": "1 independent relevant origin(s); the reading rests on company-published sources; no decision could be formed from the evidence; 1 prose sentence(s) repeated on a page",
+  "commercial_readiness": "REVIEW_BEFORE_OUTREACH",
+  "demo_route": "/runs/01M90F457N5NCPBGZ4RTHC7N1V/brief",
+  "round": "c4"
+ },
+ {
+  "company": "Helios Technologies",
+  "verified_identity": {
+   "legal_name": "Helios Technologies, Inc.",
+   "domain": "heliostechnologies.com",
+   "listing": {
+    "ticker": "HLIO",
+    "cik": "1024795",
+    "exchange": "NYSE",
+    "sec_name": "HELIOS TECHNOLOGIES, INC.",
+    "sic": "Miscellaneous Fabricated Metal Products",
+    "fiscal_year_end": "1230",
+    "last_annual_report": "2026-03-03"
+   },
+   "ownership": {
+    "state": "INDEPENDENT",
+    "effective": "",
+    "counterparty": "",
+    "summary": "no ownership change found in the 2026-12-04 sweep (absence of a finding, not proof that none exists)",
+    "evidence": []
+   },
+   "events": []
+  },
+  "relevant_executive_functions": [
+   "CEO",
+   "CFO",
+   "COO / operations",
+   "supply chain"
+  ],
+  "strongest_strategic_question": "Across the public record for Helios Technologies, Inc., fixed cost is committed in large increments against demand that arrives in small ones. The choice: Commit to the reading now versus hold and verify first. What most limits this: the company's f",
+  "question_basis": "business-model reading of the public record (class-level; not company-specific enough)",
+  "key_uncertainty": "0 independent relevant origin(s); the reading rests on company-published sources; no decision could be formed from the evidence; outcome DEFENSIBLE_ABSTENTION: an honest reading, not a decision-grade one",
+  "commercial_readiness": "REVIEW_BEFORE_OUTREACH",
+  "demo_route": "/runs/01M90F4S19JRF55YH8Z30AJ75D/brief",
+  "round": "c4"
+ },
+ {
+  "company": "Standex International",
+  "verified_identity": {
+   "legal_name": "Standex International Corporation",
+   "domain": "standex.com",
+   "listing": {
+    "ticker": "SXI",
+    "cik": "310354",
+    "exchange": "NYSE",
+    "sec_name": "STANDEX INTERNATIONAL CORP/DE/",
+    "sic": "Refrigeration & Service Industry Machinery",
+    "fiscal_year_end": "0630",
+    "last_annual_report": "2026-08-14"
+   },
+   "ownership": {
+    "state": "INDEPENDENT",
+    "effective": "",
+    "counterparty": "",
+    "summary": "no ownership change found in the 2026-12-04 sweep (absence of a finding, not proof that none exists)",
+    "evidence": []
+   },
+   "events": [
+    "bought the remaining 9.90% minority interest in Narayan (8-K 2026-07-02)"
+   ]
+  },
+  "relevant_executive_functions": [
+   "CEO",
+   "CFO",
+   "COO / operations",
+   "supply chain"
+  ],
+  "strongest_strategic_question": "whether the remaining 9 is delivering what Standex International Corporation paid for -- the margin, the cross-selling and the cost savings its price assumed -- and what the next four quarters of integration must show?",
+  "question_basis": "filed resource commitment (Form 8-K)",
+  "key_uncertainty": "1 independent relevant origin(s); the reading rests on company-published sources; no decision could be formed from the evidence",
+  "commercial_readiness": "READY",
+  "demo_route": "/runs/01M90F5PXV45BCWA60MQCA8D68/brief",
+  "round": "c4"
+ },
+ {
+  "company": "Quanex",
+  "verified_identity": {
+   "legal_name": "Quanex Building Products Corporation",
+   "domain": "quanex.com",
+   "listing": {
+    "ticker": "NX",
+    "cik": "1423221",
+    "exchange": "NYSE",
+    "sec_name": "Quanex Building Products CORP",
+    "sic": "Rolling Drawing & Extruding of  Nonferrous Metals",
+    "fiscal_year_end": "1031",
+    "last_annual_report": "2025-12-12"
+   },
+   "ownership": {
+    "state": "INDEPENDENT",
+    "effective": "",
+    "counterparty": "",
+    "summary": "no ownership change found in the 2026-12-04 sweep (absence of a finding, not proof that none exists)",
+    "evidence": []
+   },
+   "events": []
+  },
+  "relevant_executive_functions": [
+   "CEO",
+   "CFO",
+   "COO / operations",
+   "supply chain"
+  ],
+  "strongest_strategic_question": "Across the public record for Quanex Building Products Corporation, fixed cost is committed in large increments against demand that arrives in small ones. The choice: Commit to the reading now versus hold and verify first. What most limits this: the",
+  "question_basis": "business-model reading of the public record (class-level; not company-specific enough)",
+  "key_uncertainty": "0 independent relevant origin(s); the reading rests on company-published sources; no decision could be formed from the evidence; outcome DEFENSIBLE_ABSTENTION: an honest reading, not a decision-grade one",
+  "commercial_readiness": "REVIEW_BEFORE_OUTREACH",
+  "demo_route": "/runs/01M90F6BTF0XP081Z8YJAZ7Y4P/brief",
+  "round": "c4"
+ },
+ {
+  "company": "Gibraltar Industries",
+  "verified_identity": {
+   "legal_name": "Gibraltar Industries, Inc.",
+   "domain": "gibraltar1.com",
+   "listing": {
+    "ticker": "ROCK",
+    "cik": "912562",
+    "exchange": "Nasdaq",
+    "sec_name": "GIBRALTAR INDUSTRIES, INC.",
+    "sic": "Steel Works, Blast Furnaces & Rolling & Finishing Mills",
+    "fiscal_year_end": "1231",
+    "last_annual_report": "2026-02-26"
+   },
+   "ownership": {
+    "state": "INDEPENDENT",
+    "effective": "",
+    "counterparty": "",
+    "summary": "no ownership change found in the 2026-12-04 sweep (absence of a finding, not proof that none exists)",
+    "evidence": []
+   },
+   "events": [
+    "acquisition completed 2026-02-02 under the 2025-11-16 securities purchase agreement (8-K Item 2.01)",
+    "agreed 2026-10-14 to sell The D.S. Brown Company to GCP Applied Technologies / Saint-Gobain (8-K Item 1.01) -- signed"
+   ]
+  },
+  "relevant_executive_functions": [
+   "CEO",
+   "CFO",
+   "COO / operations",
+   "supply chain"
+  ],
+  "strongest_strategic_question": "what the businesses Gibraltar Industries, Inc. keeps must earn once the sale of Infrastructure business (D.S. Brown) to Saint-Gobain is done, and where the proceeds go -- debt, buybacks, or reinvestment in what remains?",
+  "question_basis": "filed resource commitment (Form 8-K)",
+  "key_uncertainty": "0 independent relevant origin(s); the reading rests on company-published sources; no decision could be formed from the evidence; outcome PRODUCT_DEFECT: an honest reading, not a decision-grade one",
+  "commercial_readiness": "REVIEW_BEFORE_OUTREACH",
+  "demo_route": "/runs/01M90F74NZB7GTPS09WF0KGP9D/brief",
+  "round": "c4"
+ },
+ {
+  "company": "Insteel Industries",
+  "verified_identity": {
+   "legal_name": "Insteel Industries Inc.",
+   "domain": "insteel.com",
+   "listing": {
+    "ticker": "IIIN",
+    "cik": "764401",
+    "exchange": "NYSE",
+    "sec_name": "INSTEEL INDUSTRIES INC",
+    "sic": "Steel Works, Blast Furnaces & Rolling & Finishing Mills",
+    "fiscal_year_end": "1003",
+    "last_annual_report": "2026-10-29"
+   },
+   "ownership": {
+    "state": "INDEPENDENT",
+    "effective": "",
+    "counterparty": "",
+    "summary": "no ownership change found in the 2026-12-04 sweep (absence of a finding, not proof that none exists)",
+    "evidence": []
+   },
+   "events": []
+  },
+  "relevant_executive_functions": [
+   "CEO",
+   "CFO",
+   "COO / operations",
+   "supply chain"
+  ],
+  "strongest_strategic_question": "Across the public record for Insteel Industries Inc., fixed cost is committed in large increments against demand that arrives in small ones. The choice: Commit to the reading now versus hold and verify first. What most limits this: the company's fil",
+  "question_basis": "business-model reading of the public record (class-level; not company-specific enough)",
+  "key_uncertainty": "0 independent relevant origin(s); the reading rests on company-published sources; no decision could be formed from the evidence; outcome DEFENSIBLE_ABSTENTION: an honest reading, not a decision-grade one",
+  "commercial_readiness": "REVIEW_BEFORE_OUTREACH",
+  "demo_route": "/runs/01M90F7WC0FTT2SWWK7H58B1KA/brief",
+  "round": "c4"
+ },
+ {
+  "company": "LSI Industries",
+  "verified_identity": {
+   "legal_name": "LSI Industries Inc.",
+   "domain": "lsicorp.com",
+   "listing": {
+    "ticker": "LYTS",
+    "cik": "763532",
+    "exchange": "Nasdaq",
+    "sec_name": "LSI INDUSTRIES INC",
+    "sic": "Electric Lighting & Wiring Equipment",
+    "fiscal_year_end": "0630",
+    "last_annual_report": "2026-09-03"
+   },
+   "ownership": {
+    "state": "INDEPENDENT",
+    "effective": "",
+    "counterparty": "",
+    "summary": "no ownership change found in the 2026-12-04 sweep (absence of a finding, not proof that none exists)",
+    "evidence": []
+   },
+   "events": [
+    "acquired SRR Holdings (Royston) -- merger agreement 2026-02-20, closed 2026-03-24 (8-K Item 2.01)"
+   ]
+  },
+  "relevant_executive_functions": [
+   "CEO",
+   "CFO",
+   "COO / operations",
+   "supply chain"
+  ],
+  "strongest_strategic_question": "Across the public record for LSI Industries Inc., fixed cost is committed in large increments against demand that arrives in small ones. The choice: Commit to the reading now versus hold and verify first. What most limits this: the company's filings",
+  "question_basis": "business-model reading of the public record (class-level; not company-specific enough)",
+  "key_uncertainty": "0 independent relevant origin(s); the reading rests on company-published sources; no decision could be formed from the evidence; outcome DEFENSIBLE_ABSTENTION: an honest reading, not a decision-grade one",
+  "commercial_readiness": "REVIEW_BEFORE_OUTREACH",
+  "demo_route": "/runs/01M90F8K4B9GZ2WR928G37CEF4/brief",
+  "round": "c4"
+ },
+ {
+  "company": "JELD-WEN",
+  "verified_identity": {
+   "legal_name": "JELD-WEN Holding, Inc.",
+   "domain": "jeld-wen.com",
+   "listing": {
+    "ticker": "JELD",
+    "cik": "1674335",
+    "exchange": "NYSE",
+    "sec_name": "JELD-WEN Holding, Inc.",
+    "sic": "Millwood, Veneer, Plywood, & Structural Wood Members",
+    "fiscal_year_end": "1231",
+    "last_annual_report": "2026-02-23"
+   },
+   "ownership": {
+    "state": "INDEPENDENT",
+    "effective": "",
+    "counterparty": "",
+    "summary": "no ownership change found in the 2026-12-04 sweep (absence of a finding, not proof that none exists)",
+    "evidence": []
+   },
+   "events": [
+    "debt exchange closed 2026-11-20: 2027 notes exchanged for first-lien notes due 2031 (8-K); management had cited going-concern risk if not completed"
+   ]
+  },
+  "relevant_executive_functions": [
+   "CEO",
+   "CFO",
+   "COO / operations",
+   "supply chain"
+  ],
+  "strongest_strategic_question": "how much room the new debt terms leave JELD-WEN Holding, Inc. to invest, and which investment it defers to protect liquidity until its end markets recover?",
+  "question_basis": "filed resource commitment (Form 8-K)",
+  "key_uncertainty": "only 6 document(s) read; 1 independent relevant origin(s); the reading rests on company-published sources; no decision could be formed from the evidence",
+  "commercial_readiness": "READY",
+  "demo_route": "/runs/01M90F96ESWMX6SZYJJ1S997HN/brief",
+  "round": "c4"
+ },
+ {
+  "company": "J&J Snack Foods",
+  "verified_identity": {
+   "legal_name": "J&J Snack Foods Corp.",
+   "domain": "jjsnack.com",
+   "listing": {
+    "ticker": "JJSF",
+    "cik": "785956",
+    "exchange": "Nasdaq",
+    "sec_name": "J&J SNACK FOODS CORP",
+    "sic": "Cookies & Crackers",
+    "fiscal_year_end": "0926",
+    "last_annual_report": "2026-11-25"
+   },
+   "ownership": {
+    "state": "INDEPENDENT",
+    "effective": "",
+    "counterparty": "",
+    "summary": "no ownership change found in the 2026-12-04 sweep (absence of a finding, not proof that none exists)",
+    "evidence": []
+   },
+   "events": []
+  },
+  "relevant_executive_functions": [
+   "CEO",
+   "CFO",
+   "COO / operations",
+   "supply chain"
+  ],
+  "strongest_strategic_question": "what to charge, and for what, without losing more volume than the price gains?",
+  "question_basis": "business-model reading of the public record (class-level; not company-specific enough)",
+  "key_uncertainty": "0 independent relevant origin(s); the reading rests on company-published sources; the decision question is the business-model default, not derived from this company's evidence; outcome DEFENSIBLE_ABSTENTION: an honest reading, not a decision-grade one",
+  "commercial_readiness": "REVIEW_BEFORE_OUTREACH",
+  "demo_route": "/runs/01M90F9ND3CWKMA7596EC9JZ61/brief",
+  "round": "c4"
+ },
+ {
+  "company": "John B. Sanfilippo & Son",
+  "verified_identity": {
+   "legal_name": "John B. Sanfilippo & Son, Inc.",
+   "domain": "jbssinc.com",
+   "listing": {
+    "ticker": "JBSS",
+    "cik": "880117",
+    "exchange": "Nasdaq",
+    "sec_name": "SANFILIPPO JOHN B & SON INC",
+    "sic": "Sugar & Confectionery Products",
+    "fiscal_year_end": "0628",
+    "last_annual_report": "2026-08-19"
+   },
+   "ownership": {
+    "state": "INDEPENDENT",
+    "effective": "",
+    "counterparty": "",
+    "summary": "no ownership change found in the 2026-12-04 sweep (absence of a finding, not proof that none exists)",
+    "evidence": []
+   },
+   "events": []
+  },
+  "relevant_executive_functions": [
+   "CEO",
+   "CFO",
+   "COO / operations",
+   "supply chain"
+  ],
+  "strongest_strategic_question": "Across the public record for John B. Sanfilippo & Son, Inc., breadth plus partners raise switching costs and concentrate governance power. The choice: Grow first-party breadth versus cede surface to partners. What most limits this: the company's fil",
+  "question_basis": "business-model reading of the public record (class-level; not company-specific enough)",
+  "key_uncertainty": "0 independent relevant origin(s); the reading rests on company-published sources; no decision could be formed from the evidence; outcome DEFENSIBLE_ABSTENTION: an honest reading, not a decision-grade one",
+  "commercial_readiness": "REVIEW_BEFORE_OUTREACH",
+  "demo_route": "/runs/01M90FA91W791SZST7Y55YYMQ0/brief",
+  "round": "c4"
+ },
+ {
+  "company": "Utz Brands",
+  "verified_identity": {
+   "legal_name": "Utz Brands, Inc.",
+   "domain": "utzbrands.com",
+   "listing": null,
+   "ownership": {
+    "state": "ACQUIRED_OPERATING",
+    "effective": "2026-11-20",
+    "counterparty": "Intersnack Group GmbH & Co. KG",
+    "summary": "acquired for $14.25 per Class A share in cash (merger agreement 2026-07-20); NYSE delisting 25-NSE 2026-11-20; Form 15-12G 2026-11-30; now an indirect wholly-owned subsidiary of Intersnack",
+    "evidence": [
+     "https://www.sec.gov/Archives/edgar/data/1739566/000119312526470261/d165801d8k.htm"
+    ]
+   },
+   "events": []
+  },
+  "relevant_executive_functions": [
+   "CEO",
+   "CFO",
+   "COO / operations",
+   "supply chain"
+  ],
+  "strongest_strategic_question": "how much capacity to commit, and when, given that the commitment to manufacturing and foundry cost is made before the unit volume it is meant to serve?",
+  "question_basis": "business-model reading of the public record (class-level; not company-specific enough)",
+  "key_uncertainty": "only 7 document(s) read; 0 independent relevant origin(s); the reading rests on company-published sources; the decision question is the business-model default, not derived from this company's evidence",
+  "commercial_readiness": "REVIEW_BEFORE_OUTREACH",
+  "demo_route": "/runs/01M90FAPX2SE8AQAM1FGRJX4D9/brief",
+  "round": "c4"
+ },
+ {
+  "company": "Vita Coco",
+  "verified_identity": {
+   "legal_name": "The Vita Coco Company, Inc.",
+   "domain": "vitacoco.com",
+   "listing": {
+    "ticker": "COCO",
+    "cik": "1482981",
+    "exchange": "Nasdaq",
+    "sec_name": "Vita Coco Company, Inc.",
+    "sic": "Beverages",
+    "fiscal_year_end": "1231",
+    "last_annual_report": "2026-02-18"
+   },
+   "ownership": {
+    "state": "INDEPENDENT",
+    "effective": "",
+    "counterparty": "",
+    "summary": "no ownership change found in the 2026-12-04 sweep (absence of a finding, not proof that none exists)",
+    "evidence": []
+   },
+   "events": [
+    "merger with Copra closed 2026-07-22 with stock consideration (8-K Items 1.01/2.01/3.02)"
+   ]
+  },
+  "relevant_executive_functions": [
+   "CEO",
+   "CFO",
+   "COO / operations",
+   "supply chain"
+  ],
+  "strongest_strategic_question": "whether Copra is delivering what The Vita Coco Company, Inc. paid for -- the margin, the cross-selling and the cost savings its price assumed -- and what the next four quarters of integration must show?",
+  "question_basis": "filed resource commitment (Form 8-K)",
+  "key_uncertainty": "1 independent relevant origin(s); the reading rests on company-published sources; no decision could be formed from the evidence; 1 prose sentence(s) repeated on a page",
+  "commercial_readiness": "READY",
+  "demo_route": "/runs/01M90FBDGFR1Q5Y6RKY0R1J0JT/brief",
+  "round": "c4"
+ },
+ {
+  "company": "Lifeway Foods",
+  "verified_identity": {
+   "legal_name": "Lifeway Foods, Inc.",
+   "domain": "lifewaykefir.com",
+   "listing": {
+    "ticker": "LWAY",
+    "cik": "814586",
+    "exchange": "Nasdaq",
+    "sec_name": "Lifeway Foods, Inc.",
+    "sic": "Dairy Products",
+    "fiscal_year_end": "1231",
+    "last_annual_report": "2026-03-17"
+   },
+   "ownership": {
+    "state": "INDEPENDENT",
+    "effective": "",
+    "counterparty": "",
+    "summary": "no ownership change found in the 2026-12-04 sweep (absence of a finding, not proof that none exists)",
+    "evidence": []
+   },
+   "events": [
+    "cooperation agreement with Danone North America 2025-09-30; rights plan amended 2025-10-29 (Danone is a major holder)"
+   ]
+  },
+  "relevant_executive_functions": [
+   "CEO",
+   "CFO",
+   "COO / operations",
+   "supply chain"
+  ],
+  "strongest_strategic_question": "what to charge, and for what, without losing more volume than the price gains?",
+  "question_basis": "business-model reading of the public record (class-level; not company-specific enough)",
+  "key_uncertainty": "no decision could be formed from the evidence; 1 prose sentence(s) repeated on a page",
+  "commercial_readiness": "REVIEW_BEFORE_OUTREACH",
+  "demo_route": "/runs/01M90FBQ4ST3EC2TY3WTXBCY5G/brief",
+  "round": "c4"
+ },
+ {
+  "company": "DXP Enterprises",
+  "verified_identity": {
+   "legal_name": "DXP Enterprises, Inc.",
+   "domain": "dxpe.com",
+   "listing": {
+    "ticker": "DXPE",
+    "cik": "1020710",
+    "exchange": "Nasdaq",
+    "sec_name": "DXP ENTERPRISES INC",
+    "sic": "Wholesale-Industrial Machinery & Equipment",
+    "fiscal_year_end": "1231",
+    "last_annual_report": "2026-02-26"
+   },
+   "ownership": {
+    "state": "INDEPENDENT",
+    "effective": "",
+    "counterparty": "",
+    "summary": "no ownership change found in the 2026-12-04 sweep (absence of a finding, not proof that none exists)",
+    "evidence": []
+   },
+   "events": []
+  },
+  "relevant_executive_functions": [
+   "CEO",
+   "CFO",
+   "COO / operations",
+   "supply chain"
+  ],
+  "strongest_strategic_question": "what to charge, and for what, without losing more billable headcount or capacity than the price gains?",
+  "question_basis": "business-model reading of the public record (class-level; not company-specific enough)",
+  "key_uncertainty": "0 independent relevant origin(s); the reading rests on company-published sources; no decision could be formed from the evidence; outcome DEFENSIBLE_ABSTENTION: an honest reading, not a decision-grade one",
+  "commercial_readiness": "REVIEW_BEFORE_OUTREACH",
+  "demo_route": "/runs/01M90FCJWXM2XDCDYMQC7HHRRT/brief",
+  "round": "c4"
+ },
+ {
+  "company": "Global Industrial",
+  "verified_identity": {
+   "legal_name": "Global Industrial Company",
+   "domain": "globalindustrial.com",
+   "listing": {
+    "ticker": "GIC",
+    "cik": "945114",
+    "exchange": "NYSE",
+    "sec_name": "GLOBAL INDUSTRIAL Co",
+    "sic": "Wholesale-Industrial Machinery & Equipment",
+    "fiscal_year_end": "1231",
+    "last_annual_report": "2026-02-27"
+   },
+   "ownership": {
+    "state": "INDEPENDENT",
+    "effective": "",
+    "counterparty": "",
+    "summary": "no ownership change found in the 2026-12-04 sweep (absence of a finding, not proof that none exists)",
+    "evidence": []
+   },
+   "events": []
+  },
+  "relevant_executive_functions": [
+   "CEO",
+   "CFO",
+   "COO / operations",
+   "supply chain"
+  ],
+  "strongest_strategic_question": "No option is safe to commit to yet: the public record carries what this company says about itself, not the mechanism behind it \u2014 so this is held open rather than settled. What most limits this: whether customers actually moved their source of truth",
+  "question_basis": "business-model reading of the public record (class-level; not company-specific enough)",
+  "key_uncertainty": "no decision could be formed from the evidence",
+  "commercial_readiness": "REVIEW_BEFORE_OUTREACH",
+  "demo_route": "/runs/01M90FD7038BB0EPS3KA866VJJ/brief",
+  "round": "c4"
+ },
+ {
+  "company": "Transcat",
+  "verified_identity": {
+   "legal_name": "Transcat, Inc.",
+   "domain": "transcat.com",
+   "listing": {
+    "ticker": "TRNS",
+    "cik": "99302",
+    "exchange": "Nasdaq",
+    "sec_name": "TRANSCAT INC",
+    "sic": "Instruments For Meas & Testing of  Electricity & Elec Signals",
+    "fiscal_year_end": "0327",
+    "last_annual_report": "2026-05-27"
+   },
+   "ownership": {
+    "state": "INDEPENDENT",
+    "effective": "",
+    "counterparty": "",
+    "summary": "no ownership change found in the 2026-12-04 sweep (absence of a finding, not proof that none exists)",
+    "evidence": []
+   },
+   "events": [
+    "CEO transition 2026-03-06 (8-K Item 5.02)",
+    "acquisition 8-K Item 2.01 2025-08-05"
+   ]
+  },
+  "relevant_executive_functions": [
+   "CEO",
+   "CFO",
+   "COO / operations",
+   "supply chain"
+  ],
+  "strongest_strategic_question": "Across the public record for Transcat, Inc., fixed cost is committed in large increments against demand that arrives in small ones. The choice: Commit to the reading now versus hold and verify first. What most limits this: the company's filings carr",
+  "question_basis": "business-model reading of the public record (class-level; not company-specific enough)",
+  "key_uncertainty": "1 independent relevant origin(s); the reading rests on company-published sources; no decision could be formed from the evidence; 2 prose sentence(s) repeated on a page",
+  "commercial_readiness": "REVIEW_BEFORE_OUTREACH",
+  "demo_route": "/runs/01M90FDPRG1R0CJ6CXHQ29WY48/brief",
+  "round": "c4"
+ },
+ {
+  "company": "Titan Machinery",
+  "verified_identity": {
+   "legal_name": "Titan Machinery Inc.",
+   "domain": "titanmachinery.com",
+   "listing": {
+    "ticker": "TITN",
+    "cik": "1409171",
+    "exchange": "Nasdaq",
+    "sec_name": "Titan Machinery Inc.",
+    "sic": "Retail-Retail Stores, NEC",
+    "fiscal_year_end": "0131",
+    "last_annual_report": "2026-03-31"
+   },
+   "ownership": {
+    "state": "INDEPENDENT",
+    "effective": "",
+    "counterparty": "",
+    "summary": "no ownership change found in the 2026-12-04 sweep (absence of a finding, not proof that none exists)",
+    "evidence": []
+   },
+   "events": []
+  },
+  "relevant_executive_functions": [
+   "CEO",
+   "CFO",
+   "COO / operations",
+   "supply chain"
+  ],
+  "strongest_strategic_question": "what to charge, and for what, without losing more store and site traffic than the price gains?",
+  "question_basis": "business-model reading of the public record (class-level; not company-specific enough)",
+  "key_uncertainty": "1 independent relevant origin(s); the reading rests on company-published sources; no decision could be formed from the evidence; 1 prose sentence(s) repeated on a page",
+  "commercial_readiness": "REVIEW_BEFORE_OUTREACH",
+  "demo_route": "/runs/01M90FEGXT3A54657WTTE73BZD/brief",
+  "round": "c4"
+ },
+ {
+  "company": "Rush Enterprises",
+  "verified_identity": {
+   "legal_name": "Rush Enterprises, Inc.",
+   "domain": "rushenterprises.com",
+   "listing": {
+    "ticker": "RUSHA",
+    "cik": "1012019",
+    "exchange": "Nasdaq",
+    "sec_name": "RUSH ENTERPRISES INC \\TX\\",
+    "sic": "Retail-Auto Dealers & Gasoline Stations",
+    "fiscal_year_end": "1231",
+    "last_annual_report": "2026-02-25"
+   },
+   "ownership": {
+    "state": "INDEPENDENT",
+    "effective": "",
+    "counterparty": "",
+    "summary": "no ownership change found in the 2026-12-04 sweep (absence of a finding, not proof that none exists)",
+    "evidence": []
+   },
+   "events": []
+  },
+  "relevant_executive_functions": [
+   "CEO",
+   "CFO",
+   "COO / operations",
+   "supply chain"
+  ],
+  "strongest_strategic_question": "what to charge, and for what, without losing more store and site traffic among national and regional truck fleets than the price gains?",
+  "question_basis": "business-model reading of the public record (class-level; not company-specific enough)",
+  "key_uncertainty": "no decision could be formed from the evidence",
+  "commercial_readiness": "REVIEW_BEFORE_OUTREACH",
+  "demo_route": "/runs/01M90FF3PRVA9XQV6DJYFDDKW6/brief",
+  "round": "c4"
+ },
+ {
+  "company": "Heartland Express",
+  "verified_identity": {
+   "legal_name": "Heartland Express, Inc.",
+   "domain": "heartlandexpress.com",
+   "listing": {
+    "ticker": "HTLD",
+    "cik": "799233",
+    "exchange": "Nasdaq",
+    "sec_name": "HEARTLAND EXPRESS INC",
+    "sic": "Trucking (No Local)",
+    "fiscal_year_end": "1231",
+    "last_annual_report": "2026-03-03"
+   },
+   "ownership": {
+    "state": "INDEPENDENT",
+    "effective": "",
+    "counterparty": "",
+    "summary": "no ownership change found in the 2026-12-04 sweep (absence of a finding, not proof that none exists)",
+    "evidence": []
+   },
+   "events": []
+  },
+  "relevant_executive_functions": [
+   "CEO",
+   "CFO",
+   "COO / operations",
+   "supply chain"
+  ],
+  "strongest_strategic_question": "what to charge, and for what, without losing more gallon count than the price gains?",
+  "question_basis": "business-model reading of the public record (class-level; not company-specific enough)",
+  "key_uncertainty": "no decision could be formed from the evidence",
+  "commercial_readiness": "REVIEW_BEFORE_OUTREACH",
+  "demo_route": "/runs/01M90FFVZC7KY1MVPPT8DXEK0W/brief",
+  "round": "c4"
+ },
+ {
+  "company": "Marten Transport",
+  "verified_identity": {
+   "legal_name": "Marten Transport, Ltd.",
+   "domain": "marten.com",
+   "listing": {
+    "ticker": "MRTN",
+    "cik": "799167",
+    "exchange": "Nasdaq",
+    "sec_name": "MARTEN TRANSPORT LTD",
+    "sic": "Trucking (No Local)",
+    "fiscal_year_end": "1231",
+    "last_annual_report": "2026-02-27"
+   },
+   "ownership": {
+    "state": "INDEPENDENT",
+    "effective": "",
+    "counterparty": "",
+    "summary": "no ownership change found in the 2026-12-04 sweep (absence of a finding, not proof that none exists)",
+    "evidence": []
+   },
+   "events": []
+  },
+  "relevant_executive_functions": [
+   "CEO",
+   "CFO",
+   "COO / operations",
+   "supply chain"
+  ],
+  "strongest_strategic_question": "what to charge, and for what, without losing more billable headcount or capacity than the price gains?",
+  "question_basis": "business-model reading of the public record (class-level; not company-specific enough)",
+  "key_uncertainty": "no decision could be formed from the evidence",
+  "commercial_readiness": "REVIEW_BEFORE_OUTREACH",
+  "demo_route": "/runs/01M90FGH55PHNHZ3MM4T538S28/brief",
+  "round": "c4"
+ },
+ {
+  "company": "Covenant Logistics",
+  "verified_identity": {
+   "legal_name": "Covenant Logistics Group, Inc.",
+   "domain": "covenantlogistics.com",
+   "listing": {
+    "ticker": "CVLG",
+    "cik": "928658",
+    "exchange": "NYSE",
+    "sec_name": "COVENANT LOGISTICS GROUP, INC.",
+    "sic": "Trucking (No Local)",
+    "fiscal_year_end": "1231",
+    "last_annual_report": "2026-02-27"
+   },
+   "ownership": {
+    "state": "INDEPENDENT",
+    "effective": "",
+    "counterparty": "",
+    "summary": "no ownership change found in the 2026-12-04 sweep (absence of a finding, not proof that none exists)",
+    "evidence": []
+   },
+   "events": []
+  },
+  "relevant_executive_functions": [
+   "CEO",
+   "CFO",
+   "COO / operations",
+   "supply chain"
+  ],
+  "strongest_strategic_question": "what to charge, and for what, without losing more billable headcount or capacity than the price gains?",
+  "question_basis": "business-model reading of the public record (class-level; not company-specific enough)",
+  "key_uncertainty": "0 independent relevant origin(s); the reading rests on company-published sources; no decision could be formed from the evidence; outcome DEFENSIBLE_ABSTENTION: an honest reading, not a decision-grade one",
+  "commercial_readiness": "REVIEW_BEFORE_OUTREACH",
+  "demo_route": "/runs/01M90FH72CXY217A1SYVJ1WN5N/brief",
+  "round": "c4"
+ },
+ {
+  "company": "Hawkins",
+  "verified_identity": {
+   "legal_name": "Hawkins, Inc.",
+   "domain": "hawkinsinc.com",
+   "listing": {
+    "ticker": "HWKN",
+    "cik": "46250",
+    "exchange": "Nasdaq",
+    "sec_name": "HAWKINS INC",
+    "sic": "Wholesale-Chemicals & Allied Products",
+    "fiscal_year_end": "0328",
+    "last_annual_report": "2026-05-13"
+   },
+   "ownership": {
+    "state": "INDEPENDENT",
+    "effective": "",
+    "counterparty": "",
+    "summary": "no ownership change found in the 2026-12-04 sweep (absence of a finding, not proof that none exists)",
+    "evidence": []
+   },
+   "events": []
+  },
+  "relevant_executive_functions": [
+   "CEO",
+   "CFO",
+   "COO / operations",
+   "supply chain"
+  ],
+  "strongest_strategic_question": "what to charge, and for what, without losing more billable headcount or capacity among municipal water treatment facilities and pools than the price gains?",
+  "question_basis": "business-model reading of the public record (class-level; not company-specific enough)",
+  "key_uncertainty": "1 independent relevant origin(s); the reading rests on company-published sources; no decision could be formed from the evidence",
+  "commercial_readiness": "REVIEW_BEFORE_OUTREACH",
+  "demo_route": "/runs/01M90FHQ2Z3ZZB6PD0HXJQZX5Q/brief",
+  "round": "c4"
+ },
+ {
+  "company": "Core Molding Technologies",
+  "verified_identity": {
+   "legal_name": "Core Molding Technologies, Inc.",
+   "domain": "coremt.com",
+   "listing": {
+    "ticker": "CMT",
+    "cik": "1026655",
+    "exchange": "NYSE",
+    "sec_name": "CORE MOLDING TECHNOLOGIES INC",
+    "sic": "Plastics Products, NEC",
+    "fiscal_year_end": "1231",
+    "last_annual_report": "2026-03-10"
+   },
+   "ownership": {
+    "state": "INDEPENDENT",
+    "effective": "",
+    "counterparty": "",
+    "summary": "no ownership change found in the 2026-12-04 sweep (absence of a finding, not proof that none exists)",
+    "evidence": []
+   },
+   "events": []
+  },
+  "relevant_executive_functions": [
+   "CEO",
+   "CFO",
+   "COO / operations",
+   "supply chain"
+  ],
+  "strongest_strategic_question": "Across the public record for Core Molding Technologies, Inc., fixed cost is committed in large increments against demand that arrives in small ones. The choice: Commit to the reading now versus hold and verify first. What most limits this: the compa",
+  "question_basis": "business-model reading of the public record (class-level; not company-specific enough)",
+  "key_uncertainty": "0 independent relevant origin(s); the reading rests on company-published sources; no decision could be formed from the evidence; outcome DEFENSIBLE_ABSTENTION: an honest reading, not a decision-grade one",
+  "commercial_readiness": "REVIEW_BEFORE_OUTREACH",
+  "demo_route": "/runs/01M90FJA6XD2H86Y5PANNGE143/brief",
+  "round": "c4"
+ },
+ {
+  "company": "Myers Industries",
+  "verified_identity": {
+   "legal_name": "Myers Industries, Inc.",
+   "domain": "myersindustries.com",
+   "listing": {
+    "ticker": "MYE",
+    "cik": "69488",
+    "exchange": "NYSE",
+    "sec_name": "MYERS INDUSTRIES INC",
+    "sic": "Plastics Products, NEC",
+    "fiscal_year_end": "1231",
+    "last_annual_report": "2026-03-05"
+   },
+   "ownership": {
+    "state": "INDEPENDENT",
+    "effective": "",
+    "counterparty": "",
+    "summary": "no ownership change found in the 2026-12-04 sweep (absence of a finding, not proof that none exists)",
+    "evidence": []
+   },
+   "events": [
+    "sold Myers Tire Supply to TAPS Holdings 2026-08-31 (8-K Item 1.01): the Distribution segment's main business left"
+   ]
+  },
+  "relevant_executive_functions": [
+   "CEO",
+   "CFO",
+   "COO / operations",
+   "supply chain"
+  ],
+  "strongest_strategic_question": "what the businesses Myers Industries, Inc. keeps must earn once the sale of its Myers Tire Supply (MTS) North America business to Lion Equity Partners is done, and where the proceeds go -- debt, buybacks, or reinvestment in what remains?",
+  "question_basis": "filed resource commitment (Form 8-K)",
+  "key_uncertainty": "0 independent relevant origin(s); the reading rests on company-published sources; no decision could be formed from the evidence; outcome DEFENSIBLE_ABSTENTION: an honest reading, not a decision-grade one",
+  "commercial_readiness": "REVIEW_BEFORE_OUTREACH",
+  "demo_route": "/runs/01M90FK49K2SG4YXBSHE00E547/brief",
+  "round": "c4"
+ },
+ {
+  "company": "UFP Technologies",
+  "verified_identity": {
+   "legal_name": "UFP Technologies, Inc.",
+   "domain": "ufpt.com",
+   "listing": {
+    "ticker": "UFPT",
+    "cik": "914156",
+    "exchange": "Nasdaq",
+    "sec_name": "UFP TECHNOLOGIES INC",
+    "sic": "Surgical & Medical Instruments & Apparatus",
+    "fiscal_year_end": "1231",
+    "last_annual_report": "2026-02-27"
+   },
+   "ownership": {
+    "state": "INDEPENDENT",
+    "effective": "",
+    "counterparty": "",
+    "summary": "no ownership change found in the 2026-12-04 sweep (absence of a finding, not proof that none exists)",
+    "evidence": []
+   },
+   "events": []
+  },
+  "relevant_executive_functions": [
+   "CEO",
+   "CFO",
+   "COO / operations",
+   "supply chain"
+  ],
+  "strongest_strategic_question": "which commitments of the previous strategy the new chief executive keeps, and which are reopened?",
+  "question_basis": "filed resource commitment (Form 8-K)",
+  "key_uncertainty": "1 independent relevant origin(s); the reading rests on company-published sources; no decision could be formed from the evidence",
+  "commercial_readiness": "READY",
+  "demo_route": "/runs/01M90FKPQVDYY6TGTTB2TFK8EZ/brief",
+  "round": "c4"
+ },
+ {
+  "company": "American Vanguard",
+  "verified_identity": {
+   "legal_name": "American Vanguard Corporation",
+   "domain": "american-vanguard.com",
+   "listing": {
+    "ticker": "AVD",
+    "cik": "5981",
+    "exchange": "NYSE",
+    "sec_name": "AMERICAN VANGUARD CORP",
+    "sic": "Agricultural Chemicals",
+    "fiscal_year_end": "1231",
+    "last_annual_report": "2026-03-16"
+   },
+   "ownership": {
+    "state": "INDEPENDENT",
+    "effective": "",
+    "counterparty": "",
+    "summary": "no ownership change found in the 2026-12-04 sweep (absence of a finding, not proof that none exists)",
+    "evidence": []
+   },
+   "events": [
+    "first-lien term loan led by Centerbridge Partners 2026-03-13 (8-K Items 1.01/1.02/2.03)"
+   ]
+  },
+  "relevant_executive_functions": [
+   "CEO",
+   "CFO",
+   "COO / operations",
+   "supply chain"
+  ],
+  "strongest_strategic_question": "Across the public record for American Vanguard Corporation, fixed cost is committed in large increments against demand that arrives in small ones. The choice: Commit to the reading now versus hold and verify first. What most limits this: the company",
+  "question_basis": "business-model reading of the public record (class-level; not company-specific enough)",
+  "key_uncertainty": "0 independent relevant origin(s); the reading rests on company-published sources; no decision could be formed from the evidence; outcome DEFENSIBLE_ABSTENTION: an honest reading, not a decision-grade one",
+  "commercial_readiness": "REVIEW_BEFORE_OUTREACH",
+  "demo_route": "/runs/01M90FMCVGWHM4EEKKKDZNW5B2/brief",
+  "round": "c4"
+ }
+]
