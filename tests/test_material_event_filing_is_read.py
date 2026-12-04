@@ -94,3 +94,13 @@ def test_edgar_marks_only_recent_commitment_items_as_material(monkeypatch):
     # the material 8-K leads the current-report family over the newer earnings 8-K
     eights = [c["url"].rsplit("/", 1)[1] for c in out if c["form"] == "8-K"]
     assert eights[0] == "b.htm"
+
+
+def test_the_event_slot_does_not_cost_an_independent_account():
+    with_event = set(WebApp._recommended_candidate_ids(POOL, subject_cik=CIK))
+    without = set(WebApp._recommended_candidate_ids(
+        [dict(c, material_event=False) for c in POOL], subject_cik=CIK))
+    independent = lambda s: {c for c in s if c.startswith("i-")}  # noqa: E731
+    assert independent(with_event) == independent(without)
+    assert len({c for c in with_event if c.startswith("p-customers")}) == \
+        len({c for c in without if c.startswith("p-customers")}) - 1

@@ -10514,6 +10514,15 @@ class WebApp:
         from intent_engine.company_ingestion.independence import origin_family
 
         pools = {name: list(group) for name, group in buckets}
+        # THE EVENT SLOT IS PAID FOR BY A SECOND CASE STUDY, NOT BY AN OUTSIDE
+        # ACCOUNT. MEASURED 2026-12-04 (commercial-51 c1): with the budget fixed
+        # at 14, the material-8-K slot took the third independent slot, and
+        # six Batch 2 filers fell to zero or one independent origin. Product
+        # is rarely at its quota on these runs, so taking a product slot freed
+        # nothing; the second customers page is the least decision-relevant
+        # document in the set.
+        if pools.get("events"):
+            _QUOTAS = dict(_QUOTAS, customers=max(1, _QUOTAS["customers"] - 1))
         used = {name: 0 for name, _group in buckets}
         picked, seen_origins = [], set()
         while len(picked) < MAX_APPROVED_SOURCES:

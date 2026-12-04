@@ -143,3 +143,14 @@ def test_every_physical_kind_has_a_channel_and_a_measured_label():
         v = EB.KIND_MAP[kind]
         assert v in ED.CHANNEL_OF, v
         assert v in FE.KIND_CHANNEL, v
+
+
+def test_an_abbreviation_does_not_end_the_quoted_sentence():
+    # c1 2026-12-04: "the U.S. and Canada ..." was quoted as "and Canada ...",
+    # a broken span on Gibraltar's, Quanex's and Twin Disc's Full Analysis.
+    raw = ("We sell to customers in the U.S. and Canada including home improvement retailers, "
+           "wholesalers and commercial growers of fruits and vegetables. Our farmers buy irrigation "
+           "systems from dealers across the region.")
+    quotes = XM._sentences_with(raw, ("growers", "farmers"))
+    assert quotes[0].startswith("We sell to customers in the U.S. and Canada")
+    assert not any(q[:1].islower() for q in quotes)

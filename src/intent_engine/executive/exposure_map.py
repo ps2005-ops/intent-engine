@@ -441,10 +441,33 @@ def _says(text: str, phrase: str) -> bool:
     return bool(re.search(r"(?<![0-9a-z])" + re.escape(phrase) + r"(?![0-9a-z])", text))
 
 
+#: A sentence boundary needs the next word to START a sentence, and the full
+#: stop not to close an abbreviation. MEASURED 2026-12-04 (commercial-51 c1):
+#: "the U.S. and Canada including home improvement retailers" was split after
+#: "U.S." and quoted to the reader as "and Canada including ...", a broken span
+#: on three companies' Full Analysis.
+_ABBREVIATION = re.compile(
+    r"(?:\b[A-Z]|\b(?:Inc|Co|Corp|Ltd|No|Nos|vs|etc|Mr|Ms|Dr|St|Jr|Sr|e\.g|i\.e))\.$")
+
+
+def _sentences(text: str) -> list:
+    """Split at full stops that end a sentence, not an abbreviation."""
+    pieces = re.split(r"(?<=[.!?])\s+", text)
+    out = []
+    for piece in pieces:
+        if out and (_ABBREVIATION.search(out[-1]) or piece[:1].islower()):
+            out[-1] = out[-1] + " " + piece
+        else:
+            out.append(piece)
+    return out
+
+
 def _sentences_with(raw: str, phrases: Sequence[str], limit: int = 2) -> Tuple[str, ...]:
     out = []
-    for s in re.split(r"(?<=[.!?])\s+", " ".join(raw.split())):
+    for s in _sentences(" ".join(raw.split())):
         low = s.lower()
+        if s[:1].islower():
+            continue                      # a fragment is never quoted as a sentence
         if 40 <= len(s) <= 400 and any(_says(low, p) for p in phrases):
             out.append(s)
             if len(out) >= limit:
