@@ -1958,7 +1958,20 @@ def render_decision_lead(decision, company: str = "", *, depth: str = BRIEF,
     from intent_engine.founder_brief.narrative import _render_options
     said = SaidOnce()
     out = ['<section id="executive_answer" class="lead"><h2>The answer</h2>']
-    if decision.readiness == WITHHELD:
+    # A FILED COMMITMENT LEADS (commercial-51), the same object the narrative
+    # screen leads with, so /brief and /full open on the company's own filed
+    # deal and keep the run's pattern reading only as context after it.
+    _cq = str(getattr(contract, "commitment_question", "") or "")
+    if _cq:
+        out.append(_p(end_sentence(str(getattr(contract, "commitment_basis", "") or ""))))
+        out.append(_p(f"The decision in front of management is {_cq.rstrip('?')}?"))
+        said.remember(_cq)
+        if decision.mechanism:
+            out.append(_p(end_sentence(
+                f"The wider record adds one structural reading: "
+                f"{as_clause(decision.mechanism, company)}")))
+            said.remember(decision.mechanism)
+    elif decision.readiness == WITHHELD:
         # D17. "THIS RUN FOUND NOTHING" IS NOT "THERE IS NOTHING".
         #
         # This asserted the second because it could only see the first. On a

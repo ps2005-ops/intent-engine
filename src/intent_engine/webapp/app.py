@@ -5328,11 +5328,22 @@ class WebApp:
             # a twelve-entry library. It is not a fact about whether this
             # product has a reading of Pfizer, and the one place that answers
             # that question was deciding it from two of the three producers.
-            return ec.decide(
+            decided = ec.decide(
                 company=(getattr(dossier, "canonical_name", "") or name),
                 run_decision=decision_of(report), market_decision=market,
                 market_usable=usable,
                 bounded_read=self._bounded_read_exists(run_id, name))
+            try:
+                import dataclasses as _dc
+                sel = self._canonical_selection(
+                    run_id, name=name, domain=str(meta.get("domain") or ""))
+                if sel is not None and getattr(sel, "commitment", None):
+                    decided = _dc.replace(
+                        decided, commitment_question=sel.decision_question,
+                        commitment_basis=sel.why_this_question)
+            except Exception:                               # noqa: BLE001
+                _LOG.warning("commitment not attached for %s", run_id)
+            return decided
         except Exception:                                   # noqa: BLE001
             _LOG.warning("executive contract not composed for %s", run_id)
             return None

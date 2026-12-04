@@ -93,3 +93,10 @@ def test_selection_uses_the_commitment_and_keeps_the_class_question_as_comparato
     assert with_event.commitment["kind"] == C.DIVESTITURE
     assert "8-K" in with_event.why_this_question
     assert "Komatsu" not in without.decision_question and without.commitment == {}
+
+
+def test_an_8k_is_marked_from_its_form_and_date_not_its_page_title():
+    docs = [{"title": "exhibit991toformxfinalse", "form": "8-K", "filed": "2026-11-12",
+             "text_content": ASTEC, "source_class": "investor_material",
+             "final_url": "https://www.sec.gov/Archives/edgar/data/792987/3/ex991.htm"}]
+    assert C.lead(_subject_evidence_text(docs, "792987"), today=TODAY).kind == C.DIVESTITURE

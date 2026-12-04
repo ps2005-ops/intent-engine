@@ -467,6 +467,23 @@ def _executive_answer(company, decision, brief, consequence, supporting,
     unknown = _flat(getattr(brief, "biggest_unknown", "")) or _flat(
         getattr(brief, "biggest_risk", "")) or _flat(decision.limitation)
 
+    # A FILED COMMITMENT LEADS (commercial-51), before every other branch: c3
+    # showed the bounded-read returns below ran first and it never rendered. The run's pattern reading is
+    # kept, as context, after it: Astec's brief opened on "fixed cost is
+    # committed in large increments" while its X-Ray opened on its agreed sale
+    # of Roadtec to Komatsu -- one run saying two things.
+    _cq = str(getattr(contract, "commitment_question", "") or "")
+    if _cq:
+        paras.append(end_sentence(str(getattr(contract, "commitment_basis", "") or "")))
+        paras.append(end_sentence(f"The decision in front of management is {_cq.rstrip('?')}") .rstrip(".") + "?")
+        said.remember(_cq)
+        if decision.mechanism:
+            paras.append(end_sentence(
+                f"The wider record adds one structural reading: "
+                f"{as_clause(decision.mechanism, company)}"))
+            said.remember(decision.mechanism)
+        return Section(EXECUTIVE_ANSWER, "The answer", paragraphs=tuple(paras))
+
     if decision.readiness == WITHHELD:
         reason = _flat(decision.unsafe_because) or _flat(
             getattr(brief, "withheld_reason", ""))

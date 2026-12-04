@@ -557,6 +557,17 @@ MATERIAL_8K_ITEMS = frozenset({"1.01", "1.02", "1.03", "2.01", "2.05", "2.06",
 MATERIAL_EVENT_DAYS = 180
 
 
+#: Within the material set, a deal outranks an officer change. MEASURED c2
+#: (2026-12-04): Myers' and Gibraltar's newer 5.02 officer filings took the one
+#: event slot from their divestitures (1.01).
+_ITEM_RANK = {"2.01": 0, "1.01": 0, "1.02": 1, "1.03": 1, "2.05": 1, "2.06": 1,
+              "3.01": 1, "5.01": 1, "5.02": 2}
+
+
+def _item_rank(items: str) -> int:
+    return min((_ITEM_RANK.get(i, 3) for i in _material_items(items)), default=3)
+
+
 def _material_items(items: str) -> tuple:
     return tuple(sorted({i.strip() for i in str(items or "").split(",")}
                         & MATERIAL_8K_ITEMS))
@@ -593,7 +604,8 @@ def filing_candidates(resolved, *, transport=None, resolver=None,
     order = sorted(range(len(forms)),
                    key=lambda i: (_PREFERRED_FORMS.index(forms[i])
                                   if forms[i] in _PREFERRED_FORMS else 99,
-                                  0 if _is_material(i) else 1, i))
+                                  0 if _is_material(i) else 1,
+                                  _item_rank(items[i] if i < len(items) else ""), i))
     # ...then interleave so each FAMILY is served once before any family is
     # served twice. See `_FORM_FAMILY`: the unspread order gave all three slots
     # to current reports and the periodic report was never proposed.

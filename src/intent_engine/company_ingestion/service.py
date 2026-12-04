@@ -184,9 +184,13 @@ def _subject_evidence_text(documents, cik: str = "") -> str:
         # reads only marked segments, so a deal is taken from a dated 8-K and
         # never from a mention in an old narrative. First, so the 400k cap on
         # a 10-K can never cut it off.
-        filed = _re.match(r"SEC 8-K(?: exhibit)? \((\d{4}-\d{2}-\d{2})\)", title)
-        if filed and text:
-            events.append(_mark(str(text)[:20_000], filed.group(1)))
+        form = str(doc.get("form") or "") if isinstance(doc, dict) else ""
+        date = str(doc.get("filed") or "") if isinstance(doc, dict) else ""
+        if not (form.startswith("8-K") and date):
+            hit = _re.match(r"SEC 8-K(?: exhibit)? \((\d{4}-\d{2}-\d{2})\)", title)
+            form, date = ("8-K", hit.group(1)) if hit else (form, date)
+        if form.startswith("8-K") and date and text:
+            events.append(_mark(str(text)[:20_000], date[:10]))
             continue
         texts.append(str(text))
     return "\n".join(events + texts)[:400_000]
@@ -539,6 +543,17 @@ class CompanyIngestionService:
             _subject = str(self.subject_cik(meta) or "")
         except Exception:                                   # noqa: BLE001
             _subject = str(meta.get("cik") or "")
+        # FORM AND FILING DATE FROM THE CANDIDATE, not from the page title: a
+        # retrieved exhibit keeps its OWN <title> ("exhibit991toformxfinalse"
+        # for JELD-WEN's 2026-12-01 8-K), so a title match missed it.
+        try:
+            by_url = {c.get("url"): c for c in self.store.candidates(run_id)
+                      if c.get("form")}
+            documents = [dict(d, form=by_url[u]["form"], filed=by_url[u].get("filed", ""))
+                         if isinstance(d, dict) and (u := (d.get("original_url") or d.get("final_url")))
+                         in by_url else d for d in documents]
+        except Exception:                                   # noqa: BLE001
+            pass
         out["evidence_text"] = _subject_evidence_text(documents, _subject)
         self._classification_cache[run_id] = out
         return out

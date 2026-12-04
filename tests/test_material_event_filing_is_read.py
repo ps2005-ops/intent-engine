@@ -104,3 +104,19 @@ def test_the_event_slot_does_not_cost_an_independent_account():
     assert independent(with_event) == independent(without)
     assert len({c for c in with_event if c.startswith("p-customers")}) == \
         len({c for c in without if c.startswith("p-customers")}) - 1
+
+
+def test_a_deal_outranks_a_newer_officer_change(monkeypatch):
+    today = datetime.date.today()
+    d = lambda n: (today - datetime.timedelta(days=n)).isoformat()  # noqa: E731
+    sub = json.dumps({"filings": {"recent": {
+        "form": ["8-K", "8-K", "10-Q", "10-K"],
+        "accessionNumber": ["0001-26-000009", "0001-26-000008", "0001-26-000007", "0001-26-000006"],
+        "primaryDocument": ["officer.htm", "sale.htm", "q.htm", "k.htm"],
+        "filingDate": [d(10), d(60), d(30), d(200)],
+        "items": ["5.02,9.01", "1.01,7.01,9.01", "", ""]}}}).encode()
+    monkeypatch.setattr(E, "_fetch_bytes", lambda url, **_k: sub if "submissions" in url
+                        else (_ for _ in ()).throw(OSError("no index")))
+    out = E.filing_candidates({"cik": CIK, "cik10": CIK.zfill(10)}, limit=4)
+    eights = [c["url"].rsplit("/", 1)[1] for c in out if c["form"] == "8-K"]
+    assert eights[0] == "sale.htm"

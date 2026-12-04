@@ -121,8 +121,14 @@ def mark(text: str, filed: str) -> str:
     return f"{MARK_OPEN.format(date=filed)}\n{text}\n{MARK_CLOSE}"
 
 
+_ABBREV_END = re.compile(r"(?:\b[A-Z]|\b(?:Mr|Ms|Mrs|Dr|Inc|Co|Corp|Ltd|No|St|Jr|Sr))\.$")
+
+
 def _sentence_around(text: str, start: int, end: int) -> str:
     left = max(text.rfind(". ", 0, start), text.rfind("\n", 0, start))
+    # "Mr. Washington's nomination" is not a sentence start (c3, Lindsay).
+    while left > 0 and _ABBREV_END.search(text[max(0, left - 6):left + 1]):
+        left = max(text.rfind(". ", 0, left), text.rfind("\n", 0, left))
     # A release with no sentence break before the deal (exhibit headers, a
     # dateline) would otherwise be quoted from its letterhead onward.
     if start - left > 220:

@@ -46,11 +46,8 @@ COMMERCIAL51_CATALOG = (
         "listings": (('Nasdaq', 'ASTE'),),
         "sec_cik": '792987',
         "sec_relationship": "US domestic filer: Form 10-K annual, 10-Q quarterly.",
+        "retrieval_note": 'astecindustries.com links only localized (/br/) about and news pages from its homepage; English pages are discovered at run time and its SEC filings are the primary source',
         "ambiguity_notes": 'agreed 2026-11-12 to sell Roadtec and Carlson Paving Products to Komatsu America (8-K Item 1.01) -- signed, not closed',
-        "sources": (
-            ('https://astecindustries.com/br/about', _CORPORATE, 'about', _P),
-            ('https://astecindustries.com/br/news', _NEWSROOM, 'news', _S),
-        ),
     },
     {
         "entity_id": 'lindsay',

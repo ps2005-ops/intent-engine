@@ -20,9 +20,15 @@ OUT = ROOT / "src/intent_engine/company_ingestion/catalog_commercial51.py"
 #: row would shadow it and break name entry, so it gets none.
 SKIP = {10}
 #: Measured on 2026-12-04, not guessed: why a readable host yielded no attested source.
-SITE_NOTES = {33: ("www.jeld-wen.com answers 200 but its homepage exposes no navigable "
+SITE_NOTES = {22: ("astecindustries.com links only localized (/br/) about and news pages from its "
+                   "homepage; English pages are discovered at run time and its SEC filings are "
+                   "the primary source"),
+              33: ("www.jeld-wen.com answers 200 but its homepage exposes no navigable "
                    "links to the source finder (script-rendered navigation); its SEC "
                    "filings are the primary source")}
+import re as _re
+_LOCALE = _re.compile(r"^https?://[^/]+/(?:de|fr|es|it|ja|jp|ko|kr|zh|cn|pt|nl|sv|se|da|dk|fi|pl|ru|tr|cs|"
+                      r"hu|ro|he|ar|el|th|vi|br|mx)(?:[-_][a-z]{2})?(?:/|$)", _re.I)
 CORP = {"ACQUIRED_OPERATING", "TAKEN_PRIVATE", "MAJORITY_OWNED_OPERATING", "MERGED_OPERATING"}
 
 
@@ -72,7 +78,12 @@ def main():
                       "summary": st["summary"], "evidence": tuple(st["evidence"])}
             body = pprint.pformat(status, width=70, sort_dicts=False).replace("\n", "\n        ")
             L.append(f'        "corporate_status": {body},')
-        srcs = [s for s in (found.get(p) or {}).get("accepted", []) if _keep(s)]
+        # ENGLISH PAGES ONLY. MEASURED c2 (2026-12-04): Astec's homepage links
+        # its /br/ (Portuguese) about and news pages first, and the readiness
+        # gate rightly sets non-English text aside -- the slots were spent for
+        # nothing. Same explicit locale list as the source selector.
+        srcs = [s for s in (found.get(p) or {}).get("accepted", []) if _keep(s)
+                and not _LOCALE.search(s["url"])]
         if srcs:
             L.append('        "sources": (')
             for s in srcs:

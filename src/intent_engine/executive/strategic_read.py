@@ -1996,6 +1996,15 @@ def _level5(name, selection, run_decision, standing) -> Statement:
     headline = _usable(getattr(run_decision, "headline", ""))
     mechanism = _usable(getattr(run_decision, "mechanism", ""))
     question = _bare_question(name, selection.decision_question)
+    if getattr(selection, "commitment", None):
+        # A filed commitment is its own reason; welding the run's pattern
+        # mechanism in front of it ("fixed cost is committed ... That is what
+        # puts <the sale of Roadtec> in front of management") joined two
+        # unrelated claims into one false causal sentence.
+        return Statement(
+            _sentence(f"The decision in front of management is "
+                      f"{_lower_first(question)}"),
+            OBSERVED, "the company's own current report (Form 8-K)")
     if mechanism:
         # `question` ends in a question mark. Welding it into the middle of a
         # sentence produced "... what to charge, and for what? the decision

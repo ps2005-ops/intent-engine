@@ -99,6 +99,13 @@ class ExecutiveContract:
     #: was never published.
     market_note: str = ""
     sources: tuple = field(default_factory=tuple)
+    #: The decision a FILED resource commitment puts in front of management
+    #: (`executive.commitments`, via the canonical selection), and the filed
+    #: sentence it rests on. Empty when the company filed none. Every surface
+    #: that leads with an answer leads with this when it is set, so the brief
+    #: cannot open on a pattern while the X-Ray opens on the company's deal.
+    commitment_question: str = ""
+    commitment_basis: str = ""
 
     @property
     def supported_reading_exists(self) -> bool:
