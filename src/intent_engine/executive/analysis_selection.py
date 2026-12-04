@@ -257,6 +257,11 @@ class AnalysisSelection:
     historical_dimensions: Tuple[str, ...] = ()
     adversary: Tuple[AdversaryMove, ...] = ()
     scenarios: Tuple[Scenario, ...] = ()
+    #: The filed commitment that decided the question (`executive.commitments`),
+    #: or {}. Not in `as_dict`: the published contract is an allowlist, and the
+    #: commitment already reaches every surface through `decision_question`
+    #: and `why_this_question`.
+    commitment: dict = dataclasses.field(default_factory=dict)
     contract: str = CONTRACT
 
     def as_dict(self) -> dict:
@@ -1308,6 +1313,21 @@ def select(company_id: str = "", *, name: str = "", domain: str = "",
     # readings this code actually produces rather than against a constant.
     question = _decision_question(profile, archetype, facts, objects)
     prior_question = _decision_question(profile, archetype, facts, None)
+    # A FILED RESOURCE COMMITMENT DECIDES THE QUESTION WHEN THERE IS ONE.
+    # MEASURED 2026-12-04 (commercial-51): ~20 of 51 companies received the
+    # same pricing template while each had just filed the deal, debt exchange
+    # or leadership change that actually frames its next decision. The class
+    # question stays the comparator (`prior_question`), so the delta shows it.
+    commitment = None
+    try:
+        from intent_engine.executive import commitments as _commitments
+        commitment = _commitments.lead(evidence_text)
+    except Exception:                                       # noqa: BLE001
+        commitment = None
+    if commitment is not None:
+        _who = profile.company_name or name or company_id
+        question = _commitments.question(commitment, _who)
+        why = _commitments.basis(commitment, _who)
     _terms = ()
     if considered:
         _terms = tuple((considered[0].get("contributions") or {}).get(
@@ -1332,6 +1352,7 @@ def select(company_id: str = "", *, name: str = "", domain: str = "",
         considered=considered,
         decision_question=question,
         decision_object=objects,
+        commitment=commitment.as_dict() if commitment is not None else {},
         question_basis=question_basis(profile, archetype, objects),
         delta=delta,
         information_priorities=priorities,

@@ -1639,6 +1639,14 @@ CATALOG: tuple = (
         "country": "United States",
         "primary_domain": "dragos.com",
         "aliases": ("dragos", "dragos inc"),
+        "corporate_status": {
+            "state": "ACQUIRED_OPERATING", "effective": "2026-09",
+            "counterparty": "Accenture plc", "counterparty_domain": "accenture.com",
+            "summary": ("Accenture holds a majority stake (announced June 2026 at a "
+                        "$3.25B valuation, closed by September 2026); Dragos operates "
+                        "independently under CEO Robert M. Lee"),
+            "evidence": ("https://www.securityweek.com/dragos-completes-netrise-and-runzero-acquisitions-following-accenture-deal/",),
+        },
         "sources": (
             ("https://www.dragos.com/about",
              _CORPORATE, "about", _P),
@@ -1730,7 +1738,13 @@ from intent_engine.company_ingestion.catalog_prospects98 import (  # noqa: E402
     PROSPECT98_CATALOG,
 )
 
-CATALOG = CATALOG + PROSPECT_CATALOG + PROSPECT98_CATALOG
+#: The commercial-51 universe (2026-12-04): rows only for companies the catalog
+#: did not already carry (31 of Batch 2 and Workday), same contract.
+from intent_engine.company_ingestion.catalog_commercial51 import (  # noqa: E402
+    COMMERCIAL51_CATALOG,
+)
+
+CATALOG = CATALOG + PROSPECT_CATALOG + PROSPECT98_CATALOG + COMMERCIAL51_CATALOG
 
 
 def _status(row: dict):

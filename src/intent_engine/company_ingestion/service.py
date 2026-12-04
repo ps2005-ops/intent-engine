@@ -172,12 +172,24 @@ def _subject_evidence_text(documents, cik: str = "") -> str:
     from intent_engine.strategic_intelligence.observations import (
         subject_documents,
     )
-    texts = []
+    import re as _re
+    from intent_engine.executive.commitments import mark as _mark
+    texts, events = [], []
     for doc in subject_documents(documents, subject_cik=cik):
         text = (doc.get("text_content") if isinstance(doc, dict)
                 else getattr(doc, "text_content", "")) or ""
+        title = str((doc.get("title") if isinstance(doc, dict)
+                     else getattr(doc, "title", "")) or "")
+        # THE SUBJECT'S OWN CURRENT REPORT, DATED. `executive.commitments`
+        # reads only marked segments, so a deal is taken from a dated 8-K and
+        # never from a mention in an old narrative. First, so the 400k cap on
+        # a 10-K can never cut it off.
+        filed = _re.match(r"SEC 8-K(?: exhibit)? \((\d{4}-\d{2}-\d{2})\)", title)
+        if filed and text:
+            events.append(_mark(str(text)[:20_000], filed.group(1)))
+            continue
         texts.append(str(text))
-    return "\n".join(texts)[:400_000]
+    return "\n".join(events + texts)[:400_000]
 
 
 def _patterns_for_company(company_name: str, domain: str = "",

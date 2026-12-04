@@ -1,0 +1,661 @@
+[
+ {
+  "prospect_id": 10,
+  "host": "www.workday.com",
+  "home_ok": true,
+  "home_failure": "",
+  "home_status": 200,
+  "accepted": [
+   {
+    "kind": "corporate",
+    "label": "home",
+    "url": "https://www.workday.com",
+    "text_chars": 7572
+   }
+  ],
+  "rejected": []
+ },
+ {
+  "prospect_id": 22,
+  "host": "astecindustries.com",
+  "home_ok": true,
+  "home_failure": "",
+  "home_status": 200,
+  "accepted": [
+   {
+    "kind": "corporate",
+    "label": "about",
+    "url": "https://astecindustries.com/br/about",
+    "text_chars": 33685
+   },
+   {
+    "kind": "customers",
+    "label": "customers",
+    "url": "https://astecindustries.com/br/case-studies",
+    "text_chars": 29124
+   },
+   {
+    "kind": "newsroom",
+    "label": "news",
+    "url": "https://astecindustries.com/br/news",
+    "text_chars": 31939
+   }
+  ],
+  "rejected": []
+ },
+ {
+  "prospect_id": 23,
+  "host": "www.lindsay.com",
+  "home_ok": true,
+  "home_failure": "",
+  "home_status": 200,
+  "accepted": [
+   {
+    "kind": "corporate",
+    "label": "home",
+    "url": "https://www.lindsay.com",
+    "text_chars": 7153
+   }
+  ],
+  "rejected": []
+ },
+ {
+  "prospect_id": 24,
+  "host": "hurco.com",
+  "home_ok": true,
+  "home_failure": "",
+  "home_status": 200,
+  "accepted": [
+   {
+    "kind": "corporate",
+    "label": "about",
+    "url": "https://hurco.com/company",
+    "text_chars": 2726
+   },
+   {
+    "kind": "segment",
+    "label": "platform",
+    "url": "https://hurco.com/products/boring-mills",
+    "text_chars": 1867
+   },
+   {
+    "kind": "newsroom",
+    "label": "news",
+    "url": "https://hurco.com/resources/news",
+    "text_chars": 1585
+   }
+  ],
+  "rejected": []
+ },
+ {
+  "prospect_id": 25,
+  "host": "www.mecinc.com",
+  "home_ok": true,
+  "home_failure": "",
+  "home_status": 200,
+  "accepted": [
+   {
+    "kind": "corporate",
+    "label": "about",
+    "url": "https://www.mecinc.com/our-company/about-us",
+    "text_chars": 7413
+   },
+   {
+    "kind": "newsroom",
+    "label": "news",
+    "url": "https://www.mecinc.com/news",
+    "text_chars": 4853
+   }
+  ],
+  "rejected": []
+ },
+ {
+  "prospect_id": 26,
+  "host": "twindisc.com",
+  "home_ok": true,
+  "home_failure": "",
+  "home_status": 200,
+  "accepted": [
+   {
+    "kind": "corporate",
+    "label": "about",
+    "url": "https://twindisc.com/company",
+    "text_chars": 10555
+   },
+   {
+    "kind": "segment",
+    "label": "platform",
+    "url": "https://twindisc.com/products/on-land",
+    "text_chars": 13767
+   },
+   {
+    "kind": "customers",
+    "label": "customers",
+    "url": "https://twindisc.com/case-studies",
+    "text_chars": 4764
+   }
+  ],
+  "rejected": []
+ },
+ {
+  "prospect_id": 27,
+  "host": "www.heliostechnologies.com",
+  "home_ok": true,
+  "home_failure": "",
+  "home_status": 200,
+  "accepted": [
+   {
+    "kind": "corporate",
+    "label": "about",
+    "url": "https://www.heliostechnologies.com/about",
+    "text_chars": 5381
+   },
+   {
+    "kind": "newsroom",
+    "label": "news",
+    "url": "https://www.heliostechnologies.com/news/press-releases",
+    "text_chars": 2344
+   }
+  ],
+  "rejected": []
+ },
+ {
+  "prospect_id": 28,
+  "host": "standex.com",
+  "home_ok": true,
+  "home_failure": "",
+  "home_status": 200,
+  "accepted": [
+   {
+    "kind": "corporate",
+    "label": "about",
+    "url": "https://standex.com/about-us",
+    "text_chars": 3411
+   }
+  ],
+  "rejected": []
+ },
+ {
+  "prospect_id": 29,
+  "host": "www.quanex.com",
+  "home_ok": true,
+  "home_failure": "",
+  "home_status": 200,
+  "accepted": [
+   {
+    "kind": "corporate",
+    "label": "about",
+    "url": "https://www.quanex.com/about-us",
+    "text_chars": 18851
+   },
+   {
+    "kind": "segment",
+    "label": "platform",
+    "url": "https://www.quanex.com/products/tpe-kerf-door-seals",
+    "text_chars": 12906
+   },
+   {
+    "kind": "newsroom",
+    "label": "news",
+    "url": "https://www.quanex.com/news",
+    "text_chars": 9436
+   }
+  ],
+  "rejected": []
+ },
+ {
+  "prospect_id": 30,
+  "host": "www.gibraltar1.com",
+  "home_ok": true,
+  "home_failure": "",
+  "home_status": 200,
+  "accepted": [
+   {
+    "kind": "corporate",
+    "label": "about",
+    "url": "https://www.gibraltar1.com/about",
+    "text_chars": 2490
+   }
+  ],
+  "rejected": []
+ },
+ {
+  "prospect_id": 31,
+  "host": "insteel.com",
+  "home_ok": true,
+  "home_failure": "",
+  "home_status": 200,
+  "accepted": [
+   {
+    "kind": "corporate",
+    "label": "about",
+    "url": "https://insteel.com/about-us/default.aspx",
+    "text_chars": 977
+   }
+  ],
+  "rejected": []
+ },
+ {
+  "prospect_id": 32,
+  "host": "lsicorp.com",
+  "home_ok": true,
+  "home_failure": "",
+  "home_status": 200,
+  "accepted": [
+   {
+    "kind": "corporate",
+    "label": "home",
+    "url": "https://lsicorp.com",
+    "text_chars": 2529
+   },
+   {
+    "kind": "customers",
+    "label": "customers",
+    "url": "https://lsicorp.com/case-studies",
+    "text_chars": 1369
+   },
+   {
+    "kind": "newsroom",
+    "label": "news",
+    "url": "https://lsicorp.com/news/jim-clark-named-ceo-of-the-year",
+    "text_chars": 4005
+   }
+  ],
+  "rejected": []
+ },
+ {
+  "prospect_id": 33,
+  "host": "www.jeld-wen.com",
+  "home_ok": true,
+  "home_failure": "",
+  "home_status": 200,
+  "accepted": [],
+  "rejected": []
+ },
+ {
+  "prospect_id": 34,
+  "host": "www.jjsnack.com",
+  "home_ok": true,
+  "home_failure": "",
+  "home_status": 200,
+  "accepted": [
+   {
+    "kind": "corporate",
+    "label": "about",
+    "url": "https://www.jjsnack.com/about",
+    "text_chars": 7545
+   },
+   {
+    "kind": "segment",
+    "label": "platform",
+    "url": "https://www.jjsnack.com/products",
+    "text_chars": 3065
+   }
+  ],
+  "rejected": []
+ },
+ {
+  "prospect_id": 35,
+  "host": "jbssinc.com",
+  "home_ok": true,
+  "home_failure": "",
+  "home_status": 200,
+  "accepted": [
+   {
+    "kind": "corporate",
+    "label": "about",
+    "url": "https://jbssinc.com/about-us",
+    "text_chars": 2768
+   }
+  ],
+  "rejected": []
+ },
+ {
+  "prospect_id": 36,
+  "host": "www.utzbrands.com",
+  "home_ok": true,
+  "home_failure": "",
+  "home_status": 200,
+  "accepted": [
+   {
+    "kind": "corporate",
+    "label": "about",
+    "url": "https://www.utzbrands.com/about",
+    "text_chars": 7911
+   },
+   {
+    "kind": "newsroom",
+    "label": "news",
+    "url": "https://www.utzbrands.com/news",
+    "text_chars": 1840
+   }
+  ],
+  "rejected": []
+ },
+ {
+  "prospect_id": 37,
+  "host": "vitacoco.com",
+  "home_ok": true,
+  "home_failure": "",
+  "home_status": 200,
+  "accepted": [
+   {
+    "kind": "corporate",
+    "label": "about",
+    "url": "https://vitacoco.com/pages/our-story",
+    "text_chars": 12467
+   },
+   {
+    "kind": "segment",
+    "label": "platform",
+    "url": "https://vitacoco.com/products/kids",
+    "text_chars": 18788
+   }
+  ],
+  "rejected": []
+ },
+ {
+  "prospect_id": 38,
+  "host": "lifewaykefir.com",
+  "home_ok": true,
+  "home_failure": "",
+  "home_status": 200,
+  "accepted": [
+   {
+    "kind": "corporate",
+    "label": "about",
+    "url": "https://lifewaykefir.com/leadership",
+    "text_chars": 9501
+   },
+   {
+    "kind": "segment",
+    "label": "platform",
+    "url": "https://lifewaykefir.com/products/orange-probugs",
+    "text_chars": 6298
+   },
+   {
+    "kind": "newsroom",
+    "label": "news",
+    "url": "https://lifewaykefir.com/press-releases",
+    "text_chars": 28724
+   }
+  ],
+  "rejected": []
+ },
+ {
+  "prospect_id": 39,
+  "host": "www.dxpe.com",
+  "home_ok": true,
+  "home_failure": "",
+  "home_status": 200,
+  "accepted": [
+   {
+    "kind": "corporate",
+    "label": "about",
+    "url": "https://www.dxpe.com/about-us",
+    "text_chars": 9254
+   },
+   {
+    "kind": "customers",
+    "label": "customers",
+    "url": "https://www.dxpe.com/case-studies",
+    "text_chars": 9126
+   },
+   {
+    "kind": "newsroom",
+    "label": "news",
+    "url": "https://www.dxpe.com/news",
+    "text_chars": 11991
+   }
+  ],
+  "rejected": []
+ },
+ {
+  "prospect_id": 41,
+  "host": "www.transcat.com",
+  "home_ok": true,
+  "home_failure": "",
+  "home_status": 200,
+  "accepted": [
+   {
+    "kind": "corporate",
+    "label": "about",
+    "url": "https://www.transcat.com/about-us",
+    "text_chars": 12032
+   },
+   {
+    "kind": "segment",
+    "label": "platform",
+    "url": "https://www.transcat.com/products",
+    "text_chars": 28468
+   },
+   {
+    "kind": "customers",
+    "label": "customers",
+    "url": "https://www.transcat.com/calibration-resources/case-studies",
+    "text_chars": 13893
+   },
+   {
+    "kind": "newsroom",
+    "label": "news",
+    "url": "https://www.transcat.com/news",
+    "text_chars": 23450
+   }
+  ],
+  "rejected": []
+ },
+ {
+  "prospect_id": 42,
+  "host": "www.titanmachinery.com",
+  "home_ok": true,
+  "home_failure": "",
+  "home_status": 200,
+  "accepted": [
+   {
+    "kind": "corporate",
+    "label": "about",
+    "url": "https://www.titanmachinery.com/our-company/about-us",
+    "text_chars": 6536
+   },
+   {
+    "kind": "segment",
+    "label": "platform",
+    "url": "https://www.titanmachinery.com/solutions",
+    "text_chars": 3058
+   },
+   {
+    "kind": "newsroom",
+    "label": "news",
+    "url": "https://www.titanmachinery.com/our-company/news",
+    "text_chars": 1764
+   }
+  ],
+  "rejected": []
+ },
+ {
+  "prospect_id": 43,
+  "host": "www.rushenterprises.com",
+  "home_ok": true,
+  "home_failure": "",
+  "home_status": 200,
+  "accepted": [
+   {
+    "kind": "corporate",
+    "label": "about",
+    "url": "https://www.rushenterprises.com/our-story",
+    "text_chars": 3517
+   },
+   {
+    "kind": "newsroom",
+    "label": "news",
+    "url": "https://www.rushenterprises.com/news/newsroom",
+    "text_chars": 1167
+   }
+  ],
+  "rejected": []
+ },
+ {
+  "prospect_id": 44,
+  "host": "www.heartlandexpress.com",
+  "home_ok": true,
+  "home_failure": "",
+  "home_status": 200,
+  "accepted": [
+   {
+    "kind": "corporate",
+    "label": "home",
+    "url": "https://www.heartlandexpress.com",
+    "text_chars": 2044
+   },
+   {
+    "kind": "newsroom",
+    "label": "news",
+    "url": "https://www.heartlandexpress.com/news",
+    "text_chars": 37684
+   }
+  ],
+  "rejected": []
+ },
+ {
+  "prospect_id": 45,
+  "host": "www.marten.com",
+  "home_ok": true,
+  "home_failure": "",
+  "home_status": 200,
+  "accepted": [
+   {
+    "kind": "corporate",
+    "label": "about",
+    "url": "https://www.marten.com/about",
+    "text_chars": 10809
+   },
+   {
+    "kind": "customers",
+    "label": "customers",
+    "url": "https://www.marten.com/customers",
+    "text_chars": 4744
+   },
+   {
+    "kind": "newsroom",
+    "label": "news",
+    "url": "https://www.marten.com/news",
+    "text_chars": 4356
+   }
+  ],
+  "rejected": []
+ },
+ {
+  "prospect_id": 46,
+  "host": "www.covenantlogistics.com",
+  "home_ok": true,
+  "home_failure": "",
+  "home_status": 200,
+  "accepted": [
+   {
+    "kind": "corporate",
+    "label": "about",
+    "url": "https://www.covenantlogistics.com/about",
+    "text_chars": 6755
+   },
+   {
+    "kind": "customers",
+    "label": "customers",
+    "url": "https://www.covenantlogistics.com/case-studies",
+    "text_chars": 6850
+   }
+  ],
+  "rejected": []
+ },
+ {
+  "prospect_id": 47,
+  "host": "www.hawkinsinc.com",
+  "home_ok": true,
+  "home_failure": "",
+  "home_status": 200,
+  "accepted": [
+   {
+    "kind": "corporate",
+    "label": "about",
+    "url": "https://www.hawkinsinc.com/about-us",
+    "text_chars": 4720
+   }
+  ],
+  "rejected": []
+ },
+ {
+  "prospect_id": 48,
+  "host": "coremt.com",
+  "home_ok": true,
+  "home_failure": "",
+  "home_status": 200,
+  "accepted": [
+   {
+    "kind": "corporate",
+    "label": "about",
+    "url": "https://coremt.com/leadership",
+    "text_chars": 8777
+   }
+  ],
+  "rejected": []
+ },
+ {
+  "prospect_id": 49,
+  "host": "www.myersindustries.com",
+  "home_ok": true,
+  "home_failure": "",
+  "home_status": 200,
+  "accepted": [
+   {
+    "kind": "corporate",
+    "label": "about",
+    "url": "https://www.myersindustries.com/about-us",
+    "text_chars": 4642
+   }
+  ],
+  "rejected": []
+ },
+ {
+  "prospect_id": 50,
+  "host": "ufpt.com",
+  "home_ok": true,
+  "home_failure": "",
+  "home_status": 200,
+  "accepted": [
+   {
+    "kind": "corporate",
+    "label": "about",
+    "url": "https://ufpt.com/about-us",
+    "text_chars": 24578
+   },
+   {
+    "kind": "newsroom",
+    "label": "news",
+    "url": "https://ufpt.com/news",
+    "text_chars": 3118
+   }
+  ],
+  "rejected": []
+ },
+ {
+  "prospect_id": 51,
+  "host": "www.american-vanguard.com",
+  "home_ok": true,
+  "home_failure": "",
+  "home_status": 200,
+  "accepted": [
+   {
+    "kind": "corporate",
+    "label": "home",
+    "url": "https://www.american-vanguard.com",
+    "text_chars": 3775
+   },
+   {
+    "kind": "newsroom",
+    "label": "news",
+    "url": "https://www.american-vanguard.com/news",
+    "text_chars": 2458
+   }
+  ],
+  "rejected": []
+ }
+]

@@ -688,7 +688,7 @@ PROSPECT_CATALOG = (
         "common_name": 'Benchmark Gensuite',
         "country": 'United States',
         "primary_domain": 'benchmarkgensuite.com',
-        "aliases": ('benchmark gensuite', 'gensuite'),
+        "aliases": ('benchmark gensuite', 'gensuite', 'benchmark digital partners'),
         "prospect_id": 46,
         "sources": (
             ('https://benchmarkgensuite.com', _CORPORATE, 'home', _P),
